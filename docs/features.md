@@ -1,97 +1,115 @@
 # Features
 
-Friendly-Helper richtet sich an deutschsprachige World-of-Warships-Clans, Communitys und Spieler, die relevante Spiel- und Communitydaten direkt in Discord nutzen moechten.
+Friendly-Helper richtet sich an deutschsprachige World-of-Warships-Spieler, Clans und Communitys. Der Bot beantwortet die schnelle Frage in Discord; die Webplattform liefert bei Bedarf den vollstaendigen Kontext.
 
 ## Spielerprofile
 
-Der Bot kann Spielerinformationen abrufen und mit der Webplattform verknuepfen.
+Mit `/profil` entsteht eine kompakte Spieleruebersicht mit:
 
-Typische Inhalte:
+- letztem bekannten Gefecht
+- PvP-Gefechten und Siegrate
+- FH-Rating und PR
+- aktuellem Ranked-Rang
+- meistgespieltem PvP-Schiff
+- aktueller Form aus zwei nachvollziehbaren Datenstaenden
+- direkten Links zu Top-10-Schaden, Rekorden, Ranked und Gesamtprofil
 
-- Gefechte
-- Siegrate
-- Durchschnittsschaden
-- Rating- und Vergleichswerte
-- gespielte Schiffe
-- Rekorde
-- Errungenschaften
-- Detailseiten auf friendly-helpers.de
+Ergaenzend stehen neun gespeicherte Statistikmodi, persoenliche Rekorde, Errungenschaften, Trefferwerte und gespielte Schiffe zur Verfuegung. Private oder fehlende Werte werden nicht als Nullwerte dargestellt.
 
-## Schiffsdaten
+## Schiffsdaten und Vergleiche
 
-Friendly-Helper bietet Schiffsinformationen fuer viele typische Fragen im Discord-Alltag.
+Friendly-Helper verbindet technische Schiffsinformationen mit Spielerstatistiken:
 
-Beispiele:
+- Basisdaten, Bewaffnung, Verbrauchsmaterialien und Upgrades
+- Vergleich zweier Schiffe derselben oder unterschiedlicher Klassen
+- Spielerstatistik auf einem konkreten Schiff
+- direktes Schiffduell zwischen zwei Spielern
+- Top-Schaden und erweiterte Trefferwerte
+- Schiffsranglisten und serverweite Schiffs-Meta
 
-- Schiffsbasisdaten
-- Bewaffnung und technische Werte
-- Verbrauchsmaterialien
-- Vergleich zweier Schiffe
-- Spielerstatistiken auf einem Schiff
-- Links zu passenden Schiffseiten
-
-## Vergleiche
-
-Vergleiche sind ein Kernbereich des Projekts.
-
-Unterstuetzt werden unter anderem:
-
-- Schiff gegen Schiff
-- Spieler gegen Spieler
-- Spieler auf gleichem Schiff
-- Werte nach Spielmodi
-- Webausgabe fuer detailliertere Ansicht
+Schiffstats und Schiffduell koennen zwischen neun PvP-, PvE- und Clanvarianten wechseln. Bestaetigte Nullmodi bleiben sichtbar; unvollstaendige Daten werden klar gekennzeichnet.
 
 ## Clan-Funktionen
 
-Friendly-Helper unterstuetzt Clan- und Communityarbeit direkt im Discord.
+Clans erhalten eigene Profile und Werkzeuge fuer den Discord-Alltag:
 
-Beispiele:
+- Mitgliederuebersichten mit Rolle und letztem Gefecht
+- interne Top-10-Ranglisten nach verschiedenen Kennzahlen
+- persoenlicher Rang eines Spielers im Clan
+- Clanrekorde der aktuellen Mitglieder
+- Clan-Wars- und Clan-Ranking-Auswertungen
+- direkte Links zu Clanprofilen und Detailseiten
 
-- Clanprofile
-- Mitgliederuebersichten
-- Clan-Leaderboards
-- Clanrang einzelner Spieler
-- Clan-Wars-Auswertungen
-- Verlinkung auf Clan-Detailseiten
+Das Clanduell stellt zwei Clans gegenueber, ohne rohe Summen als Leistungssieg zu verkaufen. Aktivitaetsquoten, typische Mitgliederwerte und Datenabdeckung werden getrennt gezeigt; private oder fehlende Daten zaehlen nicht als Null.
 
-## Rankings
+## Rankings und Ranked
 
-Rankings helfen, Spieler, Clans und Schiffe einzuordnen.
-
-Beispiele:
+Friendly-Helper bietet mehrere Einordnungen:
 
 - Spieler-Ranglisten
 - Clan-Rankings
-- Schiffs-Meta
-- Ranked-Schiffe
-- sortierbare Webtabellen
+- Schiffs-Meta mit Filtern
+- aktueller oder historisch hoechster persoenlicher Ranked-Rang
+- offizielle Rangabzeichen in Discord
 
-## Server-Stats
+Discord zeigt einen kompakten Ausschnitt und verlinkt auf die ausfuehrliche Webansicht.
 
-Der Bot kann Anzeige-Voice-Channels fuer Discord-Server verwalten.
+## Server-Stats und Clan-Stats
 
-Beispiele:
+Der Bot kann gesperrte Voice-Channels als laufende Statistik-Anzeige verwalten.
 
-- Mitglieder
-- Online
-- Playing
-- Schiffe
-- Errungenschaften
-- Kommandanten
-- Karten
-- Ping
+Server-Stats umfassen unter anderem:
 
-Server-Stats werden bewusst durch Admins gesteuert und nicht ungefragt aktiviert.
+- Mitglieder und Online-Status
+- aktuell Spielende
+- Anzahl Schiffe, Errungenschaften, Kommandanten und Karten
+- Bot-Ping und erkannte Spiele
+
+Clan-Stats zeigen Mitglieder, Aktivitaet, Siegrate und aktuelle Liga eines hinterlegten Clans.
+
+Beide Systeme starten auf neuen Servern deaktiviert. Administratoren oder Nutzer mit `Server verwalten` entscheiden ueber Aktivierung und einzelne Anzeigen.
+
+## Notification Center
+
+Acht getrennt steuerbare Module koennen Ereignisse in festgelegte Kanaele posten:
+
+- Schiff des Abends
+- neue Logbuch-Beitraege
+- neue Clanmitglieder
+- Clanaustritte
+- Spieler der Woche
+- Aufsteiger der Woche
+- erstmals im Clan erkanntes Schiff
+- neue Clanrekorde
+
+Module, Zielkanaele und verknuepfte Clans werden pro Discord-Server eingestellt. Testposts veraendern den automatischen Zeitplan nicht.
+
+## Demomodus
+
+Der Demomodus zeigt ausgewaehlte echte Bot-Befehle automatisch in einem festen Textkanal. Er unterstuetzt zunaechst 15 Befehle fuer Schiffe, Spieler, Clans, Rankings, Karten und Kommandanten.
+
+Admins bestimmen:
+
+- Zielkanal
+- Intervall zwischen zwei und 24 Stunden
+- Quelle fuer Spieler und Clans
+- jeden einzelnen teilnehmenden Befehl
+
+Die Automatik ist standardmaessig aus und verlangt vor der Aktivierung einen erfolgreichen Test im Zielkanal. Alle aktivierten Befehle kommen einmal an die Reihe, bevor die Reihenfolge neu gemischt wird. Demo-Nachrichten loesen keine Erwaehnungen aus.
 
 ## Webplattform
 
-Die Webseite ergaenzt den Bot um Detailseiten, Tabellen und erklaerende Inhalte.
+[friendly-helpers.de](https://friendly-helpers.de) ergaenzt den Bot um:
 
-Webplattform:
+- Spieler-, Clan-, Schiffs-, Karten- und Kommandantenprofile
+- Rankings und Meta-Tabellen
+- Spieler-, Schiffs- und Clanvergleiche
+- teilbare Kurzlinks
+- ein dateibasiertes Projekt-Logbuch mit RSS
+- einen vollstaendigen Befehlskatalog
 
-https://friendly-helpers.de
+Bot und Webseite verwenden dieselbe zentrale PostgreSQL-Datenbasis und dieselben Auswertungsregeln. Dadurch bleiben Links, Kennzahlen und Datenabdeckung zwischen beiden Oberflaechen konsistent.
 
-Befehlskatalog:
+## Mehrserver-Betrieb
 
-https://friendly-helpers.de/#bot-befehle
+Konfigurationen sind pro Discord-Server getrennt. Automatische Funktionen beginnen in einem sicheren, deaktivierten Ausgangszustand und werden bewusst durch die jeweilige Server-Administration freigeschaltet.

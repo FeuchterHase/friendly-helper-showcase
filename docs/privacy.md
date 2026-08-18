@@ -1,48 +1,58 @@
 # Datenschutz und Transparenz
 
-Dieses oeffentliche Showcase-Repository enthaelt ausschliesslich Dokumentation.
+Dieses oeffentliche Showcase-Repository beschreibt den Funktionsumfang von Friendly-Helper. Es ist bewusst von der produktiven Codebasis und dem laufenden Server getrennt.
 
-Es enthaelt nicht:
+## Was dieses Repository enthaelt
 
-- Bot-Token
-- API-Keys
-- Datenbanken
-- Logs
+- oeffentliche Produktdokumentation
+- eine Uebersicht der Slash-Commands
+- ausgewaehlte Beispielbilder aus Bot-Ausgaben
+- eine grobe, nicht interne Roadmap
+- das oeffentliche Showcase-Changelog
+
+## Was nicht enthalten ist
+
+- Bot-Tokens oder API-Keys
+- Passwoerter oder Umgebungsdateien
+- Datenbank-Dumps
+- Logs oder Discord-Nutzungsprotokolle
 - produktive Serverkonfiguration
-- interne Pfade
-- Crawler-/Watchdog-Implementierung
-- private Codebasis
+- interne Pfade und Betriebsanweisungen
+- Crawler-, Watchdog- oder Collector-Implementierungen
+- private Python-, JavaScript- oder Shell-Codebasis
 
-## Daten im Bot-Kontext
+Das Repository dient der transparenten Projektvorstellung, nicht der Offenlegung des Produktionssystems.
 
-Friendly-Helper arbeitet mit oeffentlich bzw. ueber Spiel-APIs verfuegbaren World-of-Warships-Daten und Discord-Serverinformationen, soweit diese fuer aktivierte Funktionen notwendig sind.
+## Verarbeitete Produktdaten
+
+Friendly-Helper arbeitet mit oeffentlich beziehungsweise ueber die World-of-Warships-API verfuegbaren Spieldaten und mit Discord-Serverinformationen, soweit diese fuer eine aktivierte Funktion erforderlich sind.
 
 Beispiele:
 
-- Spieler- und Schiffsdaten
-- Claninformationen
-- Ranglistenwerte
-- Server-Stats wie Mitglieder- oder Onlinezahlen
+- Spieler-, Schiffs- und Ranked-Daten
+- Claninformationen und aktuelle Clanmitgliedschaften
+- Ranglisten- und Vergleichswerte
+- Discord-Mitgliederzahlen oder Online-Status fuer aktivierte Server-Stats
+- pro Server konfigurierte Zielkanaele und Funktionsschalter
 
-Admin-Funktionen wie Server-Stats oder Clan-Stats werden nicht ungefragt aktiviert. Server-Admins steuern, welche Funktionen genutzt werden.
+Bot und Webplattform verwenden eine gemeinsame PostgreSQL-Datenbasis. Dieses Showcase enthaelt daraus weder Datenexporte noch Datenbankdateien.
 
-## Keine Datenbank-Dumps
+## Private oder fehlende WoWS-Profile
 
-Dieses Repository enthaelt keine produktiven Datenbankdateien.
+Ist ein Profil im Spiel privat oder sind Werte nicht verfuegbar, wird dieser Zustand gesondert behandelt. Fehlende Daten sollen nicht als Null oder als schlechte Leistung erscheinen.
 
-Ausgeschlossen sind insbesondere:
+Auch Vergleiche weisen ihre Datenabdeckung aus. Nicht auswertbare Spieler werden nicht heimlich in Leistungswerte eingerechnet.
 
-- SQLite-Dateien
-- Logs
-- Cache-Dateien
-- lokale Runtime-Daten
+## Admin-gesteuerte Automatik
 
-## Private Profile
+Server-Stats, Clan-Stats, Notifications und Demomodus starten auf neuen Discord-Servern deaktiviert. Nur Administratoren oder Nutzer mit `Server verwalten` koennen diese Systeme einstellen.
 
-Wenn ein Spielerprofil im Spiel privat ist, soll diese Einstellung respektiert werden. Die Webplattform und der Bot behandeln private oder nicht verfuegbare Daten gesondert.
+Der Demomodus verlangt vor der Aktivierung einen erfolgreichen Test im gewaehlten Kanal. Seine Nachrichten unterdruecken Erwaehnungen. Bei der zufaelligen Web-Auswahl werden ausschliesslich geeignete oeffentliche Spieler- und Clan-Eintraege verwendet.
 
-## Oeffentliche Projektpraesentation
+## Beispielbilder
 
-Das Ziel dieses Repositories ist Transparenz ueber den Funktionsumfang, nicht die Offenlegung der produktiven Infrastruktur.
+Die Screenshots in diesem Repository zeigen reale Produktansichten mit oeffentlich einsehbaren WoWS-Spieler- oder Claninformationen. Sie enthalten keine Bot-Tokens, internen Logs, Datenbankzugriffe oder privaten Serverpfade.
 
-Die eigentliche Codebasis bleibt privat.
+## Projektgrenze
+
+Die produktive Codebasis bleibt privat. Sicherheitsrelevante Details und Betriebsdaten werden nicht in das oeffentliche Showcase kopiert. Der oeffentliche Befehlskatalog und die sichtbaren Funktionen koennen jederzeit unter [friendly-helpers.de](https://friendly-helpers.de) geprueft werden.

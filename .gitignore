@@ -1,0 +1,28 @@
+# Secrets and local environment
+.env
+.env.*
+*.secret
+*.token
+token.txt
+
+# Databases, logs and runtime data
+*.sqlite
+*.sqlite3
+*.db
+*.log
+logs/
+data/
+cache/
+
+# Local tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
