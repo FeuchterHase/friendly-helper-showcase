@@ -1,58 +1,35 @@
-# Datenschutz und Transparenz
+# Privacy and publication scope
 
-Dieses oeffentliche Showcase-Repository beschreibt den Funktionsumfang von Friendly-Helper. Es ist bewusst von der produktiven Codebasis und dem laufenden Server getrennt.
+**English** · [Deutsch](privacy.de.md) · [Home](../README.md)
 
-## Was dieses Repository enthaelt
+Reviewed: 24 October 2026.
 
-- oeffentliche Produktdokumentation
-- eine Uebersicht der Slash-Commands
-- ausgewaehlte Beispielbilder aus Bot-Ausgaben
-- eine grobe, nicht interne Roadmap
-- das oeffentliche Showcase-Changelog
+This page explains the scope of our public documentation. The website's [Privacy Policy](https://friendly-helpers.de/en/privacy) and [Terms of Use](https://friendly-helpers.de/en/terms) contain the full service information and contact details.
 
-## Was nicht enthalten ist
+## What belongs in this repository
 
-- Bot-Tokens oder API-Keys
-- Passwoerter oder Umgebungsdateien
-- Datenbank-Dumps
-- Logs oder Discord-Nutzungsprotokolle
-- produktive Serverkonfiguration
-- interne Pfade und Betriebsanweisungen
-- Crawler-, Watchdog- oder Collector-Implementierungen
-- private Python-, JavaScript- oder Shell-Codebasis
+Public project descriptions, feature explanations, usage guidance, language information, public links, presentation images and a public changelog belong here. This is not an open-source distribution or a mirror of the development environment.
 
-Das Repository dient der transparenten Projektvorstellung, nicht der Offenlegung des Produktionssystems.
+All development sources remain private. We do not publish program code, working code examples, internal configurations, implementation details, credentials, private connection information, personal records, database exports, logs, backup contents or internal operating instructions. Access to this documentation does not grant a licence to private development sources or third-party materials.
 
-## Verarbeitete Produktdaten
+## Data and visibility
 
-Friendly-Helper arbeitet mit oeffentlich beziehungsweise ueber die World-of-Warships-API verfuegbaren Spieldaten und mit Discord-Serverinformationen, soweit diese fuer eine aktivierte Funktion erforderlich sind.
+Friendly Helpers uses available WoWS game, player and clan information and the Discord information needed for the features in use. Server settings, quiz participation and authorised administrative actions can involve personal data. The Privacy Policy explains these categories and their handling in detail.
 
-Beispiele:
+Private, missing or incomplete player data is distinct from a measured zero. Rankings and comparisons depend on available coverage and the selected mode. A profile becoming unavailable is not a statement about the player's performance.
 
-- Spieler-, Schiffs- und Ranked-Daten
-- Claninformationen und aktuelle Clanmitgliedschaften
-- Ranglisten- und Vergleichswerte
-- Discord-Mitgliederzahlen oder Online-Status fuer aktivierte Server-Stats
-- pro Server konfigurierte Zielkanaele und Funktionsschalter
+The Control Panel uses Discord sign-in and checks administrative access. It does not ask administrators to provide their Discord password to Friendly Helpers. Server administrators choose supported features and destinations for their own communities; installing the bot is not blanket consent to personal messages.
 
-Bot und Webplattform verwenden eine gemeinsame PostgreSQL-Datenbasis. Dieses Showcase enthaelt daraus weder Datenexporte noch Datenbankdateien.
+## Requests and account changes
 
-## Private oder fehlende WoWS-Profile
+Removing the bot, signing out or withdrawing from an event does not automatically erase every existing record. For access, correction or erasure requests, use the contact listed in the [Privacy Policy](https://friendly-helpers.de/en/privacy). Please do not include private account information, passwords or tokens in public issues or discussions.
 
-Ist ein Profil im Spiel privat oder sind Werte nicht verfuegbar, wird dieser Zustand gesondert behandelt. Fehlende Daten sollen nicht als Null oder als schlechte Leistung erscheinen.
+## Presentation images
 
-Auch Vergleiche weisen ihre Datenabdeckung aus. Nicht auswertbare Spieler werden nicht heimlich in Leistungswerte eingerechnet.
+The existing screenshots show already published German Discord examples from August 2026. They contain public WoWS player or clan names and historical values. They are not live statistics, and they do not establish the current layout or an English bot release. No new user records or private administrative views are included in this update.
 
-## Admin-gesteuerte Automatik
+## Project and third-party rights
 
-Server-Stats, Clan-Stats, Notifications und Demomodus starten auf neuen Discord-Servern deaktiviert. Nur Administratoren oder Nutzer mit `Server verwalten` koennen diese Systeme einstellen.
+Friendly Helpers is an independent community project. World of Warships, Wargaming and Discord names, logos and associated content belong to their respective rights holders. Public documentation does not turn game assets or private development sources into freely licensed software.
 
-Der Demomodus verlangt vor der Aktivierung einen erfolgreichen Test im gewaehlten Kanal. Seine Nachrichten unterdruecken Erwaehnungen. Bei der zufaelligen Web-Auswahl werden ausschliesslich geeignete oeffentliche Spieler- und Clan-Eintraege verwendet.
-
-## Beispielbilder
-
-Die Screenshots in diesem Repository zeigen reale Produktansichten mit oeffentlich einsehbaren WoWS-Spieler- oder Claninformationen. Sie enthalten keine Bot-Tokens, internen Logs, Datenbankzugriffe oder privaten Serverpfade.
-
-## Projektgrenze
-
-Die produktive Codebasis bleibt privat. Sicherheitsrelevante Details und Betriebsdaten werden nicht in das oeffentliche Showcase kopiert. Der oeffentliche Befehlskatalog und die sichtbaren Funktionen koennen jederzeit unter [friendly-helpers.de](https://friendly-helpers.de) geprueft werden.
+The [legal notice](https://friendly-helpers.de/impressum) is available in German. German versions of the [Privacy Policy](https://friendly-helpers.de/datenschutz) and [Terms of Use](https://friendly-helpers.de/nutzungsbedingungen) are also available.

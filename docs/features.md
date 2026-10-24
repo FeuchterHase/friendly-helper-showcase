@@ -1,115 +1,130 @@
 # Features
 
-Friendly-Helper richtet sich an deutschsprachige World-of-Warships-Spieler, Clans und Communitys. Der Bot beantwortet die schnelle Frage in Discord; die Webplattform liefert bei Bedarf den vollstaendigen Kontext.
+[English](features.md) · [Deutsch](features.de.md) · [Project overview](../README.md)
 
-## Spielerprofile
+**Documentation date: 24 October 2026.**
 
-Mit `/profil` entsteht eine kompakte Spieleruebersicht mit:
+Friendly Helpers connects a World of Warships Discord bot, a public website and a browser-based Control Panel. The bot gives concise answers in Discord; the website provides detailed profiles, comparisons and reference information. Administrators choose which community features to use on their server.
 
-- letztem bekannten Gefecht
-- PvP-Gefechten und Siegrate
-- FH-Rating und PR
-- aktuellem Ranked-Rang
-- meistgespieltem PvP-Schiff
-- aktueller Form aus zwei nachvollziehbaren Datenstaenden
-- direkten Links zu Top-10-Schaden, Rekorden, Ranked und Gesamtprofil
+Use the [hosted website](https://friendly-helpers.de/en/) or invite the bot through the [project overview](../README.md). This repository documents the service; development sources and deployment instructions remain private.
 
-Ergaenzend stehen neun gespeicherte Statistikmodi, persoenliche Rekorde, Errungenschaften, Trefferwerte und gespielte Schiffe zur Verfuegung. Private oder fehlende Werte werden nicht als Nullwerte dargestellt.
+## Players and statistics
 
-## Schiffsdaten und Vergleiche
+Player searches and the EU player index lead to profiles with account information, clan membership, statistics, personal records, achievements, played ships and available history. Profiles include battle distributions by nation and ship class, leading ships and links to individual ship statistics. `/profil` provides a compact Discord overview with PvP results, ratings, Ranked information, a most-played ship and recent form where comparable observations exist.
 
-Friendly-Helper verbindet technische Schiffsinformationen mit Spielerstatistiken:
+Ship statistics, ship duels and the corresponding player and clan ship views distinguish eleven modes:
 
-- Basisdaten, Bewaffnung, Verbrauchsmaterialien und Upgrades
-- Vergleich zweier Schiffe derselben oder unterschiedlicher Klassen
-- Spielerstatistik auf einem konkreten Schiff
-- direktes Schiffduell zwischen zwei Spielern
-- Top-Schaden und erweiterte Trefferwerte
-- Schiffsranglisten und serverweite Schiffs-Meta
+- PvP: overall, solo, two-player divisions and three-player divisions.
+- Co-op: overall, solo, two-player divisions and three-player divisions.
+- Operations, Clan Battles and cumulative Ranked.
 
-Schiffstats und Schiffduell koennen zwischen neun PvP-, PvE- und Clanvarianten wechseln. Bestaetigte Nullmodi bleiben sichtbar; unvollstaendige Daten werden klar gekennzeichnet.
+Cumulative Ranked statistics cover multiple seasons. Separate Ranked pages retain their season selection and season-specific ship results.
 
-## Clan-Funktionen
+Operations comparisons use available measures such as win rate, average XP and survival. The site identifies the comparison sample and its coverage. Unavailable damage figures, ratings or records are not invented. Operations and Ranked do not receive FH or PR ratings. The overall FH rating in a player profile is based on PvP random battles; it is our own orientation aid, not an official Wargaming rating.
 
-Clans erhalten eigene Profile und Werkzeuge fuer den Discord-Alltag:
+## Ships, commanders and maps
 
-- Mitgliederuebersichten mit Rolle und letztem Gefecht
-- interne Top-10-Ranglisten nach verschiedenen Kennzahlen
-- persoenlicher Rang eines Spielers im Clan
-- Clanrekorde der aktuellen Mitglieder
-- Clan-Wars- und Clan-Ranking-Auswertungen
-- direkte Links zu Clanprofilen und Detailseiten
+| Area | What you can explore |
+| --- | --- |
+| [Ships](https://friendly-helpers.de/en/ships) | Search and filters by name, nation, class and tier; ship images, descriptions, armament, survivability, mobility, concealment, consumables, upgrades and available modules. |
+| Ship details | Research relationships, aircraft and special weapon characteristics where available, plus known players and links to their ship statistics. |
+| [Commanders](https://friendly-helpers.de/en/commanders) | Portraits, nation, talents, enhanced skills, ordinary skills and rank progression. |
+| [Maps](https://friendly-helpers.de/en/maps) | Map images, descriptions and available battle information, grouped into standard maps, Operations, event maps and other maps. |
 
-Das Clanduell stellt zwei Clans gegenueber, ohne rohe Summen als Leistungssieg zu verkaufen. Aktivitaetsquoten, typische Mitgliederwerte und Datenabdeckung werden getrennt gezeigt; private oder fehlende Daten zaehlen nicht als Null.
+Relevant ship and commander pages also link to published Logbook articles. The bot provides compact ship information, filtered lists, a random ship, maps and commanders directly in Discord.
 
-## Rankings und Ranked
+## Comparisons
 
-Friendly-Helper bietet mehrere Einordnungen:
+| Tool | Purpose |
+| --- | --- |
+| [Ship comparison](https://friendly-helpers.de/en/compare) | Compare the characteristics of two ships. |
+| [Player duel](https://friendly-helpers.de/en/player-duel) | Compare two players in the same battle mode. |
+| [Ship duel](https://friendly-helpers.de/en/ship-duel) | Compare two players on the same ship and in the same mode. |
+| [Ship statistics](https://friendly-helpers.de/en/ship-stats) | Review one player's results on one ship and compare them with the available same-mode sample. |
+| [Clan duel](https://friendly-helpers.de/en/clan-duel) | Compare activity, typical member performance, Clan Battle information and data coverage. |
 
-- Spieler-Ranglisten
-- Clan-Rankings
-- Schiffs-Meta mit Filtern
-- aktueller oder historisch hoechster persoenlicher Ranked-Rang
-- offizielle Rangabzeichen in Discord
+Clan comparisons present each measure separately, without turning raw totals into an overall winner. Missing or private data are distinguished from genuine zero results. Relevant Discord commands link to the detailed web results; supported pages offer sharing links.
 
-Discord zeigt einen kompakten Ausschnitt und verlinkt auf die ausfuehrliche Webansicht.
+## Clans and rankings
 
-## Server-Stats und Clan-Stats
+Clan searches and the EU clan index provide access to clan profiles, member lists, roles, activity and battle distributions. Discord adds clan leaderboards, a player's position within a clan and records among current members.
 
-Der Bot kann gesperrte Voice-Channels als laufende Statistik-Anzeige verwalten.
+The website includes:
 
-Server-Stats umfassen unter anderem:
+- [Player rankings](https://friendly-helpers.de/en/player-rankings) with battle-mode selection and available performance measures.
+- [Clan rankings](https://friendly-helpers.de/en/clan-rankings) for known EU clans.
+- [Clan Wars](https://friendly-helpers.de/en/clan-wars) with league, division, points, battles and win rate.
+- [Ranked ships](https://friendly-helpers.de/en/ranked-ships) and season-specific Ranked ship views for individual players.
+- [Ship meta](https://friendly-helpers.de/en/ship-meta) from known EU PvP results, with filters and sample information.
+- [Ship badges](https://friendly-helpers.de/en/ship-badges) showing Expert, Class 1, Class 2 and Class 3 achievements across known player profiles.
 
-- Mitglieder und Online-Status
-- aktuell Spielende
-- Anzahl Schiffe, Errungenschaften, Kommandanten und Karten
-- Bot-Ping und erkannte Spiele
+Rankings describe the available data population. They are not a promise that every EU account has been captured or that every value updates immediately.
 
-Clan-Stats zeigen Mitglieder, Aktivitaet, Siegrate und aktuelle Liga eines hinterlegten Clans.
+## Patch Radar
 
-Beide Systeme starten auf neuen Servern deaktiviert. Administratoren oder Nutzer mit `Server verwalten` entscheiden ueber Aktivierung und einzelne Anzeigen.
+[Patch Radar](https://friendly-helpers.de/en/patch-radar) compares published ship-data versions. It shows changed ships, additions to the data catalogue and removed catalogue entries, with filters by category, tier, nation, class and ship name. Changes retain their before-and-after values where available and are classified as buffs, nerfs, mixed changes or other changes when the data supports that interpretation.
+
+A new catalogue entry does not automatically mean that a ship is already obtainable in the game. The website offers Patch Radar in German and English. The German-language bot also provides `/patchradar` and configurable Patch Radar notifications.
+
+## Logbook and public information
+
+The [Logbook](https://friendly-helpers.de/en/blog) covers Friendly Helpers, Bot & Discord, World of Warships and Where Winds Meet. It offers article search, categories, images, related reading and links to relevant ships and commanders. Released English translations are available alongside their German originals. New translations require a separate release; future articles are not automatically promised in both languages.
+
+The [German RSS feed](https://friendly-helpers.de/blog/feed.xml) provides subscription updates. Current automatic Logbook announcements use the German originals. Where Winds Meet announcements and article discussion buttons are specific to the main Friendly Helpers community.
+
+The [wiki](https://friendly-helpers.de/en/wiki), [FH rating explanation](https://friendly-helpers.de/en/fh-rating), bot guides, [privacy information](https://friendly-helpers.de/en/privacy) and [terms](https://friendly-helpers.de/en/terms) provide further orientation. The [public status page](https://friendly-helpers.de/en/status) shows the latest available service and data-update status with its check time.
+
+## Community features
+
+- **Welcome messages:** configurable text greetings for new server members.
+- **Quiz Center:** general knowledge, World of Warships and clan questions, with free questions without points or scheduled scored quiz rounds. Quiz rankings and completed-round history are available. “Ranked” in the Quiz Center means a scored quiz, not the WoWS Ranked battle mode.
+- **Demo mode:** automatic demonstrations of selected bot commands in a chosen channel. Administrators choose participating commands, sources and intervals; a successful test is required before activation.
+- **Help:** `/help` explains commands and available administration tools. A direct-message response offers orientation to the bot's intended use rather than a conversational support service.
+
+The [command reference](commands.md) lists the available Discord commands and distinguishes public commands from administration.
+
+## Server Stats and Clan Stats
+
+The bot can maintain locked voice channels as persistent statistics displays. Server Stats cover measures such as membership, online members, currently played games and reference-data counts. Clan Stats show a configured clan's membership, activity, win rate and league.
+
+Administrators choose the displays and activate each system for their server. These systems begin disabled on new servers.
 
 ## Notification Center
 
-Acht getrennt steuerbare Module koennen Ereignisse in festgelegte Kanaele posten:
+Nine modules can post to configured channels:
 
-- Schiff des Abends
-- neue Logbuch-Beitraege
-- neue Clanmitglieder
-- Clanaustritte
-- Spieler der Woche
-- Aufsteiger der Woche
-- erstmals im Clan erkanntes Schiff
-- neue Clanrekorde
+| Module | Purpose |
+| --- | --- |
+| Ship of the day/evening | A scheduled ship suggestion. |
+| Logbook | Eligible newly published articles. |
+| Patch Radar | A newly published ship-data comparison. |
+| New clan members | Detected arrivals in a linked clan. |
+| Clan departures | Detected departures from a linked clan. |
+| Player of the week | A weekly distinction based on comparable observed activity and performance. |
+| Weekly progress | A weekly distinction based on observed progress. |
+| Newly observed ship | A ship first observed in use within a linked clan. |
+| Clan records | New records among the relevant clan members. |
 
-Module, Zielkanaele und verknuepfte Clans werden pro Discord-Server eingestellt. Testposts veraendern den automatischen Zeitplan nicht.
+Weekly distinctions require enough comparable history; enabling a module does not create a past week's results. Tests of the two weekly modules use clearly labelled fictional examples. Re-enabling Logbook notifications does not send a backlog of old articles.
 
-## Demomodus
+Module settings, destination channels and linked clans are separate for each Discord server. Patch Radar is the exception to the usual disabled starting state: it is preset on for a new server but remains silent until a destination channel is configured. Inviting the bot does not automatically create channels. Administrators use the explicit setup tools where needed.
 
-Der Demomodus zeigt ausgewaehlte echte Bot-Befehle automatisch in einem festen Textkanal. Er unterstuetzt zunaechst 15 Befehle fuer Schiffe, Spieler, Clans, Rankings, Karten und Kommandanten.
+## Control Panel and external Discord servers
 
-Admins bestimmen:
+The [Control Panel](https://cp.friendly-helpers.de/) lets authorized server administrators manage supported functions after signing in with Discord. Server owners, administrators and members with **Manage Server** can manage their permitted server areas. Native Discord administration centers remain available as well.
 
-- Zielkanal
-- Intervall zwischen zwei und 24 Stunden
-- Quelle fuer Spieler und Clans
-- jeden einzelnen teilnehmenden Befehl
+The available areas include Welcome, Server Stats, Clan Stats, notifications, Demo mode and Quiz Center. Clan selections are independent for Clan Stats, notifications and clan quizzes. Settings for one Discord server do not configure another server. Standard bot commands and these supported modules can be used by external communities, subject to their permissions and configuration.
 
-Die Automatik ist standardmaessig aus und verlangt vor der Aktivierung einen erfolgreichen Test im Zielkanal. Alle aktivierten Befehle kommen einmal an die Reihe, bevor die Reihenfolge neu gemischt wird. Demo-Nachrichten loesen keine Erwaehnungen aus.
+The website has German and English editions. The Discord bot and Control Panel interfaces remain German. See [language availability](languages.md) for the full scope.
 
-## Webplattform
+## Operations Center: limited introduction
 
-[friendly-helpers.de](https://friendly-helpers.de) ergaenzt den Bot um:
+The Operations Center is in a limited introduction stage, not a generally released service. Its current scope is events within an individual Discord server, with an event board, sign-ups, expressions of interest, waiting lists and organizer tools. Optional reminders belong to this controlled scope. Complete user testing in Discord and a wider rollout are still pending.
 
-- Spieler-, Clan-, Schiffs-, Karten- und Kommandantenprofile
-- Rankings und Meta-Tabellen
-- Spieler-, Schiffs- und Clanvergleiche
-- teilbare Kurzlinks
-- ein dateibasiertes Projekt-Logbuch mit RSS
-- einen vollstaendigen Befehlskatalog
+Cross-server partnerships, external invitations, public web registration and automatic attendance detection are not released features.
 
-Bot und Webseite verwenden dieselbe zentrale PostgreSQL-Datenbasis und dieselben Auswertungsregeln. Dadurch bleiben Links, Kennzahlen und Datenabdeckung zwischen beiden Oberflaechen konsistent.
+## Data availability
 
-## Mehrserver-Betrieb
+Public WoWS statistics and game reference information are updated over time and used across the bot and website. Data age, sample size, privacy settings and incomplete coverage can affect individual views. A private profile, missing observation or unavailable measure is not evidence of zero activity.
 
-Konfigurationen sind pro Discord-Server getrennt. Automatische Funktionen beginnen in einem sicheren, deaktivierten Ausgangszustand und werden bewusst durch die jeweilige Server-Administration freigeschaltet.
+The hosted service remains the place to use these features. This public repository contains documentation and presentation assets only.

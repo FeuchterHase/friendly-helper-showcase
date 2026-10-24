@@ -1,28 +1,15 @@
-# Secrets and local environment
-.env
-.env.*
-*.secret
-*.token
-token.txt
-
-# Databases, logs and runtime data
-*.sqlite
-*.sqlite3
-*.db
-*.log
-logs/
-data/
-cache/
-
-# Local tooling
-.venv/
-venv/
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.vscode/
-.idea/
-
-# Operating system files
-.DS_Store
-Thumbs.db
+# Public presentation repository: allow only reviewed documentation and existing images.
+# Development sources, examples, configuration and runtime files must remain private.
+*
+!/.gitignore
+!/README.md
+!/README.de.md
+!/docs/
+!/docs/*.md
+!/assets/
+!/assets/friendly-helper-logo.png
+!/screenshots/
+!/screenshots/player-profile.webp
+!/screenshots/clan-duel.webp
+!/screenshots/demo-mode-status.webp
+!/screenshots/notifier-new-ship.png

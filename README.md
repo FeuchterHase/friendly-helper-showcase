@@ -1,133 +1,69 @@
 <p align="center">
-  <img src="assets/friendly-helper-logo.png" width="260" alt="Friendly-Helpers Hasenanker-Logo">
+  <img src="assets/friendly-helper-logo.png" width="240" alt="Friendly Helpers rabbit and anchor logo">
 </p>
 
-<h1 align="center">Friendly-Helper Discord-Bot</h1>
+# Friendly Helpers
 
-<p align="center">
-  Ein deutschsprachiger World-of-Warships-Bot fuer Spieler, Clans und Communitys.<br>
-  Schnelle Antworten in Discord, ausfuehrliche Auswertungen auf der Webseite.
-</p>
+**English** · [Deutsch](README.de.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/status-aktive%20Entwicklung-c5a059" alt="Status: aktive Entwicklung">
-  <img src="https://img.shields.io/badge/Slash--Commands-36-5865F2" alt="36 Slash-Commands">
-  <img src="https://img.shields.io/badge/Notification--Module-8-1f6feb" alt="8 Notification-Module">
-  <img src="https://img.shields.io/badge/Datenbasis-PostgreSQL-336791" alt="PostgreSQL-Datenbasis">
-  <img src="https://img.shields.io/badge/Spiel-World%20of%20Warships-0b7285" alt="World of Warships">
-</p>
+Friendly Helpers is our independent World of Warships community project: a public website, the **Friendly-Helper** Discord bot, player and clan statistics, game reference information, editorial articles and configurable community tools. Discord provides quick answers; the website adds detailed profiles, comparisons and explanations.
 
-> Dieses Repository ist die oeffentliche Projektvorstellung. Produktiver Quellcode, interne Infrastruktur, Zugangsdaten, Datenbanken und Betriebslogs sind bewusst nicht enthalten.
+**Documentation reviewed: 24 October 2026.** The website is available in German and English. The Discord bot and Control Panel currently use German.
 
-<p align="center">
-  <a href="https://discord.com/oauth2/authorize?client_id=1385677746847486157&permissions=2952915984&integration_type=0&scope=bot+applications.commands"><strong>Bot einladen</strong></a>
-  &nbsp;|&nbsp;
-  <a href="https://friendly-helpers.de/#bot-befehle"><strong>Befehlskatalog</strong></a>
-  &nbsp;|&nbsp;
-  <a href="https://friendly-helpers.de"><strong>Webplattform</strong></a>
-  &nbsp;|&nbsp;
-  <a href="https://discord.gg/AEFeDbAEwt"><strong>Community-Discord</strong></a>
-</p>
+> This repository contains public documentation and presentation assets only. All development sources remain private. There is no application code, executable example, internal configuration or implementation documentation here. This repository does not provide a self-hosting package.
 
-## Stand August 2026
+[English website](https://friendly-helpers.de/en/) · [Deutsche Webseite](https://friendly-helpers.de/) · [Invite the bot](https://discord.com/oauth2/authorize?client_id=1385677746847486157&permissions=2952915984&integration_type=0&scope=bot+applications.commands) · [Community Discord](https://discord.gg/AEFeDbAEwt) · [Control Panel](https://cp.friendly-helpers.de/) · [Service status](https://friendly-helpers.de/en/status)
 
-Friendly-Helper verbindet inzwischen sechs Bereiche zu einem gemeinsamen Werkzeug:
+## What the project offers
 
-| Bereich | Aktueller Umfang |
+| Area | Publicly available features |
 | --- | --- |
-| Discord-Bot | 36 globale Slash-Commands fuer Schiffe, Spieler, Clans, Rankings und Administration |
-| Spieler | Kompaktprofil, neun Statistikmodi, Rekorde, Errungenschaften, Ranked und Schiffsauswertungen |
-| Clans | Mitglieder, interne Ranglisten, Clanrekorde, Clan-Wars-Daten und fairer direkter Clanduell-Vergleich |
-| Automatisierung | Server-Stats, Clan-Stats, acht Notification-Module und ein konfigurierbarer Demomodus |
-| Webseite | Detailprofile, Ranglisten, Vergleiche, Schiffs-Meta, Logbuch, Sitemaps und teilbare Ergebnisse |
-| Datenbasis | Gemeinsame PostgreSQL-Datenhaltung fuer Bot, Webseite und Hintergrundaktualisierungen |
+| Discord | Ship information, player and clan profiles, rankings, comparisons, maps, commanders and contextual help with links to detailed web views |
+| Statistics | Player records, achievements, ship statistics, clan activity and comparisons; PvP, Co-op, Operations, Clan Battles and cumulative Ranked data where supported |
+| Game reference | Ship profiles and research information, commanders, maps, ship comparisons and filterable tables |
+| Community tools | Server and clan statistics, welcome messages, configurable notifications, demo mode and quiz features |
+| Administration | Discord sign-in to the Control Panel for authorised administrators to manage supported features on their own servers |
+| Patch Radar | Published game-version comparisons, ship changes, comparison history and optional Discord notifications |
+| Logbook | News, guides and project articles, categories, author pages, RSS and separately released English translations |
+| Website languages | German and English navigation, data pages, help pages, Logbook and Patch Radar; language-aware links and search visibility |
 
-## Was Friendly-Helper besonders macht
+The **Operations Center** is being introduced on a limited basis for organising internal gaming events on selected enabled servers. It is not a general release for every server. See the [availability overview](docs/roadmap.md).
 
-### Discord bleibt kompakt
+## Reading the statistics
 
-Die wichtigsten Werte erscheinen direkt als Embed. Buttons und verlinkte Titel fuehren von dort gezielt zu den passenden Profilen, Rankings oder Vergleichen auf [friendly-helpers.de](https://friendly-helpers.de).
+We combine WoWS information with regularly updated player and clan data. Coverage and freshness depend on the source and selected mode. Cumulative Ranked statistics and seasonal Ranked progress answer different questions. Operations does not expose every metric available for PvP. Private, missing or incomplete data must be read as such, rather than as poor performance.
 
-Beispiele:
+FH ratings are our own analysis, not an official Wargaming rating. Rankings and comparisons show their data basis and relevant limits. The [feature overview](docs/features.md) explains these distinctions.
 
-- `/profil` zeigt PvP-Werte, Ratings, Ranked, meistgespieltes Schiff und aktuelle Form.
-- `/schiffstats` und `/schiffduell` greifen auf neun gespeicherte PvP-, PvE- und Clanmodi zu.
-- `/clanduell` vergleicht Aktivitaet, typische Mitgliederwerte und Datenabdeckung ohne kuenstlichen Gesamtsieger.
-- `/ranked` zeigt aktuellen oder historisch hoechsten Rang mit direktem Link zur Webauswertung.
+## Getting started
 
-### Automatik bleibt unter Admin-Kontrolle
+Browse the website without installing anything. To use the bot, add it to a Discord server you are authorised to manage, open `/help`, and configure the features and destinations you want. Availability depends on server settings and permissions. The [usage guide](docs/usage.md) covers the first steps and the [command reference](docs/commands.md) explains the German command names in English.
 
-Server-Stats, Clan-Stats, Notifications und Demomodus starten auf neuen Servern nicht ungefragt. Administratoren oder Nutzer mit `Server verwalten` bestimmen Kanal, Umfang und Aktivierung.
+Public features are free to use. Friendly Helpers is an independent community project and is not affiliated with Wargaming or Discord. Their trademarks and game materials remain the property of their respective rights holders. See the [Terms of Use](https://friendly-helpers.de/en/terms).
 
-Der Demomodus kann 15 ausgewaehlte echte Bot-Befehle in einem festen Kanal zeigen. Vor der Aktivierung ist ein erfolgreicher Test Pflicht; Nachrichten loesen keine Erwaehnungen aus.
+## Product examples
 
-### Bot und Webseite nutzen dieselbe Grundlage
+These existing screenshots show **German Discord views from August 2026**. They illustrate the workflow; their values and layout are historical examples, not current statistics or an English bot interface.
 
-Discord ist der schnelle Einstieg. Die Webseite ergaenzt ausfuehrliche Tabellen, Diagramme, Ranglisten und teilbare Vergleiche. Beide Oberflaechen verwenden dieselbe zentrale Datenbasis und dieselben fachlichen Regeln.
-
-## Produktansichten
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="screenshots/player-profile.webp" alt="Kompaktes Friendly-Helper Spielerprofil in Discord"><br>
-      <strong>Spielerprofil</strong><br>
-      PvP, Ratings, Ranked, meistgespieltes Schiff, Form und direkte Profilwege.
-    </td>
-    <td width="50%" valign="top">
-      <img src="screenshots/clan-duel.webp" alt="Friendly-Helper Clanduell in Discord"><br>
-      <strong>Clanduell</strong><br>
-      Aktivitaet und typische Mitgliederwerte mit transparenter Datenabdeckung.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="screenshots/demo-mode-status.webp" alt="Status des Friendly-Helper Demomodus"><br>
-      <strong>Demomodus</strong><br>
-      Kanal, Intervall, Quellen und 15 einzeln schaltbare Beispielbefehle.
-    </td>
-    <td width="50%" valign="top">
-      <img src="screenshots/notifier-new-ship.png" alt="Friendly-Helper meldet ein neues Schiff im Clan"><br>
-      <strong>Notification Center</strong><br>
-      Clanereignisse werden nur bei einer tatsaechlich erkannten Aenderung gepostet.
-    </td>
-  </tr>
-</table>
-
-## Beispielhafte Commands
-
-| Command | Zweck |
+| Player profile | Clan comparison |
 | --- | --- |
-| `/profil <Spieler>` | Kompaktes Spielerprofil mit direkten Links zu vier Detailbereichen |
-| `/vergleich <Schiff1> <Schiff2>` | Technischer Schiffsvergleich mit ausfuehrlicher Webansicht |
-| `/schiffduell <Spieler1> <Spieler2> <Schiff>` | Dasselbe Schiff und derselbe Modus fuer zwei Spieler |
-| `/clanduell <Clan1> <Clan2>` | Fairer Clanvergleich ohne rohe Summenwertung |
-| `/ranked <Spieler> <Auswahl>` | Aktueller oder historisch hoechster Ranked-Rang |
-| `/notifications ...` | Acht getrennt steuerbare automatische Meldungen |
-| `/demomodus ...` | Admin-gesteuerte, wechselnde Beispiele echter Bot-Befehle |
+| ![German Discord player profile with links to web details](screenshots/player-profile.webp) | ![German Discord clan comparison with activity and coverage information](screenshots/clan-duel.webp) |
 
-Die vollstaendige Liste aller 36 Commands steht in [docs/commands.md](docs/commands.md) und auf der [Webseite](https://friendly-helpers.de/#bot-befehle).
+Further historical examples: [demo-mode settings](screenshots/demo-mode-status.webp) and [a newly detected clan ship notification](screenshots/notifier-new-ship.png).
 
-## Datenschutz und Projektgrenze
+## Documentation
 
-Dieses Showcase enthaelt ausschliesslich oeffentliche Produktdokumentation und ausgewaehlte Beispielbilder. Es enthaelt insbesondere keine Tokens, API-Keys, Datenbank-Dumps, Logs, produktive Serverkonfiguration oder private Codebasis.
+Every guide has a complete German counterpart linked at the top.
 
-Private oder nicht verfuegbare WoWS-Profile werden gesondert behandelt und nicht als Nullwerte ausgegeben. Automatische Discord-Funktionen werden pro Server bewusst konfiguriert.
+| Guide | Contents |
+| --- | --- |
+| [Features](docs/features.md) | Website, bot, statistics, content and community tools |
+| [Commands](docs/commands.md) | Public Discord commands and administrative groups |
+| [Getting started](docs/usage.md) | Hosted website, bot invitation and server setup |
+| [Project overview](docs/architecture.md) | How the public parts of Friendly Helpers work together |
+| [Languages](docs/languages.md) | German and English coverage, articles and discovery |
+| [Privacy and publication scope](docs/privacy.md) | Data transparency, contact and repository boundaries |
+| [Availability and direction](docs/roadmap.md) | Released features, limited introduction and future work |
+| [Changelog](docs/changelog.md) | Public milestones and documentation history |
 
-Mehr dazu: [docs/privacy.md](docs/privacy.md)
-
-## Dokumentation
-
-- [Features](docs/features.md)
-- [Alle Commands](docs/commands.md)
-- [Datenschutz und Transparenz](docs/privacy.md)
-- [Roadmap](docs/roadmap.md)
-- [Showcase-Changelog](docs/changelog.md)
-
-## Links
-
-- Webseite: [friendly-helpers.de](https://friendly-helpers.de)
-- Bot einladen: [Discord-Invite](https://discord.com/oauth2/authorize?client_id=1385677746847486157&permissions=2952915984&integration_type=0&scope=bot+applications.commands)
-- Community: [discord.gg/AEFeDbAEwt](https://discord.gg/AEFeDbAEwt)
-- Befehlskatalog: [friendly-helpers.de/#bot-befehle](https://friendly-helpers.de/#bot-befehle)
-- Logbuch: [friendly-helpers.de/blog](https://friendly-helpers.de/blog)
+Questions and corrections can be raised in our [community Discord](https://discord.gg/AEFeDbAEwt). For personal-data requests, use the contact in the [Privacy Policy](https://friendly-helpers.de/en/privacy); do not post account details or confidential material in public repository discussions.

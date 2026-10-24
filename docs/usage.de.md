@@ -1,0 +1,81 @@
+# Erste Schritte
+
+[English](usage.md) · [Projektübersicht](../README.de.md) · [Befehlskatalog](commands.de.md)
+
+Friendly Helpers wird als gehostetes Projekt angeboten. Nutze die Website direkt, lade Friendly-Helper auf deinen Discord-Server ein und verwalte seine Funktionen im Control Panel. Dieses Repository enthält öffentliche Dokumentation; es stellt die Software nicht zur Installation oder zum Selbsthosting bereit.
+
+Die Website bietet deutsche und englische Ansichten. Discord-Bot und Control Panel sind derzeit deutsch. Die englische Dokumentation ändert die Sprache ihrer Befehle oder Antworten nicht.
+
+## Die Website kennenlernen
+
+Öffne [friendly-helpers.de](https://friendly-helpers.de/) oder die [englische Website](https://friendly-helpers.de/en/). Entdecke Schiffe, Spieler, Clans, Ranglisten, Karten und Kommandanten, vergleiche Ergebnisse und lies das Logbuch. Für diese öffentlichen Seiten brauchst du kein Discord-Konto.
+
+## Den Bot einladen
+
+1. Öffne die offizielle [Discord-Einladung](https://discord.com/oauth2/authorize?client_id=1385677746847486157&permissions=2952915984&integration_type=0&scope=bot+applications.commands).
+2. Wähle einen Server, den du verwalten darfst, und schließe die Discord-Autorisierung ab.
+3. Verwende `/help` in einem Kanal, in dem der Bot antworten darf. Discord schlägt die verfügbaren Befehlsnamen und Optionen vor.
+4. Probiere einen Schiffs-, Spieler- oder Clanbefehl aus und folge den Weblinks für weitere Details.
+
+Der Bot benötigt keine **Administrator**-Berechtigung. Sein Zugriff auf die gewählten Kanäle muss die gewünschten Funktionen erlauben. Private Kanäle können eigene Berechtigungsanpassungen benötigen. Das Anlegen von Statistik- oder Benachrichtigungskanälen setzt die entsprechende Kanalverwaltungsberechtigung voraus.
+
+Die Einladung erstellt nicht automatisch Statistikkanäle und startet keine Begrüßungen, Quizfragen oder Vorführungen. Auf neu hinzugefügten Servern ist Patch Radar bereits eingeschaltet, bleibt aber ohne eingerichteten Zielkanal still. Prüfe diese Einstellung, wenn du Benachrichtigungsziele auswählst.
+
+## Deinen Server einrichten
+
+1. Öffne das [Control Panel](https://cp.friendly-helpers.de/).
+2. Melde dich mit Discord an und wähle deinen Server. Friendly-Helper muss dort Mitglied sein. Du musst den Server besitzen oder **Administrator** beziehungsweise **Server verwalten** haben.
+3. Öffne die gewünschte Funktion, wähle Zielkanal und Optionen und speichere deine Änderungen.
+4. Wenn ein Test angeboten wird, prüfe die markierte Ausgabe in Discord vor der regelmäßigen Nutzung. Quiz und Demomodus benötigen vor der Aktivierung einen erfolgreichen Test.
+
+Die Einrichtung ist auch direkt in Discord möglich: über `/welcome einrichten`, `/serverstats einrichten`, `/clanserverstats einrichten`, `/notifications einrichten`, `/demomodus einrichten` und `/quiz einrichten`.
+
+Die Einstellungen gelten für den ausgewählten Discord-Server. Die Clanauswahl für Clan-Statistiken, Benachrichtigungen und Clan-Quiz ist getrennt: Eine Auswahl in einem Bereich richtet die anderen nicht mit ein.
+
+## Begrüßung und Statistiken
+
+**Welcome** sendet neuen Mitgliedern eine anpassbare Textbegrüßung im gewählten Kanal. Entscheide, ob das neue Mitglied erwähnt werden soll, prüfe die Vorschau und sende vor der Aktivierung einen Test.
+
+**Server-Statistiken** zeigen ausgewählte Zahlen und Aktivitätsangaben in verwalteten Kanalnamen. **Clan-Statistiken** können Mitgliederzahlen, Aktivität, Siegrate und Liga verknüpfter Clans anzeigen. Wähle die gewünschten Anzeigen aus und gib Aktualisierungen etwas Zeit. Das Deaktivieren einer Statistik-Anzeige entfernt ihre verwalteten Kanäle.
+
+## Benachrichtigungen
+
+Wähle für jedes Modul einen Zielkanal und Status. Im Control Panel lassen sich vorhandene Ziele auswählen. Zum Anlegen der Standardkanäle verwendest du `/notifications setup` in Discord und wählst ausdrücklich die Erstellung aus.
+
+| Modul | Was Mitglieder erhalten |
+| --- | --- |
+| Schiff des Tages | Ein ausgewähltes Schiff mit wichtigen Angaben und Links. |
+| Logbuch | Neu angekündigte Beiträge aus dem Friendly-Helpers-Logbuch. |
+| Patch Radar | Eine Nachricht, wenn ein neuer Vergleich von Schiffsänderungen veröffentlicht wird. |
+| Clanbeitritte | Eine Nachricht über einen erkannten Clanbeitritt. |
+| Clanaustritte | Eine Nachricht über einen erkannten Clanaustritt. |
+| Spieler der Woche | Eine wöchentliche Auszeichnung auf Grundlage gemessener Aktivität und Leistung. |
+| Aufsteiger der Woche | Eine wöchentliche Auszeichnung für gemessenen Fortschritt. |
+| Neue Schiffsnutzung im Clan | Eine Nachricht über die erstmals beobachtete Nutzung eines Schiffs im Clan. |
+| Clanrekorde | Eine Nachricht über eine erkannte Änderung eines Clanrekords. |
+
+Clanbezogene Module benötigen eine eigene Clanauswahl und ausreichend verfügbare Daten. Wochenauszeichnungen setzen vergleichbare Beobachtungen über einen Zeitraum voraus; die Aktivierung erzeugt noch keine vollständige Vorwoche. Einzelheiten stehen im [Benachrichtigungsleitfaden mit Wochenbewertung](https://friendly-helpers.de/notifications).
+
+Logbuch-Ankündigungen wählen den jüngsten passenden Beitrag und versenden keinen Rückstau älterer Beiträge. Der Bot kündigt derzeit deutsche Originalartikel an. Where-Winds-Meet-Ankündigungen und die Logbuch-Diskussionsschaltflächen sind auf den Friendly-Helpers-Communityserver begrenzt.
+
+## Quiz und Vorführungen
+
+**Quiz:** Wähle Allgemeinwissen, World of Warships oder das Clan-Quiz. Lege einen Kanal und die passenden Optionen fest, teste und aktiviere bei Bedarf freie Fragen. Freie Fragen vergeben keine Punkte. Für eine gewertete Sitzung planst du eine Ranked-Quizrunde separat. `/quiz rangliste` und `/quiz verlauf` zeigen Punkte und bisherige Runden. Ranked-Quizpunkte sind von Ranked-Statistiken in World of Warships getrennt.
+
+**Demomodus:** Wähle einen Kanal, Spieler- und Clanquellen, ein Intervall und die gewünschten Vorführungen. Sende einen Test, prüfe das Ergebnis und aktiviere den Zeitplan. Die 16 verfügbaren Funktionen zeigen echte Botergebnisse; Demonachrichten lösen keine Erwähnungen aus. Ein Kanalwechsel erfordert einen neuen Test.
+
+## Operations Center
+
+Das Operations Center befindet sich in einer begrenzten Einführungsphase. Es unterstützt Veranstaltungen innerhalb eines einzelnen Discord-Servers mit gemeinsamem Board, Anmeldungen, Interessenmeldungen, Wartelisten und Organisatorenverwaltung. Persönliche Erinnerungen sind freiwillig. Die vollständige Pilotabnahme auf Desktop und Mobilgeräten steht noch aus.
+
+Die Verwaltungsrechte sind enger als bei gewöhnlichen Einstellungen: Serverinhaber, Administratoren und ausdrücklich freigegebene Organisatoren verwalten Veranstaltungen. **Server verwalten** allein reicht dafür nicht. Netzwerkpartnerschaften, externe Einladungen, Teilnehmeranmeldungen auf der Website und automatische Anwesenheitserfassung sind derzeit nicht verfügbar.
+
+## Wenn etwas fehlt
+
+- **Der Server fehlt im Control Panel:** Prüfe, ob der Bot noch Mitglied ist und dein Discord-Konto die erforderlichen Serverrechte besitzt.
+- **Ein Kanal fehlt oder ein Beitrag kommt nicht an:** Prüfe den Kanalzugriff des Bots, den gewählten Zielkanal und den Status der Funktion. Clanmodule können außerdem auf ausreichende Daten warten.
+- **Eine längere Übersicht kommt nicht an:** Erlaube Direktnachrichten des Bots und versuche den Befehl erneut.
+- **Ein Spieler liefert kein nutzbares Ergebnis:** Prüfe, ob das Profil öffentlich ist und Daten für den gewählten Modus vorliegen. Fehlende Daten sind kein Nullwert.
+- **Du brauchst Hilfe:** Beginne mit `/help` und dem [Befehlskatalog](commands.de.md). Bei Servereinstellungen helfen die Administratoren deines Servers. Projektfeedback kannst du über die [öffentlichen Issues](https://github.com/FeuchterHase/friendly-helper-showcase/issues) geben.
+
+Die automatische Direktnachricht von Friendly-Helper dient nur der Orientierung. Sie führt kein Supportgespräch und leitet deine Nachricht nicht weiter. Die [Datenschutzhinweise](privacy.de.md) verlinken die öffentliche Erklärung des Projekts.

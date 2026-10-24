@@ -1,65 +1,53 @@
-# Showcase-Changelog
+# Public project changelog
 
-Dieses Changelog beschreibt oeffentlich relevante Produkt- und Showcase-Aenderungen. Interne Commits, Serverarbeiten und private Implementierungsdetails werden hier nicht gespiegelt.
+**English** · [Deutsch](changelog.de.md) · [Home](../README.md)
 
-## 2026-08-18
+This changelog records public product milestones and documentation changes. It is not a copy of private commits, operational work or implementation history. A documentation refresh date is not the release date of every feature it describes.
 
-### Added
+## 24 October 2026 — comprehensive documentation refresh
 
-- aktuelles Friendly-Helpers-Logo auf der Repository-Startseite
-- echte Produktansichten fuer Spielerprofil, Clanduell, Demomodus und Notification Center
-- Demomodus mit 15 einzeln schaltbaren Beispielbefehlen in Features und Command-Dokumentation
-- aktueller Abschnitt zu zentraler PostgreSQL-Datenhaltung und gemeinsamer Bot-/Weblogik
-- erreichte Produktmeilensteine in der Roadmap
+- Reframed the project around the website, bot, statistics, editorial content and community tools.
+- Added an English main README and complete German counterpart; all documentation guides are available in both languages.
+- Updated feature and command references, including quiz, Control Panel and Patch Radar.
+- Added hosted-service onboarding, a conceptual project overview and a language-coverage guide.
+- Documented cumulative Ranked separately from seasonal progress, and the metric limits of Operations statistics.
+- Described the Operations Center as a limited introduction and distinguished future bot translation from the released English website.
+- Updated privacy and publication boundaries: all program code, executable examples, configurations and implementation details remain private.
+- Removed stale command-count badges and dated the retained screenshots as August examples.
 
-### Changed
+## September–October 2026 — developments since the previous showcase
 
-- README vollstaendig auf den Stand August 2026 gebracht
-- Command-Katalog von der alten Auswahl auf alle 36 globalen Slash-Command-Gruppen erweitert
-- acht Notification-Module, fuenf Admin-Systeme und deren sicherer Ausgangszustand dokumentiert
-- Spielerprofil, Ranked, neun Schiffsdatenmodi und Clanduell als zentrale Produktfunktionen ergaenzt
-- Datenschutzseite um Datenabdeckung, private Profile, Admin-Berechtigungen und Beispielbilder erweitert
-- veraltete Roadmap-Punkte in erreichte, laufende und naechste Schritte aufgeteilt
+- Expanded ship information and research views, with richer game reference material.
+- Published Patch Radar game-version comparisons and their history, with a bot command and a ninth notification module.
+- Extended community and administration features through the Control Panel, welcome functions and Quiz Center.
+- Improved WoWS quiz variety and the handling of quiz rounds and answers.
+- Improved player and ship data freshness, Operations comparisons and cumulative Ranked coverage across relevant statistics views.
+- Made weekly clan notifications more transparent about activity, coverage and comparison periods.
+- Expanded the Logbook with author information, pagination, article navigation and links between articles and ship or commander profiles; added desktop previews for linked ships.
+- Introduced the Operations Center on a limited basis; broader rollout remains separate.
+- Released the English website, bilingual Logbook workflow and English Patch Radar. English desktop search and international search-engine publication followed by 24 October.
+- Improved navigation, data availability handling and public status information.
 
-### Notes
+## 18 August 2026 — previous comprehensive showcase update
 
-- Showcase enthaelt weiterhin keinen produktiven Quellcode
-- keine Tokens, API-Keys, Datenbanken, Logs oder Serverkonfiguration aufgenommen
-- alle Bilder stammen aus bereits sichtbaren Produktansichten
+- Added the current project logo and real Discord examples for profiles, clan comparisons, demo mode and notifications.
+- Updated the then-current catalogue to 36 command groups and eight notification modules.
+- Documented player profiles, Ranked progress, the then-supported nine ship-statistics modes and clan comparisons.
+- Added demo mode with 15 selectable command examples and expanded privacy and roadmap pages.
+- Described the shared information basis of bot, website and background updates.
 
-## Juli und August 2026
+These counts describe the August snapshot, not today's feature inventory.
 
-### Product Milestones
+## July–August 2026 — earlier public milestones
 
-- Webseite, Bot und Hintergrundjobs auf eine gemeinsame PostgreSQL-Datenhaltung umgestellt
-- Friendly-Helpers Logbuch mit RSS, Kategorien und Discord-Anbindung gestartet
-- persoenlichen Ranked-Rang als Web- und Botfunktion ergaenzt
-- Spieler- und Clanprofile um bessere Navigation und Gefechtsverteilungen erweitert
-- Schiffstats und Schiffduell auf neun PvP-, PvE- und Clanmodi ausgebaut
-- Clanduell fuer Discord und Webseite veroeffentlicht
-- kompakten `/profil`-Command mit vier direkten Detailwegen ergaenzt
-- konfigurierbaren Demomodus vorbereitet und sichtbar getestet
+- Shared data foundation for the website, bot and background updates.
+- Logbook with RSS, categories and Discord announcements.
+- Personal Ranked progress, improved profiles, clan comparisons and the compact player-profile command.
+- Expanded ship statistics and configurable demo mode.
 
-## 2026-06-20
+## 20 June 2026 — initial showcase
 
-### Changed
-
-- Botname in der oeffentlichen Dokumentation auf `Friendly-Helper` geschaerft
-- Bot-Invite, Community-Discord und Web-Befehlskatalog ergaenzt
-- Command-Uebersicht an die damalige Webseite angeglichen
-
-### Added
-
-- oeffentliches Showcase-Repository vorbereitet
-- README als GitHub-Landingpage erstellt
-- Feature-Uebersicht angelegt
-- Command-Uebersicht angelegt
-- Datenschutzseite angelegt
-- Roadmap angelegt
-- Screenshot-Ordner als Platzhalter angelegt
-
-### Notes
-
-- keine produktive Codebasis enthalten
-- keine Tokens, API-Keys, Datenbanken oder Logs enthalten
-- Repository dient ausschliesslich der Projektpraesentation
+- Created the public README, feature and command references, privacy page and roadmap.
+- Added the bot invite, community Discord and website command catalogue.
+- Clarified the bot name Friendly-Helper.
+- Established the public presentation repository separately from private development sources.

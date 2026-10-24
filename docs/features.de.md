@@ -1,0 +1,130 @@
+# Funktionen
+
+[English](features.md) · [Deutsch](features.de.md) · [Projektübersicht](../README.de.md)
+
+**Dokumentationsstand: 24. Oktober 2026.**
+
+Friendly Helpers verbindet einen World-of-Warships-Discord-Bot, eine öffentliche Webseite und ein Control Panel im Browser. Der Bot liefert kompakte Antworten in Discord; die Webseite ergänzt ausführliche Profile, Vergleiche und Nachschlageinformationen. Die Administration entscheidet, welche Community-Funktionen auf ihrem Server genutzt werden.
+
+Die Funktionen stehen auf der [betriebenen Webseite](https://friendly-helpers.de/) bereit; die Bot-Einladung findet sich in der [Projektübersicht](../README.de.md). Dieses Repository dokumentiert den Dienst. Entwicklungsquellen und Bereitstellungsanleitungen bleiben privat.
+
+## Spieler und Statistiken
+
+Spielersuche und EU-Spielerindex führen zu Profilen mit Accountinformationen, Clanmitgliedschaft, Statistiken, persönlichen Rekorden, Errungenschaften, gespielten Schiffen und verfügbaren Verlaufsdaten. Dazu kommen Gefechtsverteilungen nach Nation und Schiffsklasse, führende Schiffe und Links zu einzelnen Schiffsauswertungen. `/profil` liefert in Discord eine kompakte Übersicht mit PvP-Ergebnissen, Ratings, Ranked-Informationen, dem meistgespielten Schiff und der aktuellen Form, sofern vergleichbare Beobachtungen vorliegen.
+
+Schiffstats, Schiffduell und die entsprechenden Schiffsansichten von Spielern und Clans unterscheiden elf Modi:
+
+- PvP: gesamt, solo, Zweierdivision und Dreierdivision.
+- Co-op: gesamt, solo, Zweierdivision und Dreierdivision.
+- Unternehmen, Clangefechte und Ranked gesamt.
+
+Ranked-Gesamtstatistiken umfassen mehrere Saisons. Die gesonderten Ranked-Seiten behalten ihre Saisonauswahl und saisonbezogenen Schiffsergebnisse.
+
+Unternehmen-Vergleiche verwenden verfügbare Kennzahlen wie Siegrate, durchschnittliche EP und Überlebensrate. Die Webseite benennt die Vergleichsstichprobe und ihre Abdeckung. Fehlende Schadenswerte, Ratings oder Rekorde werden nicht erfunden. Unternehmen und Ranked erhalten keine FH- oder PR-Wertung. Der FH-Gesamtwert im Spielerprofil basiert auf PvP-Zufallsgefechten; er ist unsere eigene Orientierungshilfe und kein offizielles Wargaming-Rating.
+
+## Schiffe, Kommandanten und Karten
+
+| Bereich | Verfügbare Informationen |
+| --- | --- |
+| [Schiffe](https://friendly-helpers.de/ships) | Suche und Filter nach Name, Nation, Klasse und Stufe; Schiffsabbildungen, Beschreibungen, Bewaffnung, Überlebensfähigkeit, Beweglichkeit, Verborgenheit, Verbrauchsmaterialien, Verbesserungen und verfügbare Module. |
+| Schiffsdetails | Forschungsverbindungen, Flugzeuge und besondere Waffeneigenschaften, soweit verfügbar, sowie bekannte Spieler und Links zu ihren Schiffstats. |
+| [Kommandanten](https://friendly-helpers.de/kommandanten) | Porträts, Nation, Talente, verbesserte und normale Fertigkeiten sowie Ranglaufbahn. |
+| [Karten](https://friendly-helpers.de/karten) | Kartenbilder, Beschreibungen und verfügbare Gefechtsinformationen, gegliedert in Standardkarten, Unternehmen, Eventkarten und weitere Karten. |
+
+Passende Schiffs- und Kommandantenseiten verlinken außerdem veröffentlichte Logbuchartikel. Der Bot zeigt kompakte Schiffsinformationen, gefilterte Listen, ein Zufallsschiff, Karten und Kommandanten direkt in Discord.
+
+## Vergleiche
+
+| Werkzeug | Zweck |
+| --- | --- |
+| [Schiffsvergleich](https://friendly-helpers.de/vergleich) | Eigenschaften zweier Schiffe gegenüberstellen. |
+| [Spielerduell](https://friendly-helpers.de/spielerduell) | Zwei Spieler im selben Gefechtsmodus vergleichen. |
+| [Schiffduell](https://friendly-helpers.de/schiffduell) | Zwei Spieler auf demselben Schiff und im selben Modus vergleichen. |
+| [Schiffstats](https://friendly-helpers.de/schiffstats) | Die Ergebnisse eines Spielers auf einem Schiff betrachten und mit der verfügbaren Stichprobe im selben Modus vergleichen. |
+| [Clanduell](https://friendly-helpers.de/clanduell) | Aktivität, typische Mitgliederleistung, Clangefechtsinformationen und Datenabdeckung gegenüberstellen. |
+
+Clanvergleiche zeigen die einzelnen Kennzahlen getrennt, ohne aus bloßen Summen einen künstlichen Gesamtsieger zu bestimmen. Fehlende oder private Daten bleiben von tatsächlichen Nullwerten unterscheidbar. Passende Discord-Befehle verlinken die ausführlichen Webauswertungen; unterstützte Seiten bieten Links zum Teilen.
+
+## Clans und Ranglisten
+
+Clansuche und EU-Clanindex erschließen Clanprofile, Mitgliederlisten, Rollen, Aktivität und Gefechtsverteilungen. Discord ergänzt Clanranglisten, den persönlichen Rang innerhalb eines Clans und Rekorde der aktuellen Mitglieder.
+
+Die Webseite bietet:
+
+- [Spieler-Rankings](https://friendly-helpers.de/player-rankings) mit Modusauswahl und verfügbaren Leistungswerten.
+- [Clan-Rankings](https://friendly-helpers.de/clan-rankings) für bekannte EU-Clans.
+- [Clan Wars](https://friendly-helpers.de/clan-wars) mit Liga, Division, Punkten, Gefechten und Siegrate.
+- [Ranked-Schiffe](https://friendly-helpers.de/ranked-schiffe) sowie saisonbezogene Ranked-Schiffsansichten einzelner Spieler.
+- [Schiffs-Meta](https://friendly-helpers.de/schiffs-meta) aus bekannten EU-PvP-Ergebnissen, mit Filtern und Angaben zur Stichprobe.
+- [Schiffs-Abzeichen](https://friendly-helpers.de/schiffs-abzeichen) für Experten-, Klasse-1-, Klasse-2- und Klasse-3-Abzeichen aus bekannten Spielerprofilen.
+
+Ranglisten beschreiben den verfügbaren Datenbestand. Sie versprechen weder die vollständige Erfassung aller EU-Accounts noch eine sofortige Aktualisierung jedes Werts.
+
+## Patch Radar
+
+Der [Patch Radar](https://friendly-helpers.de/patch-radar) vergleicht veröffentlichte Schiffsdatenstände. Er zeigt geänderte Schiffe, neue Datenkatalogeinträge und entfernte Katalogeinträge, mit Filtern nach Kategorie, Stufe, Nation, Klasse und Schiffsname. Änderungen behalten ihre Vorher-/Nachher-Werte, soweit vorhanden, und werden als Buff, Nerf, gemischte oder sonstige Änderung eingeordnet, sofern die Daten diese Aussage tragen.
+
+Ein neuer Katalogeintrag bedeutet nicht automatisch, dass ein Schiff bereits im Spiel erhältlich ist. Die Webseite bietet den Patch Radar auf Deutsch und Englisch. Der deutschsprachige Bot ergänzt `/patchradar` und einstellbare Patch-Radar-Benachrichtigungen.
+
+## Logbuch und öffentliche Informationen
+
+Das [Logbuch](https://friendly-helpers.de/blog) behandelt Friendly Helpers, Bot & Discord, World of Warships und Where Winds Meet. Es bietet Artikelsuche, Kategorien, Bilder, verwandte Beiträge und Links zu passenden Schiffen und Kommandanten. Freigegebene englische Übersetzungen stehen neben ihren deutschen Originalen bereit. Neue Übersetzungen benötigen eine eigene Freigabe; künftige Artikel werden nicht automatisch in beiden Sprachen zugesagt.
+
+Der [deutsche RSS-Feed](https://friendly-helpers.de/blog/feed.xml) ermöglicht das Abonnieren neuer Beiträge. Automatische Logbuchmeldungen verwenden derzeit die deutschen Originale. Where-Winds-Meet-Ankündigungen und Diskussionsbuttons zu Artikeln sind auf die Friendly-Helpers-Hauptcommunity begrenzt.
+
+[Wiki](https://friendly-helpers.de/wiki), [FH-Rating-Erklärung](https://friendly-helpers.de/fh-rating), Bot-Handbücher, [Datenschutzhinweise](https://friendly-helpers.de/datenschutz) und [Nutzungsbedingungen](https://friendly-helpers.de/nutzungsbedingungen) geben weitere Orientierung. Die [öffentliche Statusseite](https://friendly-helpers.de/status) zeigt den zuletzt verfügbaren Dienst- und Datenaktualisierungsstatus samt Prüfzeitpunkt.
+
+## Community-Funktionen
+
+- **Begrüßungen:** einstellbare Textnachrichten für neue Servermitglieder.
+- **Quiz Center:** Allgemeinwissen, World of Warships und Clanfragen, mit freien Fragen ohne Punkte oder geplanten gewerteten Quizrunden. Quizranglisten und die Historie abgeschlossener Runden sind verfügbar. „Ranked“ bezeichnet im Quiz Center ein gewertetes Quiz, nicht den WoWS-Gefechtsmodus.
+- **Demomodus:** automatische Vorführungen ausgewählter Bot-Befehle in einem festgelegten Kanal. Die Administration bestimmt Befehle, Quellen und Intervalle; vor der Aktivierung ist ein erfolgreicher Test erforderlich.
+- **Hilfe:** `/help` erklärt Befehle und verfügbare Verwaltungswerkzeuge. Eine Antwort auf Direktnachrichten gibt Orientierung zur vorgesehenen Bot-Nutzung und ist kein persönlicher Supportchat.
+
+Die [Befehlsreferenz](commands.de.md) führt die verfügbaren Discord-Befehle auf und unterscheidet öffentliche Befehle von der Administration.
+
+## Server-Stats und Clan-Stats
+
+Der Bot kann gesperrte Sprachkanäle als dauerhaft sichtbare Statistikanzeigen pflegen. Server-Stats umfassen beispielsweise Mitglieder, Onlinestatus, aktuell gespielte Spiele und Anzahlen aus den Referenzdaten. Clan-Stats zeigen Mitgliederzahl, Aktivität, Siegrate und Liga eines hinterlegten Clans.
+
+Die Administration wählt die Anzeigen und aktiviert jedes System für ihren Server. Auf neuen Servern beginnen beide Systeme deaktiviert.
+
+## Notification Center
+
+Neun Module können in festgelegte Kanäle posten:
+
+| Modul | Zweck |
+| --- | --- |
+| Schiff des Tages/Abends | Ein geplanter Schiffsvorschlag. |
+| Logbuch | Dafür freigegebene neue Artikel. |
+| Patch Radar | Ein neu veröffentlichter Schiffsdatenvergleich. |
+| Neue Clanmitglieder | Erkannte Beitritte zu einem verknüpften Clan. |
+| Clanaustritte | Erkannte Austritte aus einem verknüpften Clan. |
+| Spieler der Woche | Wochenauszeichnung anhand vergleichbarer beobachteter Aktivität und Leistung. |
+| Aufsteiger der Woche | Wochenauszeichnung anhand beobachteter Fortschritte. |
+| Neu erkanntes Schiff | Ein erstmals innerhalb eines verknüpften Clans beobachteter Schiffseinsatz. |
+| Clanrekorde | Neue Rekorde der betreffenden Clanmitglieder. |
+
+Wochenauszeichnungen benötigen ausreichend vergleichbare Historie. Eine Aktivierung erzeugt keine Ergebnisse für die vergangene Woche. Tests der beiden Wochenmodule verwenden deutlich gekennzeichnete fiktive Beispiele. Das erneute Einschalten der Logbuchmeldungen versendet keinen Rückstau alter Artikel.
+
+Module, Zielkanäle und verknüpfte Clans werden für jeden Discord-Server getrennt eingestellt. Der Patch Radar bildet die Ausnahme vom üblichen deaktivierten Ausgangszustand: Auf einem neuen Server ist er voreingeschaltet, bleibt aber ohne festgelegten Zielkanal still. Die Bot-Einladung erstellt keine Kanäle automatisch. Dafür nutzt die Administration bei Bedarf die ausdrücklichen Einrichtungswerkzeuge.
+
+## Control Panel und externe Discord-Server
+
+Im [Control Panel](https://cp.friendly-helpers.de/) verwaltet die berechtigte Serveradministration unterstützte Funktionen nach der Anmeldung mit Discord. Serverinhaber, Administratoren und Mitglieder mit **Server verwalten** können ihre freigegebenen Serverbereiche bedienen. Die nativen Verwaltungscenter in Discord bleiben ebenfalls verfügbar.
+
+Zu den Bereichen gehören Begrüßung, Server-Stats, Clan-Stats, Benachrichtigungen, Demomodus und Quiz Center. Die Clanauswahl erfolgt für Clan-Stats, Benachrichtigungen und Clanquiz unabhängig. Einstellungen eines Discord-Servers konfigurieren keinen anderen Server. Externe Communitys können die normalen Bot-Befehle und diese unterstützten Module entsprechend ihren Berechtigungen und Einstellungen nutzen.
+
+Die Webseite besitzt eine deutsche und eine englische Fassung. Die Oberflächen des Discord-Bots und des Control Panels bleiben deutsch. Den vollständigen Umfang beschreibt die [Sprachübersicht](languages.de.md).
+
+## Operations Center: begrenzte Einführung
+
+Das Operations Center befindet sich in einer begrenzten Einführung und ist kein allgemein freigegebener Dienst. Sein derzeitiger Umfang umfasst Veranstaltungen innerhalb eines einzelnen Discord-Servers mit Terminboard, Zusagen, Interessensbekundungen, Warteliste und Organisatorenwerkzeugen. Optionale Erinnerungen gehören zu diesem kontrollierten Umfang. Vollständige Nutzertests in Discord und eine breitere Freigabe stehen noch aus.
+
+Serverübergreifende Partnerschaften, externe Einladungen, öffentliche Webanmeldung und automatische Anwesenheitserkennung sind keine freigegebenen Funktionen.
+
+## Datenverfügbarkeit
+
+Öffentliche WoWS-Statistiken und Spielreferenzen werden fortlaufend aktualisiert und in Bot und Webseite verwendet. Datenalter, Stichprobengröße, Privatsphäreeinstellungen und unvollständige Abdeckung können einzelne Ansichten beeinflussen. Ein privates Profil, eine fehlende Beobachtung oder eine nicht verfügbare Kennzahl belegen keine Nullaktivität.
+
+Die Funktionen werden über den betriebenen Dienst genutzt. Dieses öffentliche Repository enthält ausschließlich Dokumentation und Präsentationsmaterial.

@@ -1,45 +1,32 @@
-# Roadmap
+# Availability and direction
 
-Friendly-Helper befindet sich in aktiver Entwicklung. Diese Roadmap beschreibt oeffentlich sichtbare Produktziele und keine internen Implementierungs- oder Serverdetails.
+**English** · [Deutsch](roadmap.de.md) · [Home](../README.md)
 
-## Erreichte Meilensteine bis August 2026
+Reviewed: 24 October 2026. This page distinguishes released capabilities from limited availability and future work. It does not promise release dates.
 
-- zentrale PostgreSQL-Datenhaltung fuer Bot, Webseite und Hintergrundaktualisierungen
-- 36 globale Slash-Commands
-- kompaktes Spielerprofil mit direkten Weblinks
-- aktueller und historisch hoechster Ranked-Rang in Discord
-- Schiffsstatistiken und Schiffduell in neun PvP-, PvE- und Clanmodi
-- fairer Clanduell-Vergleich in Bot und Web
-- Spieler-, Clan- und Schiffs-Ranglisten
-- acht getrennt steuerbare Notification-Module
-- Server-Stats und Clan-Stats mit sicherem, deaktiviertem Ausgangszustand
-- konfigurierbarer Demomodus mit 15 echten Beispielbefehlen
-- oeffentliches Projekt-Logbuch mit RSS und teilbaren Artikeln
-- erste englische Vorschau der Startseite
+## Released
 
-## Aktuell im Fokus
+- Public German and English website with language navigation and search-engine discoverability.
+- Player, clan and ship profiles, records, rankings and comparisons, with coverage-aware statistics.
+- Cumulative Ranked support and separate seasonal Ranked views; Operations support with its own metric limits.
+- Expanded ship reference information, commanders and maps.
+- German Discord bot with linked web details and server-specific administration.
+- Control Panel for supported server settings, including welcome, statistics, notifications, demo and quiz features.
+- Nine notification modules, including published Patch Radar comparisons.
+- Community quiz features, free play and ranked rounds with their own rules.
+- Logbook publishing, author pages, categories, RSS and released English translations.
+- Public status pages and desktop search assistance in German and English.
 
-- Datenfrische und Datenabdeckung weiter sichtbar machen
-- Bot- und Webausgaben fachlich konsistent halten
-- Demomodus im echten Mehrserver-Betrieb beobachten und behutsam erweitern
-- Erklaerungen zu Ratings, Rankings und Vergleichswerten verbessern
-- Navigation zwischen Spieler-, Clan-, Schiffs- und Vergleichsseiten weiter verkuerzen
-- Monitoring und automatische Datenaktualisierungen belastbar halten
+## Limited introduction
 
-## Naechste sinnvolle Schritte
+The Operations Center supports internal event organisation on selected enabled servers. Event details, registrations and organiser controls are part of that limited introduction. Full pilot evaluation and a general rollout are still outstanding. Server partnerships, cross-server invitations and public participant registration on the website are not available features.
 
-- weitere echte Beispielbilder und kurze Nutzungsszenarien im Showcase
-- bessere Einstiegsdokumentation fuer neue Discord-Server
-- englische Vorschau schrittweise auf weitere geeignete Seiten ausweiten
-- Filter und Einordnungshilfen fuer Web-Ranglisten erweitern
-- oeffentliche Statusinformationen fuer zentrale Bot- und Webfunktionen pruefen
-- weitere Notification- und Demo-Ideen nur dort ergaenzen, wo sie einen klaren Communitynutzen haben
+## Not yet available
 
-## Produktgrundsaetze
+An English-language Discord bot is planned. The current bot and Control Panel remain German. English website availability does not imply English bot responses or automatic translation of every future article.
 
-- Neue Automatik startet nicht ungefragt.
-- Discord-Ausgaben bleiben kompakt; Details gehoeren in die Webansicht.
-- Private oder fehlende Daten werden nicht zu Nullwerten umgedeutet.
-- Vergleiche zeigen einzelne Kennzahlen und Datenabdeckung statt kuenstlicher Gesamtsieger.
-- Neue Funktionen werden in kleinen sichtbaren Schritten getestet.
-- Datenschutz, Nachvollziehbarkeit und Betriebsstabilitaet zaehlen genauso wie neue Features.
+## Continuing work
+
+We continue improving data coverage and freshness, understandable comparisons, multilingual content and navigation, and the usability of server tools. Broader availability of functions in limited use depends on their evaluation. Unreleased experiments and internal plans are not advertised as services.
+
+The [feature overview](features.md) describes the available behaviour; the [public status page](https://friendly-helpers.de/en/status) describes current operational status. A roadmap entry does not establish that a feature is enabled on a particular Discord server.
