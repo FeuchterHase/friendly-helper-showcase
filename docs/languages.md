@@ -7,7 +7,8 @@ As of 14 November 2026, the website, regular Control Panel screens and Discord b
 | Area | Language availability |
 | --- | --- |
 | Website navigation, homepage and Wiki | German and English |
-| Ships, commanders and maps | German and English |
+| Ships and commanders | German and English |
+| Maps | German; the English map page is temporarily unavailable as of 14 November |
 | Player and clan pages, Clan Center, rankings, comparisons and statistics tools | German and English |
 | Bot Center, invitation guidance, Patch Radar, FH rating explanation and public status page | German and English |
 | FH Mods | German and English |

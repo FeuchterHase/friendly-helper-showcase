@@ -7,7 +7,8 @@ Stand 14. November 2026 unterstützen Website, reguläre Control-Panel-Oberfläc
 | Bereich | Sprachverfügbarkeit |
 | --- | --- |
 | Webnavigation, Startseite und Wiki | Deutsch und Englisch |
-| Schiffe, Kommandanten und Karten | Deutsch und Englisch |
+| Schiffe und Kommandanten | Deutsch und Englisch |
+| Karten | Deutsch; die englische Kartenansicht ist zum Stand 14. November vorübergehend nicht verfügbar |
 | Spieler- und Clanseiten, Clan Center, Ranglisten, Vergleiche und Statistikwerkzeuge | Deutsch und Englisch |
 | Bot Center, Einladungsführung, Patch Radar, FH-Rating-Erklärung und öffentliche Statusseite | Deutsch und Englisch |
 | FH Mods | Deutsch und Englisch |

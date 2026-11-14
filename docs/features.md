@@ -31,7 +31,7 @@ Operations comparisons use available measures such as win rate, average XP and s
 | [Ships](https://friendly-helpers.de/en/ships) | Search and filters by name, nation, class and tier; ship images, descriptions, armament, survivability, mobility, concealment, consumables, upgrades and available modules. |
 | Ship details | Research relationships, aircraft and special weapon characteristics where available, plus known players and links to their ship statistics. |
 | [Commanders](https://friendly-helpers.de/en/commanders) | Portraits, nation, talents, enhanced skills, ordinary skills and rank progression. |
-| [Maps](https://friendly-helpers.de/en/maps) | Map images, descriptions and available battle information, grouped into standard maps, Operations, event maps and other maps. |
+| [Maps (German)](https://friendly-helpers.de/karten) | Map images, descriptions and available battle information, grouped into standard maps, Operations, event maps and other maps. The English map page is temporarily unavailable as of 14 November; use the German view. |
 
 Relevant ship and commander pages also link to published Logbook articles. The bot provides compact ship information, filtered lists, a random ship, maps and commanders directly in Discord.
 

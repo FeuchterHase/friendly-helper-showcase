@@ -31,7 +31,7 @@ Unternehmen-Vergleiche verwenden verfügbare Kennzahlen wie Siegrate, durchschni
 | [Schiffe](https://friendly-helpers.de/ships) | Suche und Filter nach Name, Nation, Klasse und Stufe; Schiffsabbildungen, Beschreibungen, Bewaffnung, Überlebensfähigkeit, Beweglichkeit, Verborgenheit, Verbrauchsmaterialien, Verbesserungen und verfügbare Module. |
 | Schiffsdetails | Forschungsverbindungen, Flugzeuge und besondere Waffeneigenschaften, soweit verfügbar, sowie bekannte Spieler und Links zu ihren Schiffstats. |
 | [Kommandanten](https://friendly-helpers.de/kommandanten) | Porträts, Nation, Talente, verbesserte und normale Fertigkeiten sowie Ranglaufbahn. |
-| [Karten](https://friendly-helpers.de/karten) | Kartenbilder, Beschreibungen und verfügbare Gefechtsinformationen, gegliedert in Standardkarten, Unternehmen, Eventkarten und weitere Karten. |
+| [Karten](https://friendly-helpers.de/karten) | Kartenbilder, Beschreibungen und verfügbare Gefechtsinformationen, gegliedert in Standardkarten, Unternehmen, Eventkarten und weitere Karten. Die englische Kartenansicht ist zum Stand 14. November vorübergehend nicht verfügbar; die deutsche Ansicht bleibt nutzbar. |
 
 Passende Schiffs- und Kommandantenseiten verlinken außerdem veröffentlichte Logbuchartikel. Der Bot zeigt kompakte Schiffsinformationen, gefilterte Listen, ein Zufallsschiff, Karten und Kommandanten direkt in Discord.
 
