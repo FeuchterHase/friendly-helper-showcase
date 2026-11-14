@@ -4,7 +4,7 @@
 
 Friendly Helpers wird als gehostetes Projekt angeboten. Nutze die Website direkt, lade Friendly-Helper auf deinen Discord-Server ein und verwalte seine Funktionen im Control Panel. Dieses Repository enthält öffentliche Dokumentation; es stellt die Software nicht zur Installation oder zum Selbsthosting bereit.
 
-Die Website bietet deutsche und englische Ansichten. Discord-Bot und Control Panel sind derzeit deutsch. Die englische Dokumentation ändert die Sprache ihrer Befehle oder Antworten nicht.
+Website, Discord-Bot und reguläre Control-Panel-Oberflächen unterstützen Deutsch und Englisch. Websprache, persönliche Control-Panel-Sprache, Discord-Sprache und Bot-Sprache des Servers sind getrennte Einstellungen. [Deutsch und Englisch](languages.de.md) beschreibt die aktuelle Verfügbarkeit und die noch ausstehenden Abnahmen.
 
 ## Die Website kennenlernen
 
@@ -12,10 +12,13 @@ Die Website bietet deutsche und englische Ansichten. Discord-Bot und Control Pan
 
 ## Den Bot einladen
 
-1. Öffne die offizielle [Discord-Einladung](https://discord.com/oauth2/authorize?client_id=1385677746847486157&permissions=2952915984&integration_type=0&scope=bot+applications.commands).
+1. Öffne die offizielle [Bot-Einladungsseite](https://friendly-helpers.de/bot/invite) und wähle **Bot zu Discord hinzufügen**.
 2. Wähle einen Server, den du verwalten darfst, und schließe die Discord-Autorisierung ab.
 3. Verwende `/help` in einem Kanal, in dem der Bot antworten darf. Discord schlägt die verfügbaren Befehlsnamen und Optionen vor.
-4. Probiere einen Schiffs-, Spieler- oder Clanbefehl aus und folge den Weblinks für weitere Details.
+4. Neue Server starten mit deutschen Botantworten. Als Serverinhaber oder Mitglied mit **Server verwalten** kannst du bei Bedarf über `/speak` oder die Servereinstellungen im Control Panel Englisch wählen.
+5. Probiere einen Schiffs-, Spieler- oder Clanbefehl aus und folge den Weblinks für weitere Details.
+
+Die angezeigten Befehlsnamen folgen deiner persönlichen Discord-Sprache. So wird `/meineschiffe` bei englischer Discord-Sprache als `/myships` angezeigt, unabhängig von der Sprache öffentlicher Botantworten. Die Discord-Sprache änderst du unter **Benutzereinstellungen → Sprache**.
 
 Der Bot benötigt keine **Administrator**-Berechtigung. Sein Zugriff auf die gewählten Kanäle muss die gewünschten Funktionen erlauben. Private Kanäle können eigene Berechtigungsanpassungen benötigen. Das Anlegen von Statistik- oder Benachrichtigungskanälen setzt die entsprechende Kanalverwaltungsberechtigung voraus.
 
@@ -25,10 +28,11 @@ Die Einladung erstellt nicht automatisch Statistikkanäle und startet keine Begr
 
 1. Öffne das [Control Panel](https://cp.friendly-helpers.de/).
 2. Melde dich mit Discord an und wähle deinen Server. Friendly-Helper muss dort Mitglied sein. Du musst den Server besitzen oder **Administrator** beziehungsweise **Server verwalten** haben.
-3. Öffne die gewünschte Funktion, wähle Zielkanal und Optionen und speichere deine Änderungen.
-4. Wenn ein Test angeboten wird, prüfe die markierte Ausgabe in Discord vor der regelmäßigen Nutzung. Quiz und Demomodus benötigen vor der Aktivierung einen erfolgreichen Test.
+3. Wähle am Sprachschalter deine bevorzugte Control-Panel-Sprache. Sie gilt für deine eigene Oberfläche; die Bot-Sprache wird separat im Serverdashboard eingestellt.
+4. Öffne die gewünschte Funktion, wähle Zielkanal und Optionen und speichere deine Änderungen.
+5. Wenn ein Test angeboten wird, prüfe die markierte Ausgabe in Discord vor der regelmäßigen Nutzung. Quiz und Demomodus benötigen vor der Aktivierung einen erfolgreichen Test.
 
-Die Einrichtung ist auch direkt in Discord möglich: über `/welcome einrichten`, `/serverstats einrichten`, `/clanserverstats einrichten`, `/notifications einrichten`, `/demomodus einrichten` und `/quiz einrichten`.
+Bei deutscher Discord-Sprache ist die Einrichtung auch direkt über `/welcome einrichten`, `/serverstats einrichten`, `/clanserverstats einrichten`, `/notifications einrichten`, `/demomodus einrichten` und `/quiz einrichten` möglich. Der [Befehlskatalog](commands.de.md) nennt die englischen Entsprechungen. Diese privaten Dialoge folgen deiner Discord-Sprache.
 
 Die Einstellungen gelten für den ausgewählten Discord-Server. Die Clanauswahl für Clan-Statistiken, Benachrichtigungen und Clan-Quiz ist getrennt: Eine Auswahl in einem Bereich richtet die anderen nicht mit ein.
 
@@ -56,11 +60,11 @@ Wähle für jedes Modul einen Zielkanal und Status. Im Control Panel lassen sich
 
 Clanbezogene Module benötigen eine eigene Clanauswahl und ausreichend verfügbare Daten. Wochenauszeichnungen setzen vergleichbare Beobachtungen über einen Zeitraum voraus; die Aktivierung erzeugt noch keine vollständige Vorwoche. Einzelheiten stehen im [Benachrichtigungsleitfaden mit Wochenbewertung](https://friendly-helpers.de/notifications).
 
-Logbuch-Ankündigungen wählen den jüngsten passenden Beitrag und versenden keinen Rückstau älterer Beiträge. Der Bot kündigt derzeit deutsche Originalartikel an. Where-Winds-Meet-Ankündigungen und die Logbuch-Diskussionsschaltflächen sind auf den Friendly-Helpers-Communityserver begrenzt.
+Logbuch-Ankündigungen wählen den jüngsten passenden Beitrag und versenden keinen Rückstau älterer Beiträge. Sie folgen der Bot-Sprache des Servers: Englische Server erhalten eine verfügbare, freigegebene englische Fassung, andernfalls ein deutlich gekennzeichnetes deutsches Original. Eine spätere Übersetzung löst keine zweite Ankündigung aus. Where-Winds-Meet-Ankündigungen und die Logbuch-Diskussionsschaltflächen sind auf den Friendly-Helpers-Communityserver begrenzt.
 
 ## Quiz und Vorführungen
 
-**Quiz:** Wähle Allgemeinwissen, World of Warships oder das Clan-Quiz. Lege einen Kanal und die passenden Optionen fest, teste und aktiviere bei Bedarf freie Fragen. Freie Fragen vergeben keine Punkte. Für eine gewertete Sitzung planst du eine Ranked-Quizrunde separat. `/quiz rangliste` und `/quiz verlauf` zeigen Punkte und bisherige Runden. Ranked-Quizpunkte sind von Ranked-Statistiken in World of Warships getrennt.
+**Quiz:** Wähle Allgemeinwissen, World of Warships oder das Clan-Quiz. Fragen und Antwortanzeigen unterstützen die deutsche oder englische Bot-Sprache des Servers; der Allgemeinwissensbestand umfasst 200 Fragen. Lege einen Kanal und die passenden Optionen fest, teste und aktiviere bei Bedarf freie Fragen. Freie Fragen vergeben keine Punkte. Für eine gewertete Sitzung planst du eine Ranked-Quizrunde separat. Bei deutscher Discord-Sprache zeigen `/quiz rangliste` und `/quiz verlauf` Punkte und bisherige Runden. Ranked-Quizpunkte sind von Ranked-Statistiken in World of Warships getrennt.
 
 **Demomodus:** Wähle einen Kanal, Spieler- und Clanquellen, ein Intervall und die gewünschten Vorführungen. Sende einen Test, prüfe das Ergebnis und aktiviere den Zeitplan. Die 16 verfügbaren Funktionen zeigen echte Botergebnisse; Demonachrichten lösen keine Erwähnungen aus. Ein Kanalwechsel erfordert einen neuen Test.
 
@@ -72,6 +76,7 @@ Die Verwaltungsrechte sind enger als bei gewöhnlichen Einstellungen: Serverinha
 
 ## Wenn etwas fehlt
 
+- **Botantworten oder Befehlsnamen erscheinen in der falschen Sprache:** Prüfe die Bot-Sprache des Servers für öffentliche Antworten, deine Discord-Sprache für Befehlsnamen und private Dialoge sowie deine Control-Panel-Sprache für dessen Oberfläche. Keine dieser Einstellungen ändert automatisch die anderen.
 - **Der Server fehlt im Control Panel:** Prüfe, ob der Bot noch Mitglied ist und dein Discord-Konto die erforderlichen Serverrechte besitzt.
 - **Ein Kanal fehlt oder ein Beitrag kommt nicht an:** Prüfe den Kanalzugriff des Bots, den gewählten Zielkanal und den Status der Funktion. Clanmodule können außerdem auf ausreichende Daten warten.
 - **Eine längere Übersicht kommt nicht an:** Erlaube Direktnachrichten des Bots und versuche den Befehl erneut.

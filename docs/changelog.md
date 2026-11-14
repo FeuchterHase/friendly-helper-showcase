@@ -4,6 +4,22 @@
 
 This changelog records public product milestones and documentation changes. It is not a copy of private commits, operational work or implementation history. A documentation refresh date is not the release date of every feature it describes.
 
+## 14 November 2026 — bilingual bot and updated showcase
+
+- Activated German and English bot responses, interactive controls, automatic messages and quiz content, with a server language setting through `/speak` and the Control Panel.
+- Added native English command names; their display follows each user's Discord language, independently of the server's bot language.
+- Published German and English invitation guides using the existing Bot Center, including setup, permissions and language explanations.
+- Reviewed every showcase guide in both languages, updated invitation links and command references, and added the Clan Center, FH Mods and current website preferences.
+- Retained the distinction between technical activation and hands-on Discord review, which remains pending. Existing screenshots remain clearly dated historical examples.
+
+## Late October–November 2026 — website and administration
+
+- Released four FH ribbon-mod pages on 24 October with bilingual previews, direct downloads and installation instructions; updated the packages for WoWS 15.10 on 5 November.
+- Expanded the bilingual Bot Center with public feature explanations, setup guidance and a command catalogue.
+- Released the Clan Center on 2 November, with Explorer and Match views, filters, comparisons and links to clan profiles.
+- Added remembered website language and light/dark preferences.
+- Activated German and English Control Panel interfaces on 13 November; personal interface language and server bot language remain independent.
+
 ## 24 October 2026 — comprehensive documentation refresh
 
 - Reframed the project around the website, bot, statistics, editorial content and community tools.

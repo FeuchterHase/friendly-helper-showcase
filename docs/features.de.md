@@ -2,15 +2,17 @@
 
 [English](features.md) · [Deutsch](features.de.md) · [Projektübersicht](../README.de.md)
 
-**Dokumentationsstand: 24. Oktober 2026.**
+**Dokumentationsstand: 14. November 2026.**
 
 Friendly Helpers verbindet einen World-of-Warships-Discord-Bot, eine öffentliche Webseite und ein Control Panel im Browser. Der Bot liefert kompakte Antworten in Discord; die Webseite ergänzt ausführliche Profile, Vergleiche und Nachschlageinformationen. Die Administration entscheidet, welche Community-Funktionen auf ihrem Server genutzt werden.
 
-Die Funktionen stehen auf der [betriebenen Webseite](https://friendly-helpers.de/) bereit; die Bot-Einladung findet sich in der [Projektübersicht](../README.de.md). Dieses Repository dokumentiert den Dienst. Entwicklungsquellen und Bereitstellungsanleitungen bleiben privat.
+Die Funktionen stehen auf der [betriebenen Webseite](https://friendly-helpers.de/) bereit; die [Einladungsführung](https://friendly-helpers.de/bot/invite) erklärt den Einstieg mit dem Bot. Dieses Repository dokumentiert den Dienst. Entwicklungsquellen und Bereitstellungsanleitungen bleiben privat.
+
+Webseite, reguläre Control-Panel-Oberfläche und Bot unterstützen Deutsch und Englisch. Die Webseite bietet außerdem ein helles und ein dunkles Farbschema und merkt sich eine bewusst gewählte Sprache oder Darstellung im Browser. Dunkel und Deutsch bleiben die Ausgangswerte. Bot-Sprache, persönliche Discord-Sprache und Control-Panel-Sprache besitzen getrennte Einstellungen; siehe [Sprachübersicht](languages.de.md).
 
 ## Spieler und Statistiken
 
-Spielersuche und EU-Spielerindex führen zu Profilen mit Accountinformationen, Clanmitgliedschaft, Statistiken, persönlichen Rekorden, Errungenschaften, gespielten Schiffen und verfügbaren Verlaufsdaten. Dazu kommen Gefechtsverteilungen nach Nation und Schiffsklasse, führende Schiffe und Links zu einzelnen Schiffsauswertungen. `/profil` liefert in Discord eine kompakte Übersicht mit PvP-Ergebnissen, Ratings, Ranked-Informationen, dem meistgespielten Schiff und der aktuellen Form, sofern vergleichbare Beobachtungen vorliegen.
+Spielersuche und EU-Spielerindex führen zu Profilen mit Accountinformationen, Clanmitgliedschaft, Statistiken, persönlichen Rekorden, Errungenschaften, gespielten Schiffen und verfügbaren Verlaufsdaten. Dazu kommen Gefechtsverteilungen nach Nation und Schiffsklasse, führende Schiffe und Links zu einzelnen Schiffsauswertungen. `/profil` (bei englischer Discord-Sprache `/profile`) liefert in Discord eine kompakte Übersicht mit PvP-Ergebnissen, Ratings, Ranked-Informationen, dem meistgespielten Schiff und der aktuellen Form, sofern vergleichbare Beobachtungen vorliegen.
 
 Schiffstats, Schiffduell und die entsprechenden Schiffsansichten von Spielern und Clans unterscheiden elf Modi:
 
@@ -47,7 +49,12 @@ Clanvergleiche zeigen die einzelnen Kennzahlen getrennt, ohne aus bloßen Summen
 
 ## Clans und Ranglisten
 
-Clansuche und EU-Clanindex erschließen Clanprofile, Mitgliederlisten, Rollen, Aktivität und Gefechtsverteilungen. Discord ergänzt Clanranglisten, den persönlichen Rang innerhalb eines Clans und Rekorde der aktuellen Mitglieder.
+Die Clansuche erschließt Clanprofile, Mitgliederlisten, Rollen, Aktivität und Gefechtsverteilungen. Das [Clan Center](https://friendly-helpers.de/clan-center/) ersetzt das frühere alphabetische EU-Clanverzeichnis durch zwei Zugänge zu den bekannten EU-Clans:
+
+- **Clan Explorer:** Clans in Karten- oder Tabellenansicht suchen, filtern und sortieren; Gefechtsmodusverteilung, Datenabdeckung sowie Links zu Profilen und Vergleichen ansehen.
+- **Clan Match:** Vorlieben für Gefechtsmodus, Spielstärke, Clangröße, Aktivität und Wettbewerbserfahrung auswählen und anhand der verfügbaren Nachweise passende Clans finden.
+
+Ein Match setzt Nachweise für jede gewählte Vorliebe voraus. Fehlende Daten zählen nicht als schlechtes Ergebnis. Ein Passungswert belegt weder den sozialen Charakter eines Clans noch, dass er gerade Mitglieder sucht. Discord ergänzt Clanranglisten, den persönlichen Rang innerhalb eines Clans und Rekorde der aktuellen Mitglieder.
 
 Die Webseite bietet:
 
@@ -64,13 +71,19 @@ Ranglisten beschreiben den verfügbaren Datenbestand. Sie versprechen weder die 
 
 Der [Patch Radar](https://friendly-helpers.de/patch-radar) vergleicht veröffentlichte Schiffsdatenstände. Er zeigt geänderte Schiffe, neue Datenkatalogeinträge und entfernte Katalogeinträge, mit Filtern nach Kategorie, Stufe, Nation, Klasse und Schiffsname. Änderungen behalten ihre Vorher-/Nachher-Werte, soweit vorhanden, und werden als Buff, Nerf, gemischte oder sonstige Änderung eingeordnet, sofern die Daten diese Aussage tragen.
 
-Ein neuer Katalogeintrag bedeutet nicht automatisch, dass ein Schiff bereits im Spiel erhältlich ist. Die Webseite bietet den Patch Radar auf Deutsch und Englisch. Der deutschsprachige Bot ergänzt `/patchradar` und einstellbare Patch-Radar-Benachrichtigungen.
+Ein neuer Katalogeintrag bedeutet nicht automatisch, dass ein Schiff bereits im Spiel erhältlich ist. Die Webseite bietet den Patch Radar auf Deutsch und Englisch. Der Bot ergänzt `/patchradar` und einstellbare Patch-Radar-Benachrichtigungen in der Bot-Sprache des Servers.
+
+## Friendly Helpers Mods
+
+[FH Mods](https://friendly-helpers.de/mods) bietet vier alternative Ribbon-Designs für World of Warships: **FH Clear**, **FH Modern Military**, **FH Premium Gaming** und **FH Naval Heritage**. Zu jedem Stil gehören deutsche und englische Beschreibungen, Bildvorschauen, ein ZIP-Download und eine Installationsanleitung. Es wird jeweils nur ein FH-Ribbon-Stil gleichzeitig installiert.
+
+Die aktuellen Website-Downloads nennen World of Warships 15.10 als Ressourcenbasis. Nach Spielupdates sind die Versionsangaben und Installationshinweise der jeweiligen Modseite maßgeblich; die Kompatibilität mit späteren Spielversionen ist nicht garantiert.
 
 ## Logbuch und öffentliche Informationen
 
 Das [Logbuch](https://friendly-helpers.de/blog) behandelt Friendly Helpers, Bot & Discord, World of Warships und Where Winds Meet. Es bietet Artikelsuche, Kategorien, Bilder, verwandte Beiträge und Links zu passenden Schiffen und Kommandanten. Freigegebene englische Übersetzungen stehen neben ihren deutschen Originalen bereit. Neue Übersetzungen benötigen eine eigene Freigabe; künftige Artikel werden nicht automatisch in beiden Sprachen zugesagt.
 
-Der [deutsche RSS-Feed](https://friendly-helpers.de/blog/feed.xml) ermöglicht das Abonnieren neuer Beiträge. Automatische Logbuchmeldungen verwenden derzeit die deutschen Originale. Where-Winds-Meet-Ankündigungen und Diskussionsbuttons zu Artikeln sind auf die Friendly-Helpers-Hauptcommunity begrenzt.
+Der [deutsche RSS-Feed](https://friendly-helpers.de/blog/feed.xml) ermöglicht das Abonnieren neuer Beiträge. Automatische Logbuchmeldungen folgen der Bot-Sprache des Servers: Englische Server erhalten die freigegebene englische Artikelfassung, soweit verfügbar, andernfalls das deutsche Original mit einem deutlichen Sprachhinweis. Eine später freigegebene Übersetzung löst keine zweite Ankündigung desselben Artikels aus. Where-Winds-Meet-Ankündigungen und Diskussionsbuttons zu Artikeln sind auf die Friendly-Helpers-Hauptcommunity begrenzt.
 
 [Wiki](https://friendly-helpers.de/wiki), [FH-Rating-Erklärung](https://friendly-helpers.de/fh-rating), Bot-Handbücher, [Datenschutzhinweise](https://friendly-helpers.de/datenschutz) und [Nutzungsbedingungen](https://friendly-helpers.de/nutzungsbedingungen) geben weitere Orientierung. Die [öffentliche Statusseite](https://friendly-helpers.de/status) zeigt den zuletzt verfügbaren Dienst- und Datenaktualisierungsstatus samt Prüfzeitpunkt.
 
@@ -115,7 +128,9 @@ Im [Control Panel](https://cp.friendly-helpers.de/) verwaltet die berechtigte Se
 
 Zu den Bereichen gehören Begrüßung, Server-Stats, Clan-Stats, Benachrichtigungen, Demomodus und Quiz Center. Die Clanauswahl erfolgt für Clan-Stats, Benachrichtigungen und Clanquiz unabhängig. Einstellungen eines Discord-Servers konfigurieren keinen anderen Server. Externe Communitys können die normalen Bot-Befehle und diese unterstützten Module entsprechend ihren Berechtigungen und Einstellungen nutzen.
 
-Die Webseite besitzt eine deutsche und eine englische Fassung. Die Oberflächen des Discord-Bots und des Control Panels bleiben deutsch. Den vollständigen Umfang beschreibt die [Sprachübersicht](languages.de.md).
+Neue Server beginnen mit deutschen Bot-Antworten. Serverinhaber und Mitglieder mit **Server verwalten** können die Bot-Sprache des Servers über `/speak` oder das Control Panel ändern, auch auf deutschsprachigen Servern. Die persönliche Spracheinstellung des Control Panels ist von dieser Servereinstellung unabhängig. Ausschließlich dem Projektinhaber zugängliche Bereiche bleiben bewusst deutsch.
+
+Die angezeigten Slash-Befehlsnamen folgen der persönlichen Discord-Sprache jedes Nutzers. Beispielsweise zeigt Discord auf Deutsch `/meineschiffe` und auf Englisch `/myships`; die Bot-Sprache des Servers bestimmt dagegen die Sprache der öffentlichen Antwort. Private Antworten, erhaltene Originalinhalte und die noch offenen Abnahmeprüfungen beschreibt die [Sprachübersicht](languages.de.md).
 
 ## Operations Center: begrenzte Einführung
 
@@ -126,5 +141,7 @@ Serverübergreifende Partnerschaften, externe Einladungen, öffentliche Webanmel
 ## Datenverfügbarkeit
 
 Öffentliche WoWS-Statistiken und Spielreferenzen werden fortlaufend aktualisiert und in Bot und Webseite verwendet. Datenalter, Stichprobengröße, Privatsphäreeinstellungen und unvollständige Abdeckung können einzelne Ansichten beeinflussen. Ein privates Profil, eine fehlende Beobachtung oder eine nicht verfügbare Kennzahl belegen keine Nullaktivität.
+
+Das Profil eines inaktiven oder zurückkehrenden Spielers kann einen Statushinweis zeigen, während ausführliche Statistiken nicht verfügbar sind oder wiederaufgebaut werden. Ein Profilaufruf garantiert keinen sofortigen Wiederaufbau. Das Profil unterscheidet diesen Zustand von einem privaten Profil oder einem tatsächlichen Nullergebnis.
 
 Die Funktionen werden über den betriebenen Dienst genutzt. Dieses öffentliche Repository enthält ausschließlich Dokumentation und Präsentationsmaterial.

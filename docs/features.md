@@ -2,15 +2,17 @@
 
 [English](features.md) · [Deutsch](features.de.md) · [Project overview](../README.md)
 
-**Documentation date: 24 October 2026.**
+**Documentation date: 14 November 2026.**
 
 Friendly Helpers connects a World of Warships Discord bot, a public website and a browser-based Control Panel. The bot gives concise answers in Discord; the website provides detailed profiles, comparisons and reference information. Administrators choose which community features to use on their server.
 
-Use the [hosted website](https://friendly-helpers.de/en/) or invite the bot through the [project overview](../README.md). This repository documents the service; development sources and deployment instructions remain private.
+Use the [hosted website](https://friendly-helpers.de/en/) or follow the [bot invitation guide](https://friendly-helpers.de/en/bot/invite). This repository documents the service; development sources and deployment instructions remain private.
+
+The website, regular Control Panel interface and bot support German and English. The website also offers light and dark themes and remembers a language or theme you explicitly choose in your browser. Dark and German remain the defaults. Bot language, personal Discord language and Control Panel language have separate settings; see [language availability](languages.md).
 
 ## Players and statistics
 
-Player searches and the EU player index lead to profiles with account information, clan membership, statistics, personal records, achievements, played ships and available history. Profiles include battle distributions by nation and ship class, leading ships and links to individual ship statistics. `/profil` provides a compact Discord overview with PvP results, ratings, Ranked information, a most-played ship and recent form where comparable observations exist.
+Player searches and the EU player index lead to profiles with account information, clan membership, statistics, personal records, achievements, played ships and available history. Profiles include battle distributions by nation and ship class, leading ships and links to individual ship statistics. `/profile` (`/profil` with Discord set to German) provides a compact Discord overview with PvP results, ratings, Ranked information, a most-played ship and recent form where comparable observations exist.
 
 Ship statistics, ship duels and the corresponding player and clan ship views distinguish eleven modes:
 
@@ -47,7 +49,12 @@ Clan comparisons present each measure separately, without turning raw totals int
 
 ## Clans and rankings
 
-Clan searches and the EU clan index provide access to clan profiles, member lists, roles, activity and battle distributions. Discord adds clan leaderboards, a player's position within a clan and records among current members.
+Clan searches provide access to clan profiles, member lists, roles, activity and battle distributions. The [Clan Center](https://friendly-helpers.de/en/clan-center/) replaces the former alphabetical EU clan index with two ways to explore the known EU clans:
+
+- **Clan Explorer:** search, filter and sort clans in card or table views; inspect battle-mode distributions, data coverage and links to profiles and comparisons.
+- **Clan Match:** choose preferences such as battle mode, playing strength, clan size, activity and competitive experience to find clans supported by the available evidence.
+
+A match requires evidence for every selected preference. Missing data do not count as a poor result, and a match score does not establish a clan's social character or guarantee that it is recruiting. Discord adds clan leaderboards, a player's position within a clan and records among current members.
 
 The website includes:
 
@@ -64,13 +71,19 @@ Rankings describe the available data population. They are not a promise that eve
 
 [Patch Radar](https://friendly-helpers.de/en/patch-radar) compares published ship-data versions. It shows changed ships, additions to the data catalogue and removed catalogue entries, with filters by category, tier, nation, class and ship name. Changes retain their before-and-after values where available and are classified as buffs, nerfs, mixed changes or other changes when the data supports that interpretation.
 
-A new catalogue entry does not automatically mean that a ship is already obtainable in the game. The website offers Patch Radar in German and English. The German-language bot also provides `/patchradar` and configurable Patch Radar notifications.
+A new catalogue entry does not automatically mean that a ship is already obtainable in the game. The website offers Patch Radar in German and English. The bot also provides `/patchradar` and configurable Patch Radar notifications in the server's bot language.
+
+## Friendly Helpers Mods
+
+[FH Mods](https://friendly-helpers.de/en/mods) offers four alternative World of Warships ribbon designs: **FH Clear**, **FH Modern Military**, **FH Premium Gaming** and **FH Naval Heritage**. Each has German and English descriptions, image previews, a ZIP download and installation guidance. Install one FH ribbon style at a time.
+
+The current website downloads identify World of Warships 15.10 as their resource basis. Check the version information and installation guidance on the selected mod page after game updates; compatibility with later game versions is not guaranteed.
 
 ## Logbook and public information
 
 The [Logbook](https://friendly-helpers.de/en/blog) covers Friendly Helpers, Bot & Discord, World of Warships and Where Winds Meet. It offers article search, categories, images, related reading and links to relevant ships and commanders. Released English translations are available alongside their German originals. New translations require a separate release; future articles are not automatically promised in both languages.
 
-The [German RSS feed](https://friendly-helpers.de/blog/feed.xml) provides subscription updates. Current automatic Logbook announcements use the German originals. Where Winds Meet announcements and article discussion buttons are specific to the main Friendly Helpers community.
+The [German RSS feed](https://friendly-helpers.de/blog/feed.xml) provides subscription updates. Automatic Logbook announcements follow the server's bot language: English servers receive the approved English article version when available, otherwise the German original with a clear language notice. A translation released later does not trigger a second announcement of the same article. Where Winds Meet announcements and article discussion buttons are specific to the main Friendly Helpers community.
 
 The [wiki](https://friendly-helpers.de/en/wiki), [FH rating explanation](https://friendly-helpers.de/en/fh-rating), bot guides, [privacy information](https://friendly-helpers.de/en/privacy) and [terms](https://friendly-helpers.de/en/terms) provide further orientation. The [public status page](https://friendly-helpers.de/en/status) shows the latest available service and data-update status with its check time.
 
@@ -111,20 +124,24 @@ Module settings, destination channels and linked clans are separate for each Dis
 
 ## Control Panel and external Discord servers
 
-The [Control Panel](https://cp.friendly-helpers.de/) lets authorized server administrators manage supported functions after signing in with Discord. Server owners, administrators and members with **Manage Server** can manage their permitted server areas. Native Discord administration centers remain available as well.
+The [Control Panel](https://cp.friendly-helpers.de/) lets authorised server administrators manage supported functions after signing in with Discord. Server owners, administrators and members with **Manage Server** can manage their permitted server areas. Native Discord administration centres remain available as well.
 
 The available areas include Welcome, Server Stats, Clan Stats, notifications, Demo mode and Quiz Center. Clan selections are independent for Clan Stats, notifications and clan quizzes. Settings for one Discord server do not configure another server. Standard bot commands and these supported modules can be used by external communities, subject to their permissions and configuration.
 
-The website has German and English editions. The Discord bot and Control Panel interfaces remain German. See [language availability](languages.md) for the full scope.
+New servers start with German bot responses. Server owners and members with **Manage Server** can switch the server's bot language using `/speak` or the Control Panel, including on German-speaking servers. The Control Panel's personal language setting is independent of this server setting. Project-owner-only areas intentionally remain German.
+
+Slash-command names follow each user's personal Discord language. For example, Discord shows `/myships` in English and `/meineschiffe` in German, while the server's bot language determines the public response language. See [language availability](languages.md) for private responses, retained original content and the remaining acceptance checks.
 
 ## Operations Center: limited introduction
 
-The Operations Center is in a limited introduction stage, not a generally released service. Its current scope is events within an individual Discord server, with an event board, sign-ups, expressions of interest, waiting lists and organizer tools. Optional reminders belong to this controlled scope. Complete user testing in Discord and a wider rollout are still pending.
+The Operations Center is in a limited introduction stage, not a generally released service. Its current scope is events within an individual Discord server, with an event board, sign-ups, expressions of interest, waiting lists and organiser tools. Optional reminders belong to this controlled scope. Complete user testing in Discord and a wider rollout are still pending.
 
 Cross-server partnerships, external invitations, public web registration and automatic attendance detection are not released features.
 
 ## Data availability
 
 Public WoWS statistics and game reference information are updated over time and used across the bot and website. Data age, sample size, privacy settings and incomplete coverage can affect individual views. A private profile, missing observation or unavailable measure is not evidence of zero activity.
+
+An inactive or returning player's profile may show a status notice while detailed statistics are unavailable or being rebuilt. Opening the profile does not guarantee an immediate rebuild. The profile distinguishes this state from a private profile or a genuine zero result.
 
 The hosted service remains the place to use these features. This public repository contains documentation and presentation assets only.

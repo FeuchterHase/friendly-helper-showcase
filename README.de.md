@@ -8,26 +8,28 @@
 
 Friendly Helpers ist unser unabhängiges Communityprojekt rund um World of Warships: eine öffentliche Webseite, der Discord-Bot **Friendly-Helper**, Spieler- und Clanstatistiken, Spielinformationen, redaktionelle Artikel und konfigurierbare Communityfunktionen. Discord liefert schnelle Antworten; die Webseite ergänzt ausführliche Profile, Vergleiche und Erklärungen.
 
-**Dokumentationsstand: 24. Oktober 2026.** Die Webseite ist auf Deutsch und Englisch verfügbar. Discord-Bot und Control Panel sind derzeit deutschsprachig.
+**Dokumentationsstand: 14. November 2026.** Webseite, Discord-Bot und Control Panel sind auf Deutsch und Englisch verfügbar. Die englische Botfassung ist produktiv aktiviert; die persönliche Prüfung der vollständigen Discord-Nutzung steht noch aus. Siehe die [Sprachübersicht](docs/languages.de.md).
 
 > Dieses Repository enthält ausschließlich öffentliche Dokumentation und Präsentationsmaterial. Sämtliche Entwicklungsquellen bleiben privat. Programmcode, ausführbare Beispiele, interne Konfigurationen und Implementierungsdokumentation gehören nicht hierher. Dieses Repository stellt kein Paket zum Selbstbetrieb bereit.
 
-[English website](https://friendly-helpers.de/en/) · [Deutsche Webseite](https://friendly-helpers.de/) · [Bot einladen](https://discord.com/oauth2/authorize?client_id=1385677746847486157&permissions=2952915984&integration_type=0&scope=bot+applications.commands) · [Community-Discord](https://discord.gg/AEFeDbAEwt) · [Control Panel](https://cp.friendly-helpers.de/) · [Dienststatus](https://friendly-helpers.de/status)
+[English website](https://friendly-helpers.de/en/) · [Deutsche Webseite](https://friendly-helpers.de/) · [Bot einladen](https://friendly-helpers.de/bot/invite) · [Community-Discord](https://discord.gg/AEFeDbAEwt) · [Control Panel](https://cp.friendly-helpers.de/) · [Dienststatus](https://friendly-helpers.de/status)
 
 ## Was unser Projekt bietet
 
 | Bereich | Öffentlich verfügbare Funktionen |
 | --- | --- |
-| Discord | Schiffsinformationen, Spieler- und Clanprofile, Ranglisten, Vergleiche, Karten, Kommandanten und passende Hilfen mit Links zu ausführlichen Webansichten |
+| Discord | Deutsche und englische Antworten, Schiffsinformationen, Spieler- und Clanprofile, Ranglisten, Vergleiche, Karten, Kommandanten und passende Hilfen mit Links zu ausführlichen Webansichten |
 | Statistiken | Spielerrekorde, Errungenschaften, Schiffsstatistiken, Clanaktivität und Vergleiche; PvP, Co-op, Unternehmen, Clangefechte und kumulierte Ranked-Daten, soweit unterstützt |
 | Spieldaten | Schiffsprofile und Forschungsinformationen, Kommandanten, Karten, Schiffsvergleiche und filterbare Tabellen |
+| Clan Center | Bekannte EU-Clans entdecken, ihre Profile filtern und Clans in Explorer- und Match-Ansichten vergleichen |
+| FH Mods | Vier alternative WoWS-Ribbon-Designs mit Vorschauen, direkten Downloads und Installationshilfen |
 | Communityfunktionen | Server- und Clanstatistiken, Willkommensnachrichten, konfigurierbare Benachrichtigungen, Demomodus und Quizfunktionen |
-| Verwaltung | Discord-Anmeldung am Control Panel, über das berechtigte Administratoren unterstützte Funktionen ihrer eigenen Server verwalten |
+| Verwaltung | Deutsches und englisches Control Panel mit Discord-Anmeldung für die berechtigte Serververwaltung; persönliche Oberflächensprache und Bot-Sprache des Servers sind getrennte Einstellungen |
 | PatchRadar | Veröffentlichte Spielversionsvergleiche, Schiffsänderungen, Vergleichshistorie und optionale Discord-Benachrichtigungen |
 | Logbuch | Nachrichten, Anleitungen und Projektartikel, Kategorien, Autorenseiten, RSS und gesondert freigegebene englische Übersetzungen |
-| Websprachen | Deutsche und englische Navigation, Datenseiten, Hilfeseiten, Logbuch und PatchRadar sowie sprachbezogene Links und Suchmaschinenauffindbarkeit |
+| Websprachen | Deutsche und englische Navigation, Datenseiten, Bot Center, Logbuch und PatchRadar sowie sprachbezogene Links, gespeicherte Präferenzen und Hell-/Dunkelansicht |
 
-Das **Operations Center** wird begrenzt zur Organisation interner Spieltermine eingeführt auf ausgewählten, dafür aktivierten Servern. Es ist nicht allgemein für jeden Server freigegeben. Siehe die [Verfügbarkeitsübersicht](docs/roadmap.de.md).
+Das **Operations Center** wird auf ausgewählten, dafür aktivierten Servern begrenzt zur Organisation interner Spieltermine eingeführt. Es ist nicht allgemein für jeden Server freigegeben. Siehe die [Verfügbarkeitsübersicht](docs/roadmap.de.md).
 
 ## Statistiken richtig einordnen
 
@@ -37,13 +39,15 @@ FH-Bewertungen sind unsere eigene Auswertung und keine offizielle Wargaming-Bewe
 
 ## Erste Schritte
 
-Die Webseite lässt sich ohne Installation nutzen. Für den Bot fügt man ihn einem Discord-Server hinzu, den man verwalten darf, öffnet `/help` und richtet die gewünschten Funktionen und Zielkanäle ein. Die Verfügbarkeit hängt von Servereinstellungen und Berechtigungen ab. Die [Nutzungsanleitung](docs/usage.de.md) erklärt den Einstieg; die [Befehlsübersicht](docs/commands.de.md) beschreibt die öffentlichen Commands.
+Die Webseite lässt sich ohne Installation nutzen. Das [Bot Center](https://friendly-helpers.de/bot-labor) erklärt Bot und Einrichtung. Über die [Einladungsseite](https://friendly-helpers.de/bot/invite) fügt man den Bot einem Discord-Server hinzu, den man verwalten darf, öffnet `/help` und richtet die gewünschten Funktionen und Zielkanäle ein.
+
+Neue Server starten auf Deutsch. Serverinhaber und Mitglieder mit **Server verwalten** können die öffentlichen Botantworten über `/speak` oder das Control Panel auf Englisch umstellen. Befehlsnamen richten sich nach der persönlichen Discord-Sprache: `/meineschiffe` erscheint in englischem Discord als `/myships`, unabhängig von der Antwortsprache des Servers. Die [Nutzungsanleitung](docs/usage.de.md) erklärt die Einrichtung; die [Befehlsübersicht](docs/commands.de.md) führt beide Namensfassungen auf.
 
 Die öffentlichen Funktionen sind kostenlos. Friendly Helpers ist ein unabhängiges Communityprojekt und nicht mit Wargaming oder Discord verbunden. Deren Marken und Spielmaterialien gehören den jeweiligen Rechteinhabern. Siehe die [Nutzungsbedingungen](https://friendly-helpers.de/nutzungsbedingungen).
 
 ## Produktbeispiele
 
-Die vorhandenen Screenshots zeigen **deutsche Discord-Ansichten vom August 2026**. Sie veranschaulichen die Nutzung; Werte und Gestaltung sind historische Beispiele und weder aktuelle Statistiken noch eine englische Botoberfläche.
+Die vorhandenen Screenshots zeigen **deutsche Discord-Ansichten vom August 2026**. Sie veranschaulichen die Nutzung; Werte und Gestaltung sind historische Beispiele. Die aktuelle englische Oberfläche ist darauf nicht zu sehen.
 
 | Spielerprofil | Clanvergleich |
 | --- | --- |

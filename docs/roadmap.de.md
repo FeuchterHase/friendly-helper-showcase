@@ -2,16 +2,19 @@
 
 [English](roadmap.md) · **Deutsch** · [Start](../README.de.md)
 
-Stand: 24. Oktober 2026. Diese Seite unterscheidet veröffentlichte Funktionen, begrenzte Verfügbarkeit und weitere Arbeit. Sie verspricht keine Veröffentlichungstermine.
+Stand: 14. November 2026. Diese Seite unterscheidet veröffentlichte Funktionen, begrenzte Verfügbarkeit und weitere Arbeit. Sie verspricht keine Veröffentlichungstermine.
 
 ## Veröffentlicht
 
-- Öffentliche deutsche und englische Webseite mit Sprachnavigation und Suchmaschinenauffindbarkeit.
+- Öffentliche deutsche und englische Webseite mit Sprachnavigation, gespeicherten Präferenzen, Hell-/Dunkelansicht und Suchmaschinenauffindbarkeit.
+- Zweisprachiges Bot Center und Einladungsseiten mit Einrichtungshilfen und Befehlsübersicht.
+- Clan Center mit Explorer- und Match-Ansichten für bekannte EU-Clans.
+- Vier FH-Ribbon-Mods mit Vorschauen, Downloads und versionsbezogenen Installationshilfen.
 - Spieler-, Clan- und Schiffsprofile, Rekorde, Ranglisten und Vergleiche mit Berücksichtigung der Datenabdeckung.
 - Kumulierte Ranked-Unterstützung und getrennte saisonale Ranked-Ansichten; Unternehmen mit eigenen Kennzahlengrenzen.
 - Erweiterte Schiffsreferenzen, Kommandanten und Karten.
-- Deutscher Discord-Bot mit verlinkten Webdetails und serverbezogener Verwaltung.
-- Control Panel für unterstützte Servereinstellungen einschließlich Willkommen, Statistiken, Benachrichtigungen, Demo und Quiz.
+- Deutscher und englischer Discord-Bot mit verlinkten Webdetails, Sprachwahl je Server und lokalisierten Befehlsnamen. Die persönliche Discord-Abnahme steht noch aus; siehe unten.
+- Deutsches und englisches Control Panel für unterstützte Servereinstellungen einschließlich Willkommen, Statistiken, Benachrichtigungen, Demo und Quiz. Seine persönliche Anzeigesprache ist von der Bot-Sprache jedes Servers getrennt.
 - Neun Benachrichtigungsmodule einschließlich veröffentlichter PatchRadar-Vergleiche.
 - Community-Quizfunktionen, freie Spiele und Ranked-Runden mit eigenen Regeln.
 - Logbuchveröffentlichung, Autorenseiten, Kategorien, RSS und freigegebene englische Übersetzungen.
@@ -21,9 +24,13 @@ Stand: 24. Oktober 2026. Diese Seite unterscheidet veröffentlichte Funktionen, 
 
 Das Operations Center unterstützt interne Spieltermine auf ausgewählten, dafür aktivierten Servern. Termindetails, Anmeldungen und Organisatorenfunktionen gehören zu dieser begrenzten Einführung. Die vollständige Pilotbewertung und eine allgemeine Freigabe stehen noch aus. Serverpartnerschaften, serverübergreifende Einladungen und öffentliche Teilnehmeranmeldungen auf der Webseite sind keine verfügbaren Funktionen.
 
-## Noch nicht verfügbar
+## Sprachfreigabe und verbleibende Prüfung
 
-Ein englischsprachiger Discord-Bot ist geplant. Der aktuelle Bot und das Control Panel bleiben deutschsprachig. Eine englische Webseite bedeutet weder englische Botantworten noch die automatische Übersetzung jedes künftigen Artikels.
+Das zweisprachige Control Panel ist seit dem 13. November produktiv, Bot und Einladungsseiten folgten am 14. November. Die technische Aktivierung ist abgeschlossen. Die persönlichen Bedienungsprüfungen des Control Panels und der vollständigen Discord-Nutzung sowie die Beobachtung natürlicher englischer Benachrichtigungen stehen noch aus.
+
+Neue Server starten auf Deutsch. Die berechtigte Serververwaltung kann die Sprache öffentlicher Antworten über `/speak` oder das Control Panel ändern; bestehende Server werden nicht automatisch umgestellt. Die persönliche Discord-Sprache bestimmt die angezeigten Befehlsnamen.
+
+Englische Logbuchartikel benötigen eine eigene redaktionelle Freigabe. Die Bot-Sprachwahl erzeugt keine Übersetzungen unveröffentlichter oder unübersetzter Artikel. Die [Sprachübersicht](languages.de.md) erläutert das aktuelle Verhalten.
 
 ## Laufende Weiterentwicklung
 

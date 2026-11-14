@@ -2,7 +2,7 @@
 
 **English** · [Deutsch](architecture.de.md) · [Home](../README.md)
 
-Reviewed: 24 October 2026. This is a public overview of the components' roles, not an implementation or deployment guide.
+Reviewed: 14 November 2026. This is a public overview of the components' roles, not an implementation or deployment guide.
 
 ## From information to useful views
 
@@ -11,11 +11,13 @@ Reviewed: 24 October 2026. This is a public overview of the components' roles, n
 | Game information | Reference material about ships, commanders, maps and game changes | Profiles, comparisons, research information and reference-based quiz questions |
 | Player and clan data | Game statistics and membership information within available source coverage | Profiles, records, rankings and activity summaries |
 | Background updates | Refresh data and prepare recurring analyses independently of individual visitors | Reusable results whose data basis and freshness may differ by feature |
-| Website | Makes detailed information searchable and comparable | German and English pages, filters, charts and shareable comparisons |
-| Discord bot | Brings compact information and configured community features into a server | Commands, web links, quiz rounds, statistics and notifications |
-| Control Panel | Provides authorised administrators with supported server settings | Server selection, feature configuration and administrative controls |
+| Website | Makes detailed information searchable and comparable | German and English pages, light and dark themes, filters, charts and shareable comparisons |
+| Discord bot | Brings compact information and configured community features into a server | German or English commands and responses, web links, quiz rounds, statistics and notifications |
+| Control Panel | Provides authorised administrators with supported server settings | A German or English interface for server selection, feature configuration and bot-language settings |
 | Editorial Logbook | Adds articles, guides and context selected by the project | Published articles, released translations, related references and RSS |
 | Patch Radar | Presents published comparisons of selected game versions | Ship changes and their history on the website, in the bot and in configured notifications |
+| Clan Center | Helps visitors explore known EU clans and compare their preferences with available evidence | Explorer and Match views with filters, clan profiles, comparisons and coverage information |
+| FH Mods | Presents four alternative ribbon styles for World of Warships | Previews, downloads and installation guidance |
 
 A player can request a compact Discord profile and follow its link to the detailed website view. A published Patch Radar comparison can be read on the website and announced on a server with the relevant notification configured. A Logbook article can link to the ships and commanders it discusses.
 
@@ -26,6 +28,16 @@ The bot, website and background processing share a common information basis. The
 Ship characteristics describe a ship; observed statistics describe the players and battles covered by an analysis. A new game-data catalogue entry does not by itself establish that a ship has become obtainable in the game.
 
 Patch Radar publishes prepared and checked comparisons. Its notifications announce a published comparison; they do not imply that every game update is automatically analysed or published.
+
+The Clan Center uses a periodically prepared search dataset. Its evidence and update time can differ from a subsequently opened clan profile. Match results describe the selected statistical preferences; they are not a recruitment service or a promise about a community's social character.
+
+## Separate language choices
+
+The website and Control Panel each offer a personal German or English interface. Server owners and members with **Manage Server** choose the bot's server language through `/speak` or the Control Panel. New servers start in German; a personal interface choice does not change a server's bot language.
+
+Public bot responses and automatic messages use the server's bot language. Slash-command names shown by Discord and supported private responses use the user's personal Discord language. Editorial English articles require their own release; an automatic announcement uses a clearly labelled German original when an approved English article is unavailable. Custom community text and proper names retain their original wording. Project-owner-only Control Panel areas remain German.
+
+See [languages](languages.md) for the current scope and acceptance limits. A translation does not change a function's availability: the Operations Center remains in limited introduction.
 
 ## Public services and administrative access
 

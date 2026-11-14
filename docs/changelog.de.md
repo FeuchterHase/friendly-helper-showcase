@@ -4,6 +4,22 @@
 
 Dieser Verlauf dokumentiert öffentliche Produktmeilensteine und Dokumentationsänderungen. Er ist keine Kopie privater Commits, Betriebsarbeiten oder Implementierungshistorie. Das Datum einer Dokumentationsaktualisierung ist nicht das Veröffentlichungsdatum jeder darin beschriebenen Funktion.
 
+## 14. November 2026 — zweisprachiger Bot und aktuelles Showcase
+
+- Deutsche und englische Botantworten, interaktive Bedienelemente, automatische Nachrichten und Quizinhalte mit serverbezogener Sprachwahl über `/speak` und das Control Panel aktiviert.
+- Native englische Befehlsnamen ergänzt; ihre Anzeige folgt der persönlichen Discord-Sprache, unabhängig von der Bot-Sprache des Servers.
+- Deutsche und englische Einladungsseiten im vorhandenen Bot Center mit Erklärungen zu Einrichtung, Berechtigungen und Sprache veröffentlicht.
+- Sämtliche Showcase-Anleitungen in beiden Sprachen geprüft, Einladungslinks und Befehlsreferenzen aktualisiert sowie Clan Center, FH Mods und aktuelle Websitepräferenzen ergänzt.
+- Technische Aktivierung und persönliche Discord-Abnahme weiterhin unterschieden; Letztere steht noch aus. Vorhandene Screenshots bleiben ausdrücklich datierte historische Beispiele.
+
+## Ende Oktober–November 2026 — Webseite und Verwaltung
+
+- Vier FH-Ribbon-Modseiten am 24. Oktober mit zweisprachigen Vorschauen, direkten Downloads und Installationshilfen veröffentlicht; Pakete am 5. November auf WoWS 15.10 aktualisiert.
+- Zweisprachiges Bot Center um öffentliche Funktionserklärungen, Einrichtungshilfen und Befehlsübersicht erweitert.
+- Clan Center am 2. November mit Explorer- und Match-Ansichten, Filtern, Vergleichen und Links zu Clanprofilen veröffentlicht.
+- Gespeicherte Websitepräferenzen für Sprache und Hell-/Dunkelansicht ergänzt.
+- Deutsche und englische Control-Panel-Oberflächen am 13. November aktiviert; persönliche Oberflächensprache und Bot-Sprache des Servers bleiben unabhängig.
+
 ## 24. Oktober 2026 — umfassende Dokumentationsaktualisierung
 
 - Das Projekt mit Webseite, Bot, Statistiken, redaktionellen Inhalten und Communitywerkzeugen als Ganzes vorgestellt.

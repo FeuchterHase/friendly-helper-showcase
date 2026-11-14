@@ -8,24 +8,26 @@
 
 Friendly Helpers is our independent World of Warships community project: a public website, the **Friendly-Helper** Discord bot, player and clan statistics, game reference information, editorial articles and configurable community tools. Discord provides quick answers; the website adds detailed profiles, comparisons and explanations.
 
-**Documentation reviewed: 24 October 2026.** The website is available in German and English. The Discord bot and Control Panel currently use German.
+**Documentation reviewed: 14 November 2026.** The website, Discord bot and Control Panel are available in German and English. The bot's English version is live; personal testing of the full Discord workflow is still pending. See [language availability](docs/languages.md).
 
 > This repository contains public documentation and presentation assets only. All development sources remain private. There is no application code, executable example, internal configuration or implementation documentation here. This repository does not provide a self-hosting package.
 
-[English website](https://friendly-helpers.de/en/) · [Deutsche Webseite](https://friendly-helpers.de/) · [Invite the bot](https://discord.com/oauth2/authorize?client_id=1385677746847486157&permissions=2952915984&integration_type=0&scope=bot+applications.commands) · [Community Discord](https://discord.gg/AEFeDbAEwt) · [Control Panel](https://cp.friendly-helpers.de/) · [Service status](https://friendly-helpers.de/en/status)
+[English website](https://friendly-helpers.de/en/) · [Deutsche Webseite](https://friendly-helpers.de/) · [Invite the bot](https://friendly-helpers.de/en/bot/invite) · [Community Discord](https://discord.gg/AEFeDbAEwt) · [Control Panel](https://cp.friendly-helpers.de/) · [Service status](https://friendly-helpers.de/en/status)
 
 ## What the project offers
 
 | Area | Publicly available features |
 | --- | --- |
-| Discord | Ship information, player and clan profiles, rankings, comparisons, maps, commanders and contextual help with links to detailed web views |
+| Discord | German and English replies, ship information, player and clan profiles, rankings, comparisons, maps, commanders and contextual help with links to detailed web views |
 | Statistics | Player records, achievements, ship statistics, clan activity and comparisons; PvP, Co-op, Operations, Clan Battles and cumulative Ranked data where supported |
 | Game reference | Ship profiles and research information, commanders, maps, ship comparisons and filterable tables |
+| Clan Center | Browse known EU clans, filter their profiles and compare clans through the Explorer and Match views |
+| FH Mods | Four alternative WoWS ribbon designs, previews, direct downloads and installation guidance |
 | Community tools | Server and clan statistics, welcome messages, configurable notifications, demo mode and quiz features |
-| Administration | Discord sign-in to the Control Panel for authorised administrators to manage supported features on their own servers |
+| Administration | German and English Control Panel with Discord sign-in for authorised administrators; personal interface language and server bot language are separate settings |
 | Patch Radar | Published game-version comparisons, ship changes, comparison history and optional Discord notifications |
 | Logbook | News, guides and project articles, categories, author pages, RSS and separately released English translations |
-| Website languages | German and English navigation, data pages, help pages, Logbook and Patch Radar; language-aware links and search visibility |
+| Website languages | German and English navigation, data pages, Bot Center, Logbook and Patch Radar; language-aware links, remembered preferences and light/dark display |
 
 The **Operations Center** is being introduced on a limited basis for organising internal gaming events on selected enabled servers. It is not a general release for every server. See the [availability overview](docs/roadmap.md).
 
@@ -37,13 +39,15 @@ FH ratings are our own analysis, not an official Wargaming rating. Rankings and 
 
 ## Getting started
 
-Browse the website without installing anything. To use the bot, add it to a Discord server you are authorised to manage, open `/help`, and configure the features and destinations you want. Availability depends on server settings and permissions. The [usage guide](docs/usage.md) covers the first steps and the [command reference](docs/commands.md) explains the German command names in English.
+Browse the website without installing anything. The [Bot Center](https://friendly-helpers.de/en/bot-labor) explains the bot and its setup. Use the [invitation guide](https://friendly-helpers.de/en/bot/invite) to add it to a Discord server you are authorised to manage, open `/help`, and configure the features and destinations you want.
+
+New servers start in German. A server owner or member with **Manage Server** can switch public bot replies to English with `/speak` or the Control Panel. Command names follow each user's own Discord language: `/meineschiffe` appears as `/myships` in English Discord, independently of the server's reply language. The [usage guide](docs/usage.md) covers setup and the [command reference](docs/commands.md) lists both sets of names.
 
 Public features are free to use. Friendly Helpers is an independent community project and is not affiliated with Wargaming or Discord. Their trademarks and game materials remain the property of their respective rights holders. See the [Terms of Use](https://friendly-helpers.de/en/terms).
 
 ## Product examples
 
-These existing screenshots show **German Discord views from August 2026**. They illustrate the workflow; their values and layout are historical examples, not current statistics or an English bot interface.
+These existing screenshots show **German Discord views from August 2026**. They illustrate the workflow; their values and layout are historical examples. They do not show the current English interface.
 
 | Player profile | Clan comparison |
 | --- | --- |

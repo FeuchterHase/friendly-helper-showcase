@@ -2,7 +2,7 @@
 
 [English](privacy.md) · **Deutsch** · [Start](../README.de.md)
 
-Stand: 24. Oktober 2026.
+Stand: 14. November 2026.
 
 Diese Seite erklärt die Grenzen unserer öffentlichen Dokumentation. Die [Datenschutzerklärung](https://friendly-helpers.de/datenschutz) und die [Nutzungsbedingungen](https://friendly-helpers.de/nutzungsbedingungen) der Webseite enthalten die vollständigen Informationen zu den Diensten und die Kontaktdaten.
 
@@ -26,7 +26,7 @@ Das Entfernen des Bots, eine Abmeldung oder der Rückzug von einem Termin lösch
 
 ## Präsentationsbilder
 
-Die vorhandenen Screenshots zeigen bereits veröffentlichte deutsche Discord-Beispiele vom August 2026. Sie enthalten öffentliche WoWS-Spieler- oder Clannamen und historische Werte. Es sind keine Livestatistiken; sie belegen weder das heutige Layout noch eine englische Botfreigabe. Diese Aktualisierung nimmt keine neuen Nutzerdatensätze oder privaten Verwaltungsansichten auf.
+Die vorhandenen Screenshots zeigen bereits veröffentlichte deutsche Discord-Beispiele vom August 2026. Sie enthalten öffentliche WoWS-Spieler- oder Clannamen und historische Werte. Es sind keine Livestatistiken; sie zeigen nicht die aktuelle deutsche oder englische Oberfläche. Diese Aktualisierung nimmt keine neuen Nutzerdatensätze oder privaten Verwaltungsansichten auf.
 
 ## Projekt und Rechte Dritter
 

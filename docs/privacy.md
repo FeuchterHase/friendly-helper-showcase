@@ -2,7 +2,7 @@
 
 **English** · [Deutsch](privacy.de.md) · [Home](../README.md)
 
-Reviewed: 24 October 2026.
+Reviewed: 14 November 2026.
 
 This page explains the scope of our public documentation. The website's [Privacy Policy](https://friendly-helpers.de/en/privacy) and [Terms of Use](https://friendly-helpers.de/en/terms) contain the full service information and contact details.
 
@@ -26,7 +26,7 @@ Removing the bot, signing out or withdrawing from an event does not automaticall
 
 ## Presentation images
 
-The existing screenshots show already published German Discord examples from August 2026. They contain public WoWS player or clan names and historical values. They are not live statistics, and they do not establish the current layout or an English bot release. No new user records or private administrative views are included in this update.
+The existing screenshots show already published German Discord examples from August 2026. They contain public WoWS player or clan names and historical values. They are not live statistics, and they do not show the current German or English interface. No new user records or private administrative views are included in this update.
 
 ## Project and third-party rights
 
