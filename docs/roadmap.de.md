@@ -13,7 +13,7 @@ Stand: 14. November 2026. Diese Seite unterscheidet veröffentlichte Funktionen,
 - Spieler-, Clan- und Schiffsprofile, Rekorde, Ranglisten und Vergleiche mit Berücksichtigung der Datenabdeckung.
 - Kumulierte Ranked-Unterstützung und getrennte saisonale Ranked-Ansichten; Unternehmen mit eigenen Kennzahlengrenzen.
 - Erweiterte Schiffsreferenzen, Kommandanten und Karten.
-- Deutscher und englischer Discord-Bot mit verlinkten Webdetails, Sprachwahl je Server und lokalisierten Befehlsnamen. Die persönliche Discord-Abnahme steht noch aus; siehe unten.
+- Deutscher und englischer Discord-Bot mit verlinkten Webdetails, Sprachwahl je Server und lokalisierten Befehlsnamen. Die persönliche Discord-Abnahme wurde vom Projektinhaber bestätigt.
 - Deutsches und englisches Control Panel für unterstützte Servereinstellungen einschließlich Willkommen, Statistiken, Benachrichtigungen, Demo und Quiz. Seine persönliche Anzeigesprache ist von der Bot-Sprache jedes Servers getrennt.
 - Neun Benachrichtigungsmodule einschließlich veröffentlichter PatchRadar-Vergleiche.
 - Community-Quizfunktionen, freie Spiele und Ranked-Runden mit eigenen Regeln.
@@ -26,7 +26,7 @@ Das Operations Center unterstützt interne Spieltermine auf ausgewählten, dafü
 
 ## Sprachfreigabe und verbleibende Prüfung
 
-Das zweisprachige Control Panel ist seit dem 13. November produktiv, Bot und Einladungsseiten folgten am 14. November. Die technische Aktivierung ist abgeschlossen. Die persönlichen Bedienungsprüfungen des Control Panels und der vollständigen Discord-Nutzung sowie die Beobachtung natürlicher englischer Benachrichtigungen stehen noch aus.
+Das zweisprachige Control Panel ist seit dem 13. November produktiv, Bot und Einladungsseiten folgten am 14. November. Die technische Aktivierung ist abgeschlossen; der Projektinhaber hat die persönliche Discord-Abnahme am 14. November bestätigt. Die separate Control-Panel-Abnahme und die Beobachtung natürlicher englischer Benachrichtigungen stehen noch aus.
 
 Neue Server starten auf Deutsch. Die berechtigte Serververwaltung kann die Sprache öffentlicher Antworten über `/speak` oder das Control Panel ändern; bestehende Server werden nicht automatisch umgestellt. Die persönliche Discord-Sprache bestimmt die angezeigten Befehlsnamen.
 

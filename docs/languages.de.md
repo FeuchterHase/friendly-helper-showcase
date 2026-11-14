@@ -2,7 +2,7 @@
 
 [English](languages.md) · [Deutsch](languages.de.md) · [Projektübersicht](../README.de.md)
 
-Stand 14. November 2026 unterstützen Website, reguläre Control-Panel-Oberflächen und Discord-Bot Deutsch und Englisch. Die Bot-Sprachumstellung ist technisch produktiv aktiviert; die abschließende persönliche Abnahme in Discord und im Control Panel sowie die Beobachtung regulärer englischer Zustellungen stehen noch aus. Die Sprachwahl erfolgt unabhängig: Eine englische Webseite ändert nicht die Bot-Sprache eines Servers.
+Stand 14. November 2026 unterstützen Website, reguläre Control-Panel-Oberflächen und Discord-Bot Deutsch und Englisch. Die Bot-Sprachumstellung ist produktiv aktiviert; der Projektinhaber hat die persönliche Discord-Abnahme am 14. November bestätigt. Die separate Control-Panel-Abnahme und die Beobachtung regulärer englischer Zustellungen stehen noch aus. Die Sprachwahl erfolgt unabhängig: Eine englische Webseite ändert nicht die Bot-Sprache eines Servers.
 
 | Bereich | Sprachverfügbarkeit |
 | --- | --- |

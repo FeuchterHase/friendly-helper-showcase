@@ -8,7 +8,7 @@
 
 Friendly Helpers ist unser unabhängiges Communityprojekt rund um World of Warships: eine öffentliche Webseite, der Discord-Bot **Friendly-Helper**, Spieler- und Clanstatistiken, Spielinformationen, redaktionelle Artikel und konfigurierbare Communityfunktionen. Discord liefert schnelle Antworten; die Webseite ergänzt ausführliche Profile, Vergleiche und Erklärungen.
 
-**Dokumentationsstand: 14. November 2026.** Webseite, Discord-Bot und Control Panel sind auf Deutsch und Englisch verfügbar. Die englische Botfassung ist produktiv aktiviert; die persönliche Prüfung der vollständigen Discord-Nutzung steht noch aus. Siehe die [Sprachübersicht](docs/languages.de.md).
+**Dokumentationsstand: 14. November 2026.** Webseite, Discord-Bot und Control Panel sind auf Deutsch und Englisch verfügbar. Die englische Botfassung ist produktiv aktiviert; die persönliche Discord-Abnahme wurde vom Projektinhaber abgeschlossen und bestätigt. Siehe die [Sprachübersicht](docs/languages.de.md).
 
 > Dieses Repository enthält ausschließlich öffentliche Dokumentation und Präsentationsmaterial. Sämtliche Entwicklungsquellen bleiben privat. Programmcode, ausführbare Beispiele, interne Konfigurationen und Implementierungsdokumentation gehören nicht hierher. Dieses Repository stellt kein Paket zum Selbstbetrieb bereit.
 

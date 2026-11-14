@@ -10,7 +10,7 @@ This changelog records public product milestones and documentation changes. It i
 - Added native English command names; their display follows each user's Discord language, independently of the server's bot language.
 - Published German and English invitation guides using the existing Bot Center, including setup, permissions and language explanations.
 - Reviewed every showcase guide in both languages, updated invitation links and command references, and added the Clan Center, FH Mods and current website preferences.
-- Retained the distinction between technical activation and hands-on Discord review, which remains pending. Existing screenshots remain clearly dated historical examples.
+- Completed the hands-on Discord review, confirmed by the project owner on 14 November. Existing screenshots remain clearly dated historical examples.
 
 ## Late October–November 2026 — website and administration
 

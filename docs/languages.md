@@ -2,7 +2,7 @@
 
 [English](languages.md) · [Deutsch](languages.de.md) · [Project overview](../README.md)
 
-As of 14 November 2026, the website, regular Control Panel screens and Discord bot support German and English. The bot's language rollout is technically live; final hands-on acceptance in Discord and the Control Panel, along with observation of natural English deliveries, remains open. Language choices are independent: reading an English web page does not change a server's bot language.
+As of 14 November 2026, the website, regular Control Panel screens and Discord bot support German and English. The bot's language rollout is live, and the project owner confirmed its hands-on Discord review on 14 November. The separate Control Panel review and observation of natural English deliveries remain open. Language choices are independent: reading an English web page does not change a server's bot language.
 
 | Area | Language availability |
 | --- | --- |

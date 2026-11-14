@@ -10,7 +10,7 @@ Dieser Verlauf dokumentiert öffentliche Produktmeilensteine und Dokumentations�
 - Native englische Befehlsnamen ergänzt; ihre Anzeige folgt der persönlichen Discord-Sprache, unabhängig von der Bot-Sprache des Servers.
 - Deutsche und englische Einladungsseiten im vorhandenen Bot Center mit Erklärungen zu Einrichtung, Berechtigungen und Sprache veröffentlicht.
 - Sämtliche Showcase-Anleitungen in beiden Sprachen geprüft, Einladungslinks und Befehlsreferenzen aktualisiert sowie Clan Center, FH Mods und aktuelle Websitepräferenzen ergänzt.
-- Technische Aktivierung und persönliche Discord-Abnahme weiterhin unterschieden; Letztere steht noch aus. Vorhandene Screenshots bleiben ausdrücklich datierte historische Beispiele.
+- Persönliche Discord-Abnahme abgeschlossen und am 14. November durch den Projektinhaber bestätigt. Vorhandene Screenshots bleiben ausdrücklich datierte historische Beispiele.
 
 ## Ende Oktober–November 2026 — Webseite und Verwaltung
 

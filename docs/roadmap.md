@@ -13,7 +13,7 @@ Reviewed: 14 November 2026. This page distinguishes released capabilities from l
 - Player, clan and ship profiles, records, rankings and comparisons, with coverage-aware statistics.
 - Cumulative Ranked support and separate seasonal Ranked views; Operations support with its own metric limits.
 - Expanded ship reference information, commanders and maps.
-- German and English Discord bot with linked web details, server-specific language selection and localised command names. A hands-on Discord review is still pending; see below.
+- German and English Discord bot with linked web details, server-specific language selection and localised command names. The project owner has confirmed the hands-on Discord review.
 - German and English Control Panel for supported server settings, including welcome, statistics, notifications, demo and quiz features. Its personal display language is separate from each server's bot language.
 - Nine notification modules, including published Patch Radar comparisons.
 - Community quiz features, free play and ranked rounds with their own rules.
@@ -26,7 +26,7 @@ The Operations Center supports internal event organisation on selected enabled s
 
 ## Language rollout and remaining review
 
-The bilingual Control Panel went live on 13 November, followed by the bilingual bot and invitation pages on 14 November. Technical activation is complete. Hands-on reviews of the Control Panel and the full Discord workflow, and observation of natural English notification delivery, remain pending.
+The bilingual Control Panel went live on 13 November, followed by the bilingual bot and invitation pages on 14 November. Technical activation is complete, and the project owner confirmed the hands-on Discord review on 14 November. The separate Control Panel review and observation of natural English notification delivery remain pending.
 
 New servers start in German. An authorised administrator can change the server's public reply language with `/speak` or the Control Panel; existing servers are not switched automatically. Each user's Discord language controls the displayed command names.
 
