@@ -48,7 +48,13 @@ Public features are free to use. Friendly Helpers is an independent community pr
 
 ## Product examples
 
-These existing screenshots show **German Discord views from August 2026**. They illustrate the workflow; their values and layout are historical examples. They do not show the current English interface.
+**Find my clone · 1 December 2026:** These current German bot replies show both search directions: from an original to its variants and from a clone back to its original.
+
+| Original → variants | Clone → original |
+| --- | --- |
+| ![German bot reply for Kongō showing the original and five variants](screenshots/ship-clones-kongo.webp) | ![German bot reply for Hornet B showing Hornet, AL Hornet and Hornet B](screenshots/ship-clones-hornet-b.webp) |
+
+The older screenshots below show **German Discord views from August 2026**. They illustrate the workflow; their values and layout are historical examples. They do not show the current English interface.
 
 | Player profile | Clan comparison |
 | --- | --- |

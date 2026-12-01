@@ -48,7 +48,13 @@ Die öffentlichen Funktionen sind kostenlos. Friendly Helpers ist ein unabhängi
 
 ## Produktbeispiele
 
-Die vorhandenen Screenshots zeigen **deutsche Discord-Ansichten vom August 2026**. Sie veranschaulichen die Nutzung; Werte und Gestaltung sind historische Beispiele. Die aktuelle englische Oberfläche ist darauf nicht zu sehen.
+**Find my clone · 1. Dezember 2026:** Diese aktuellen deutschen Bot-Antworten zeigen beide Suchrichtungen: vom Original zu seinen Varianten und vom Klon zurück zum Original.
+
+| Original → Varianten | Klon → Original |
+| --- | --- |
+| ![Deutsche Bot-Antwort für Kongō mit Original und fünf Varianten](screenshots/ship-clones-kongo.webp) | ![Deutsche Bot-Antwort für Hornet B mit Hornet, AL Hornet und Hornet B](screenshots/ship-clones-hornet-b.webp) |
+
+Die folgenden älteren Screenshots zeigen **deutsche Discord-Ansichten vom August 2026**. Sie veranschaulichen die Nutzung; Werte und Gestaltung sind historische Beispiele. Die aktuelle englische Oberfläche ist darauf nicht zu sehen.
 
 | Spielerprofil | Clanvergleich |
 | --- | --- |
