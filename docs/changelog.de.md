@@ -4,6 +4,11 @@
 
 Dieser Verlauf dokumentiert öffentliche Produktmeilensteine und Dokumentationsänderungen. Er ist keine Kopie privater Commits, Betriebsarbeiten oder Implementierungshistorie. Das Datum einer Dokumentationsaktualisierung ist nicht das Veröffentlichungsdatum jeder darin beschriebenen Funktion.
 
+## 1. Dezember 2026 — Schiffsklone im Showcase
+
+- Öffentliche Schiffsklon-Übersicht in den Funktionsbeschreibungen und der Projektübersicht auf Deutsch und Englisch ergänzt.
+- Find my clone dokumentiert: `/klone` im deutschen und `/clones` im englischen Discord finden Originale und geklonte Versionen in beide Richtungen, mit Schiffslinks und einem Button zur vollständigen Liste.
+
 ## 14. November 2026 — zweisprachiger Bot und aktuelles Showcase
 
 - Deutsche und englische Botantworten, interaktive Bedienelemente, automatische Nachrichten und Quizinhalte mit serverbezogener Sprachwahl über `/speak` und das Control Panel aktiviert.

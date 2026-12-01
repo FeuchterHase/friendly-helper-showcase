@@ -11,6 +11,7 @@ Verwende die Befehle auf einem Discord-Server, auf dem Friendly-Helper Mitglied 
 | Discord auf Deutsch | Discord auf Englisch | Funktion |
 | --- | --- | --- |
 | `/info` | `/info` | Zeigt Bild, Eigenschaften, Bewaffnung und Verbrauchsmaterialien eines Schiffs mit Link zur Detailseite. |
+| `/klone` | `/clones` | Find my clone: findet ein Original und seine Klone in beide Richtungen, mit Bild, Schiffslinks und der [vollständigen Liste](https://friendly-helpers.de/ship-clones). Beispiel: `/klone schiff:Hornet B`. |
 | `/liste` | `/ships` | Findet Schiffe anhand der verfügbaren Filter. |
 | `/vergleich` | `/compare` | Vergleicht die Eigenschaften zweier Schiffe. |
 | `/zufallsschiff` | `/randomship` | Wählt ein zufälliges Schiff aus. |

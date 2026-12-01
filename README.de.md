@@ -21,6 +21,7 @@ Friendly Helpers ist unser unabhängiges Communityprojekt rund um World of Warsh
 | Discord | Deutsche und englische Antworten, Schiffsinformationen, Spieler- und Clanprofile, Ranglisten, Vergleiche, Karten, Kommandanten und passende Hilfen mit Links zu ausführlichen Webansichten |
 | Statistiken | Spielerrekorde, Errungenschaften, Schiffsstatistiken, Clanaktivität und Vergleiche; PvP, Co-op, Unternehmen, Clangefechte und kumulierte Ranked-Daten, soweit unterstützt |
 | Spieldaten | Schiffsprofile und Forschungsinformationen, Kommandanten, Karten, Schiffsvergleiche und filterbare Tabellen |
+| [Schiffsklone](https://friendly-helpers.de/ship-clones) | Originale und ihre geklonten Versionen nebeneinander, mit Suche, Klassenfiltern, Schiffslinks und Meta-Rängen; `/klone` findet dieselbe Schiffsfamilie in Discord |
 | Clan Center | Bekannte EU-Clans entdecken, ihre Profile filtern und Clans in Explorer- und Match-Ansichten vergleichen |
 | FH Mods | Vier alternative WoWS-Ribbon-Designs mit Vorschauen, direkten Downloads und Installationshilfen |
 | Communityfunktionen | Server- und Clanstatistiken, Willkommensnachrichten, konfigurierbare Benachrichtigungen, Demomodus und Quizfunktionen |

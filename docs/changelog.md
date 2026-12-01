@@ -4,6 +4,11 @@
 
 This changelog records public product milestones and documentation changes. It is not a copy of private commits, operational work or implementation history. A documentation refresh date is not the release date of every feature it describes.
 
+## 1 December 2026 — ship clones in the showcase
+
+- Added the public ship-clone overview to the feature guides and project overview in German and English.
+- Documented Find my clone: `/clones` in English Discord and `/klone` in German Discord find originals and their cloned versions in both directions, with ship links and a button for the full list.
+
 ## 14 November 2026 — bilingual bot and updated showcase
 
 - Activated German and English bot responses, interactive controls, automatic messages and quiz content, with a server language setting through `/speak` and the Control Panel.

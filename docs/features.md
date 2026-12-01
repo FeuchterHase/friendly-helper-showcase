@@ -30,10 +30,13 @@ Operations comparisons use available measures such as win rate, average XP and s
 | --- | --- |
 | [Ships](https://friendly-helpers.de/en/ships) | Search and filters by name, nation, class and tier; ship images, descriptions, armament, survivability, mobility, concealment, consumables, upgrades and available modules. |
 | Ship details | Research relationships, aircraft and special weapon characteristics where available, plus known players and links to their ship statistics. |
+| [Ship clones](https://friendly-helpers.de/en/ship-clones) | Alphabetical overview of originals and their cloned versions, with search, class and tier filters, sorting, ship images, nation flags, ship links and linked meta ranks. |
 | [Commanders](https://friendly-helpers.de/en/commanders) | Portraits, nation, talents, enhanced skills, ordinary skills and rank progression. |
 | [Maps (German)](https://friendly-helpers.de/karten) | Map images, descriptions and available battle information, grouped into standard maps, Operations, event maps and other maps. The English map page is temporarily unavailable as of 14 November; use the German view. |
 
 Relevant ship and commander pages also link to published Logbook articles. The bot provides compact ship information, filtered lists, a random ship, maps and commanders directly in Discord.
+
+**Find my clone:** `/clones ship:Hornet B` finds the original Hornet, AL Hornet and Hornet B. Start with either an original or a clone; the reply includes an image, links to the ship pages and a button for the complete list. In German Discord, the command is `/klone schiff:Hornet B`. Notes in the list explain relevant differences between variants.
 
 ## Comparisons
 

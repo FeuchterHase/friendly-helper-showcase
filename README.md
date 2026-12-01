@@ -21,6 +21,7 @@ Friendly Helpers is our independent World of Warships community project: a publi
 | Discord | German and English replies, ship information, player and clan profiles, rankings, comparisons, maps, commanders and contextual help with links to detailed web views |
 | Statistics | Player records, achievements, ship statistics, clan activity and comparisons; PvP, Co-op, Operations, Clan Battles and cumulative Ranked data where supported |
 | Game reference | Ship profiles and research information, commanders, maps, ship comparisons and filterable tables |
+| [Ship clones](https://friendly-helpers.de/en/ship-clones) | Originals and their cloned versions side by side, with search, class filters, ship links and meta ranks; `/clones` finds the same ship family in Discord |
 | Clan Center | Browse known EU clans, filter their profiles and compare clans through the Explorer and Match views |
 | FH Mods | Four alternative WoWS ribbon designs, previews, direct downloads and installation guidance |
 | Community tools | Server and clan statistics, welcome messages, configurable notifications, demo mode and quiz features |
