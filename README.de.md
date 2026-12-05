@@ -51,6 +51,12 @@ Die öffentlichen Funktionen sind kostenlos. Friendly Helpers ist ein unabhängi
 
 **YouTube-Benachrichtigungen:** Öffne `/youtube` in Discord oder den YouTube-Bereich im [Control Panel](https://cp.friendly-helpers.de/). Füge Kanäle hinzu, wähle Ziele und aktiviere nur die Benachrichtigungen, die deine Community möchte. Eine YouTube-Anmeldung, ein eigener API-Schlüssel oder ein zusätzlicher Discord-Bot sind nicht erforderlich. Siehe die [Funktionsbeschreibung](docs/features.de.md#youtube-benachrichtigungen) und die [Einrichtungsschritte](docs/usage.de.md#youtube-benachrichtigungen).
 
+Diese echten deutschen Discord-Screenshots stammen vom **5. Dezember 2026**. Die Einstellungen zeigen die Ersteinrichtung vor der ausdrücklichen Aktivierung: Das Modul ist inaktiv, kein Zielkanal ausgewählt und die Veröffentlichung des letzten Videos ausgeschaltet. Die Ankündigung zeigt beispielhaft ein bereits verfügbares Video.
+
+| YouTube-Einstellungen in Discord | Veröffentlichte YouTube-Ankündigung |
+| --- | --- |
+| ![Private deutsche YouTube-Einstellungen mit inaktivem Modul, ohne Standardzielkanal und mit ausgeschalteter Option für das letzte Video](screenshots/youtube-discord-settings.png) | ![Friendly-Helper-Ankündigung eines bereits vorhandenen Friendly-Helpers-YouTube-Videos mit Titel, Link und YouTube-Vorschau](screenshots/youtube-notification.png) |
+
 **Find my clone · 1. Dezember 2026:** Diese aktuellen deutschen Bot-Antworten zeigen beide Suchrichtungen: vom Original zu seinen Varianten und vom Klon zurück zum Original.
 
 | Original → Varianten | Klon → Original |

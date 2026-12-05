@@ -51,6 +51,12 @@ Public features are free to use. Friendly Helpers is an independent community pr
 
 **YouTube notifications:** use `/youtube` in Discord or the YouTube area in the [Control Panel](https://cp.friendly-helpers.de/). Add channels, choose destinations and enable only the notifications your community wants. No YouTube login, personal API key or additional Discord bot is required. See the [feature guide](docs/features.md#youtube-notifications) and [setup steps](docs/usage.md#youtube-notifications).
 
+These real German Discord screenshots are from **5 December 2026**. The settings show initial setup before deliberate activation: the module is inactive, no destination is selected and posting the latest video is off. The announcement is an example using an already available video.
+
+| YouTube settings in Discord | A published YouTube announcement |
+| --- | --- |
+| ![German private YouTube settings with the module inactive, no default destination and the latest-video option off](screenshots/youtube-discord-settings.png) | ![Friendly-Helper announcement linking to an existing Friendly Helpers YouTube video with its title and YouTube preview](screenshots/youtube-notification.png) |
+
 **Find my clone · 1 December 2026:** These current German bot replies show both search directions: from an original to its variants and from a clone back to its original.
 
 | Original → variants | Clone → original |

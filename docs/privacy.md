@@ -26,7 +26,7 @@ Removing the bot, signing out or withdrawing from an event does not automaticall
 
 ## Presentation images
 
-The existing screenshots show already published German Discord examples from August 2026. They contain public WoWS player or clan names and historical values. They are not live statistics, and they do not show the current German or English interface. No new user records or private administrative views are included in this update.
+The screenshots show real German Discord views: historical player, clan, demo and notification examples from August 2026, ship-clone replies from 1 December and YouTube settings and an announcement from 5 December. The project owner supplied the YouTube images for publication; the settings include the owner's public Discord handle and the Friendly Helpers YouTube channel. The announcement links to an already available video. These are dated examples, not live statistics or a statement of a server's current configuration. They do not show the English interface or a Control Panel view. No credentials or confidential operating information are published.
 
 ## Project and third-party rights
 

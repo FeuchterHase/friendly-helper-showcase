@@ -10,6 +10,7 @@ This changelog records public product milestones and documentation changes. It i
 - Added `/youtube` and the matching Control Panel area for shared channel settings, destinations, search, pagination and optional latest-video posts.
 - Expanded the German and English feature, setup and command guides with the required permissions and a link to the new Bot Center chapter.
 - No personal YouTube API key, YouTube account or additional bot is required.
+- Added real German Discord screenshots of the initial YouTube settings and an announcement of an already available video.
 
 ## 1 December 2026 — ship clones in the showcase
 

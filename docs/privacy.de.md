@@ -26,7 +26,7 @@ Das Entfernen des Bots, eine Abmeldung oder der Rückzug von einem Termin lösch
 
 ## Präsentationsbilder
 
-Die vorhandenen Screenshots zeigen bereits veröffentlichte deutsche Discord-Beispiele vom August 2026. Sie enthalten öffentliche WoWS-Spieler- oder Clannamen und historische Werte. Es sind keine Livestatistiken; sie zeigen nicht die aktuelle deutsche oder englische Oberfläche. Diese Aktualisierung nimmt keine neuen Nutzerdatensätze oder privaten Verwaltungsansichten auf.
+Die Screenshots zeigen echte deutsche Discord-Ansichten: historische Spieler-, Clan-, Demo- und Benachrichtigungsbeispiele vom August 2026, Schiffsklon-Antworten vom 1. Dezember sowie YouTube-Einstellungen und eine Ankündigung vom 5. Dezember. Der Projektinhaber hat die YouTube-Bilder zur Veröffentlichung bereitgestellt; die Einstellungen zeigen seinen öffentlichen Discord-Namen und den YouTube-Kanal von Friendly Helpers. Die Ankündigung verlinkt ein bereits verfügbares Video. Die Bilder sind datierte Beispiele, keine Livestatistiken oder Aussage über die aktuelle Konfiguration eines Servers. Sie zeigen weder die englische Oberfläche noch eine Control-Panel-Ansicht. Zugangsdaten und vertrauliche Betriebsinformationen werden nicht veröffentlicht.
 
 ## Projekt und Rechte Dritter
 

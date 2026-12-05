@@ -10,6 +10,7 @@ Dieser Verlauf dokumentiert öffentliche Produktmeilensteine und Dokumentations�
 - `/youtube` und den passenden Control-Panel-Bereich für gemeinsame Kanaleinstellungen, Zielkanäle, Suche, Seiten und die optionale Veröffentlichung des letzten Videos ergänzt.
 - Deutsche und englische Funktions-, Einrichtungs- und Befehlsbeschreibungen um die benötigten Rechte und einen Link zum neuen Bot-Center-Kapitel erweitert.
 - Kein eigener YouTube-API-Schlüssel, YouTube-Konto oder zusätzlicher Bot erforderlich.
+- Echte deutsche Discord-Screenshots der ersten YouTube-Einstellungen und einer Ankündigung eines bereits verfügbaren Videos ergänzt.
 
 ## 1. Dezember 2026 — Schiffsklone im Showcase
 
