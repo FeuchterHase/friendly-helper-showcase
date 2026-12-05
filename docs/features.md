@@ -2,9 +2,9 @@
 
 [English](features.md) · [Deutsch](features.de.md) · [Project overview](../README.md)
 
-**Documentation date: 14 November 2026.**
+**YouTube documentation added: 5 December 2026.** Other feature descriptions retain their stated availability limits.
 
-Friendly Helpers connects a World of Warships Discord bot, a public website and a browser-based Control Panel. The bot gives concise answers in Discord; the website provides detailed profiles, comparisons and reference information. Administrators choose which community features to use on their server.
+Friendly Helpers connects a Discord bot, a public website and a browser-based Control Panel. Alongside World of Warships information, it offers general community tools such as YouTube notifications and welcome messages. The bot gives concise answers in Discord; the website provides detailed profiles, comparisons and reference information. Administrators choose which community features to use on their server.
 
 Use the [hosted website](https://friendly-helpers.de/en/) or follow the [bot invitation guide](https://friendly-helpers.de/en/bot/invite). This repository documents the service; development sources and deployment instructions remain private.
 
@@ -125,11 +125,27 @@ Weekly distinctions require enough comparable history; enabling a module does no
 
 Module settings, destination channels and linked clans are separate for each Discord server. Patch Radar is the exception to the usual disabled starting state: it is preset on for a new server but remains silent until a destination channel is configured. Inviting the bot does not automatically create channels. Administrators use the explicit setup tools where needed.
 
+## YouTube notifications
+
+Friendly-Helper can announce new public videos from your chosen YouTube channels in your Discord server. The feature is available to **all existing and future servers** using the bot, including communities unrelated to World of Warships. You do not need a YouTube account, your own YouTube API key or an additional Discord bot.
+
+Open `/youtube` without parameters for the private Discord settings, or choose YouTube for your server in the [Control Panel](https://cp.friendly-helpers.de/). Both manage the same settings. Server owners, administrators and members with **Manage Server** can add a YouTube handle, channel ID or supported YouTube channel link, choose a shared Discord destination and optionally select a different destination for each YouTube channel.
+
+There is **no fixed limit on the number of YouTube channels**. Search and pages keep longer lists manageable. Each channel has its own enabled setting and optional latest-video setting; the module also has an overall enabled setting. Turn off a channel to pause that source, or turn off the module to pause all YouTube announcements for the server.
+
+The module starts **disabled on every server**. Friendly Helpers is added once as a suggested YouTube channel; you can remove it, and it will not be automatically added again. This suggestion does not publish anything. Choose a destination and explicitly enable the module and the channels you want to follow.
+
+**Post latest video** is off by default. When selected before a channel actually changes from inactive to active, it can publish that channel's latest eligible video once. Saving an already active configuration or changing a destination does not request another latest-video post. Leaving the option off starts with future videos and does not publish a backlog. Public Shorts are included; scheduled streams and premieres wait until they actually start and are publicly available.
+
+The bot needs **View Channel** and **Send Messages** in each destination. **Embed Links** allows YouTube previews. Channel-specific permission overrides still apply even when the invitation granted those permissions. Announcements follow the server's German or English bot language; the settings follow your Discord or Control Panel language.
+
+See the [Bot Center chapter](https://friendly-helpers.de/en/bot/youtube) and [setup guide](usage.md#youtube-notifications).
+
 ## Control Panel and external Discord servers
 
 The [Control Panel](https://cp.friendly-helpers.de/) lets authorised server administrators manage supported functions after signing in with Discord. Server owners, administrators and members with **Manage Server** can manage their permitted server areas. Native Discord administration centres remain available as well.
 
-The available areas include Welcome, Server Stats, Clan Stats, notifications, Demo mode and Quiz Center. Clan selections are independent for Clan Stats, notifications and clan quizzes. Settings for one Discord server do not configure another server. Standard bot commands and these supported modules can be used by external communities, subject to their permissions and configuration.
+The available areas include Welcome, Server Stats, Clan Stats, notifications, YouTube, Demo mode and Quiz Center. Clan selections are independent for Clan Stats, notifications and clan quizzes. Settings for one Discord server do not configure another server. Standard bot commands and these supported modules can be used by external communities, subject to their permissions and configuration.
 
 New servers start with German bot responses. Server owners and members with **Manage Server** can switch the server's bot language using `/speak` or the Control Panel, including on German-speaking servers. The Control Panel's personal language setting is independent of this server setting. Project-owner-only areas intentionally remain German.
 

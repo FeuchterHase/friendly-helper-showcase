@@ -19,6 +19,7 @@ Stand 14. November 2026 unterstützen Website, reguläre Control-Panel-Oberfläc
 | Geschützte Bereiche für den Projektinhaber | Deutsch |
 | Öffentliche Botantworten, automatische Nachrichten und Quizinhalte | Folgen der deutschen oder englischen Bot-Sprache des Servers |
 | Native Slash-Befehlsnamen und private Interaktionsdialoge | Folgen der persönlichen Discord-Sprache; englische Namen stehen für Englisch (UK) und Englisch (US) bereit |
+| YouTube-Einstellungen in Discord und Control Panel | Deutsch und Englisch; `/youtube` heißt in beiden Sprachen gleich und Ankündigungen folgen der Bot-Sprache des Servers |
 | Logbuch-RSS | Deutsch |
 
 ## Sprache auf der Webseite wählen

@@ -19,6 +19,7 @@ As of 14 November 2026, the website, regular Control Panel screens and Discord b
 | Restricted project-owner screens | German |
 | Public bot replies, automatic messages and quiz content | Follow the server's German or English bot setting |
 | Native slash command names and private interaction screens | Follow the user's Discord language; English names are available for English (UK) and English (US) |
+| YouTube settings in Discord and the Control Panel | German and English; `/youtube` has the same command name in both languages and announcements follow the server's bot language |
 | Logbook RSS feed | German |
 
 ## Choose your website language

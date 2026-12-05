@@ -22,7 +22,7 @@ Die angezeigten Befehlsnamen folgen deiner persönlichen Discord-Sprache. So wir
 
 Der Bot benötigt keine **Administrator**-Berechtigung. Sein Zugriff auf die gewählten Kanäle muss die gewünschten Funktionen erlauben. Private Kanäle können eigene Berechtigungsanpassungen benötigen. Das Anlegen von Statistik- oder Benachrichtigungskanälen setzt die entsprechende Kanalverwaltungsberechtigung voraus.
 
-Die Einladung erstellt nicht automatisch Statistikkanäle und startet keine Begrüßungen, Quizfragen oder Vorführungen. Auf neu hinzugefügten Servern ist Patch Radar bereits eingeschaltet, bleibt aber ohne eingerichteten Zielkanal still. Prüfe diese Einstellung, wenn du Benachrichtigungsziele auswählst.
+Die Einladung erstellt nicht automatisch Statistikkanäle und startet keine Begrüßungen, YouTube-Ankündigungen, Quizfragen oder Vorführungen. YouTube startet auf jedem Server deaktiviert. Auf neu hinzugefügten Servern ist Patch Radar bereits eingeschaltet, bleibt aber ohne eingerichteten Zielkanal still. Prüfe diese Einstellung, wenn du Benachrichtigungsziele auswählst.
 
 ## Deinen Server einrichten
 
@@ -32,7 +32,7 @@ Die Einladung erstellt nicht automatisch Statistikkanäle und startet keine Begr
 4. Öffne die gewünschte Funktion, wähle Zielkanal und Optionen und speichere deine Änderungen.
 5. Wenn ein Test angeboten wird, prüfe die markierte Ausgabe in Discord vor der regelmäßigen Nutzung. Quiz und Demomodus benötigen vor der Aktivierung einen erfolgreichen Test.
 
-Bei deutscher Discord-Sprache ist die Einrichtung auch direkt über `/welcome einrichten`, `/serverstats einrichten`, `/clanserverstats einrichten`, `/notifications einrichten`, `/demomodus einrichten` und `/quiz einrichten` möglich. Der [Befehlskatalog](commands.de.md) nennt die englischen Entsprechungen. Diese privaten Dialoge folgen deiner Discord-Sprache.
+Bei deutscher Discord-Sprache ist die Einrichtung auch direkt über `/welcome einrichten`, `/serverstats einrichten`, `/clanserverstats einrichten`, `/notifications einrichten`, `/youtube`, `/demomodus einrichten` und `/quiz einrichten` möglich. Der [Befehlskatalog](commands.de.md) nennt die englischen Entsprechungen. Diese privaten Dialoge folgen deiner Discord-Sprache.
 
 Die Einstellungen gelten für den ausgewählten Discord-Server. Die Clanauswahl für Clan-Statistiken, Benachrichtigungen und Clan-Quiz ist getrennt: Eine Auswahl in einem Bereich richtet die anderen nicht mit ein.
 
@@ -61,6 +61,20 @@ Wähle für jedes Modul einen Zielkanal und Status. Im Control Panel lassen sich
 Clanbezogene Module benötigen eine eigene Clanauswahl und ausreichend verfügbare Daten. Wochenauszeichnungen setzen vergleichbare Beobachtungen über einen Zeitraum voraus; die Aktivierung erzeugt noch keine vollständige Vorwoche. Einzelheiten stehen im [Benachrichtigungsleitfaden mit Wochenbewertung](https://friendly-helpers.de/notifications).
 
 Logbuch-Ankündigungen wählen den jüngsten passenden Beitrag und versenden keinen Rückstau älterer Beiträge. Sie folgen der Bot-Sprache des Servers: Englische Server erhalten eine verfügbare, freigegebene englische Fassung, andernfalls ein deutlich gekennzeichnetes deutsches Original. Eine spätere Übersetzung löst keine zweite Ankündigung aus. Where-Winds-Meet-Ankündigungen und die Logbuch-Diskussionsschaltflächen sind auf den Friendly-Helpers-Communityserver begrenzt.
+
+## YouTube-Benachrichtigungen
+
+YouTube ist auf jedem Server mit Friendly-Helper verfügbar, auch ohne Bezug zu World of Warships. Du brauchst keinen eigenen API-Schlüssel, keine YouTube-Anmeldung und keinen weiteren Bot.
+
+1. Öffne als Serverinhaber oder Mitglied mit **Administrator** oder **Server verwalten** `/youtube` ohne Parameter in Discord oder wähle deinen Server und YouTube im [Control Panel](https://cp.friendly-helpers.de/).
+2. Prüfe den einmalig zur Einrichtung vorgeschlagenen YouTube-Kanal von Friendly Helpers. Behalte oder entferne ihn. Nach dem Entfernen erscheint er nur wieder, wenn du ihn selbst hinzufügst.
+3. Füge die gewünschten Kanäle über einen YouTube-Handle wie `@Friendly-Helpers`, eine Kanal-ID oder einen unterstützten YouTube-Kanallink hinzu. Du kannst beliebig viele Kanäle einrichten; mit Suche und Seiten bleibt die Liste übersichtlich.
+4. Wähle einen bestehenden Discord-Textkanal als Standardziel. Bei Bedarf legst du für einen einzelnen YouTube-Kanal einen abweichenden Zielkanal fest. Der Bot benötigt dort **Kanal ansehen** und **Nachrichten senden**; **Links einbetten** ermöglicht Vorschauen. Prüfe auch die eigenen Berechtigungsüberschreibungen des Zielkanals.
+5. Entscheide für jede Quelle **vor ihrer Aktivierung**, ob du **Letztes Video veröffentlichen** einschalten möchtest. Die Option ist standardmäßig aus. Wenn sie eingeschaltet ist, kann bei einem tatsächlichen Wechsel von inaktiv zu aktiv einmal das letzte geeignete Video veröffentlicht werden. Ohne diese Option beginnt die Überwachung mit zukünftigen Videos und sendet keine älteren Uploads.
+6. Aktiviere die gewünschten YouTube-Kanäle und das gesamte Modul. Speichere deine Änderungen im Control Panel. Aktualisiere nach Abschluss einer Aktion die Discord-Einstellungen oder prüfe ihren Status im Control Panel. Beide Oberflächen verwenden dieselbe Konfiguration.
+7. Sende bei Bedarf ausdrücklich einen markierten Test an den Zielkanal und prüfe das Ergebnis. Deaktiviere eine Quelle, um sie zu pausieren, oder das Modul, um alle YouTube-Ankündigungen auf diesem Server zu pausieren.
+
+Auf bestehenden und neuen Servern startet das Modul deaktiviert; die Kanalvorbelegung veröffentlicht für sich allein nichts. Eine bereits aktive Konfiguration erneut zu speichern oder den Zielkanal zu ändern, sendet das letzte Video nicht erneut. Ankündigungen verwenden die deutsche oder englische Bot-Sprache des Servers. Öffentliche Shorts sind enthalten; geplante Livestreams und Premieren warten bis zum tatsächlichen öffentlichen Start. Das [Bot Center](https://friendly-helpers.de/bot/youtube) erklärt die Funktion ausführlich.
 
 ## Quiz und Vorführungen
 

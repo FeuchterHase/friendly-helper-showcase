@@ -2,7 +2,7 @@
 
 [English](architecture.md) · **Deutsch** · [Start](../README.de.md)
 
-Stand: 14. November 2026. Dieser öffentliche Überblick erklärt die Aufgaben der Bestandteile; er ist keine Implementierungs- oder Betriebsanleitung.
+YouTube ergänzt: 5. Dezember 2026. Dieser öffentliche Überblick erklärt die Aufgaben der Bestandteile; er ist keine Implementierungs- oder Betriebsanleitung.
 
 ## Von Informationen zu nützlichen Ansichten
 
@@ -14,12 +14,15 @@ Stand: 14. November 2026. Dieser öffentliche Überblick erklärt die Aufgaben d
 | Webseite | Macht ausführliche Informationen durchsuchbar und vergleichbar | Deutsche und englische Seiten, helle und dunkle Darstellung, Filter, Diagramme und teilbare Vergleiche |
 | Discord-Bot | Bringt kompakte Informationen und konfigurierte Communityfunktionen auf einen Server | Deutsche oder englische Befehle und Antworten, Weblinks, Quizrunden, Statistiken und Benachrichtigungen |
 | Control Panel | Bietet berechtigten Administratoren unterstützte Servereinstellungen | Eine deutsche oder englische Oberfläche für Serverauswahl, Funktionskonfiguration und Bot-Sprache |
+| YouTube-Benachrichtigungen | Folgt öffentlichen Videos der von jedem Server ausgewählten Kanäle | Videoankündigungen in gewählten Discord-Zielen, verwaltet über `/youtube` oder das Control Panel |
 | Redaktionelles Logbuch | Ergänzt vom Projekt ausgewählte Artikel, Anleitungen und Einordnungen | Veröffentlichte Artikel, freigegebene Übersetzungen, passende Referenzen und RSS |
 | PatchRadar | Zeigt veröffentlichte Vergleiche ausgewählter Spielversionen | Schiffsänderungen und deren Historie auf der Webseite, im Bot und in konfigurierten Benachrichtigungen |
 | Clan Center | Erschließt bekannte EU-Clans und vergleicht Suchvorlieben mit verfügbaren Nachweisen | Explorer und Match mit Filtern, Clanprofilen, Vergleichen und Angaben zur Abdeckung |
 | FH Mods | Stellt vier alternative Ribbon-Stile für World of Warships vor | Vorschauen, Downloads und Installationsanleitungen |
 
 Ein Spieler kann ein kompaktes Discord-Profil aufrufen und dem Link zur ausführlichen Webansicht folgen. Ein veröffentlichter PatchRadar-Vergleich lässt sich auf der Webseite lesen und auf einem Server mit eingerichteter Benachrichtigung ankündigen. Ein Logbuchartikel kann auf die behandelten Schiffe und Kommandanten verweisen.
+
+Eine Community kann [YouTube-Benachrichtigungen](features.de.md#youtube-benachrichtigungen) auch ohne WoWS-Funktionen nutzen. Discord-Einstellungen und Control Panel verwalten dieselbe YouTube-Konfiguration. Das Modul ist für jeden Server verfügbar und startet deaktiviert; die Administration entscheidet über Quellen, Zielkanäle und Aktivierung.
 
 ## Gemeinsame Informationen, unterschiedliche Aufgaben
 

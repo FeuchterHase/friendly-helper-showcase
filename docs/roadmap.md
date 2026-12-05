@@ -2,7 +2,7 @@
 
 **English** · [Deutsch](roadmap.de.md) · [Home](../README.md)
 
-Reviewed: 14 November 2026. This page distinguishes released capabilities from limited availability and future work. It does not promise release dates.
+YouTube added: 5 December 2026. This page distinguishes released capabilities from limited availability and future work. It does not promise release dates.
 
 ## Released
 
@@ -16,6 +16,7 @@ Reviewed: 14 November 2026. This page distinguishes released capabilities from l
 - German and English Discord bot with linked web details, server-specific language selection and localised command names. The project owner has confirmed the hands-on Discord review.
 - German and English Control Panel for supported server settings, including welcome, statistics, notifications, demo and quiz features. Its personal display language is separate from each server's bot language.
 - Nine notification modules, including published Patch Radar comparisons.
+- Global [YouTube notifications](features.md#youtube-notifications), separate from the Notification Center: any number of sources, per-channel destinations and optional latest-video posts, managed in Discord or the Control Panel. Available to every server and disabled by default.
 - Community quiz features, free play and ranked rounds with their own rules.
 - Logbook publishing, author pages, categories, RSS and released English translations.
 - Public status pages and desktop search assistance in German and English.

@@ -2,9 +2,9 @@
 
 [English](features.md) · [Deutsch](features.de.md) · [Projektübersicht](../README.de.md)
 
-**Dokumentationsstand: 14. November 2026.**
+**YouTube-Dokumentation ergänzt: 5. Dezember 2026.** Die übrigen Funktionsbeschreibungen behalten ihre angegebenen Verfügbarkeitsgrenzen.
 
-Friendly Helpers verbindet einen World-of-Warships-Discord-Bot, eine öffentliche Webseite und ein Control Panel im Browser. Der Bot liefert kompakte Antworten in Discord; die Webseite ergänzt ausführliche Profile, Vergleiche und Nachschlageinformationen. Die Administration entscheidet, welche Community-Funktionen auf ihrem Server genutzt werden.
+Friendly Helpers verbindet einen Discord-Bot, eine öffentliche Webseite und ein Control Panel im Browser. Neben World-of-Warships-Informationen bietet das Projekt allgemeine Communitywerkzeuge wie YouTube-Benachrichtigungen und Begrüßungen. Der Bot liefert kompakte Antworten in Discord; die Webseite ergänzt ausführliche Profile, Vergleiche und Nachschlageinformationen. Die Administration entscheidet, welche Community-Funktionen auf ihrem Server genutzt werden.
 
 Die Funktionen stehen auf der [betriebenen Webseite](https://friendly-helpers.de/) bereit; die [Einladungsführung](https://friendly-helpers.de/bot/invite) erklärt den Einstieg mit dem Bot. Dieses Repository dokumentiert den Dienst. Entwicklungsquellen und Bereitstellungsanleitungen bleiben privat.
 
@@ -125,11 +125,27 @@ Wochenauszeichnungen benötigen ausreichend vergleichbare Historie. Eine Aktivie
 
 Module, Zielkanäle und verknüpfte Clans werden für jeden Discord-Server getrennt eingestellt. Der Patch Radar bildet die Ausnahme vom üblichen deaktivierten Ausgangszustand: Auf einem neuen Server ist er voreingeschaltet, bleibt aber ohne festgelegten Zielkanal still. Die Bot-Einladung erstellt keine Kanäle automatisch. Dafür nutzt die Administration bei Bedarf die ausdrücklichen Einrichtungswerkzeuge.
 
+## YouTube-Benachrichtigungen
+
+Friendly-Helper kann neue öffentliche Videos ausgewählter YouTube-Kanäle auf deinem Discord-Server ankündigen. Die Funktion ist für **alle bestehenden und zukünftigen Server** mit dem Bot verfügbar, auch ohne Bezug zu World of Warships. Du brauchst weder eine YouTube-Anmeldung noch einen eigenen YouTube-API-Schlüssel oder einen zusätzlichen Discord-Bot.
+
+Öffne `/youtube` ohne Parameter für die privaten Discord-Einstellungen oder wähle YouTube für deinen Server im [Control Panel](https://cp.friendly-helpers.de/). Beide Oberflächen verwalten dieselben Einstellungen. Serverinhaber, Administratoren und Mitglieder mit **Server verwalten** können einen YouTube-Handle, eine Kanal-ID oder einen unterstützten YouTube-Kanallink hinzufügen, einen gemeinsamen Discord-Zielkanal wählen und bei Bedarf für jeden YouTube-Kanal ein anderes Ziel festlegen.
+
+Es gibt **keine feste Obergrenze für die Anzahl der YouTube-Kanäle**. Suche und Seiten halten längere Listen übersichtlich. Jeder Kanal hat eine eigene Aktivierung und eine optionale Einstellung für das letzte Video; zusätzlich gibt es einen Schalter für das gesamte Modul. Deaktiviere einen Kanal, um diese Quelle zu pausieren, oder das Modul, um alle YouTube-Ankündigungen des Servers zu pausieren.
+
+Das Modul startet **auf jedem Server deaktiviert**. Friendly Helpers wird einmal als YouTube-Kanal vorgeschlagen. Du kannst diesen Vorschlag entfernen; er wird anschließend nicht automatisch erneut hinzugefügt. Die Vorbelegung veröffentlicht nichts. Wähle einen Zielkanal und aktiviere das Modul sowie die gewünschten YouTube-Kanäle ausdrücklich.
+
+**Letztes Video veröffentlichen** ist standardmäßig aus. Wenn du die Option vor einem tatsächlichen Wechsel von inaktiv zu aktiv auswählst, kann das letzte geeignete Video dieses Kanals einmal veröffentlicht werden. Das Speichern einer bereits aktiven Einstellung oder ein Zielkanalwechsel fordert keinen weiteren Beitrag mit dem letzten Video an. Ohne diese Option beginnt die Überwachung mit zukünftigen Videos und veröffentlicht keinen Rückstau. Öffentliche Shorts sind enthalten; geplante Livestreams und Premieren warten bis zum tatsächlichen Start und zur öffentlichen Verfügbarkeit.
+
+Der Bot benötigt **Kanal ansehen** und **Nachrichten senden** in jedem Zielkanal. **Links einbetten** ermöglicht YouTube-Vorschauen. Eigene Kanalüberschreibungen gelten auch dann, wenn die Einladung diese Rechte bereits angefordert hat. Ankündigungen folgen der deutschen oder englischen Bot-Sprache des Servers; Einstellungen folgen deiner Discord- beziehungsweise Control-Panel-Sprache.
+
+Siehe das [Bot-Center-Kapitel](https://friendly-helpers.de/bot/youtube) und die [Einrichtungsanleitung](usage.de.md#youtube-benachrichtigungen).
+
 ## Control Panel und externe Discord-Server
 
 Im [Control Panel](https://cp.friendly-helpers.de/) verwaltet die berechtigte Serveradministration unterstützte Funktionen nach der Anmeldung mit Discord. Serverinhaber, Administratoren und Mitglieder mit **Server verwalten** können ihre freigegebenen Serverbereiche bedienen. Die nativen Verwaltungscenter in Discord bleiben ebenfalls verfügbar.
 
-Zu den Bereichen gehören Begrüßung, Server-Stats, Clan-Stats, Benachrichtigungen, Demomodus und Quiz Center. Die Clanauswahl erfolgt für Clan-Stats, Benachrichtigungen und Clanquiz unabhängig. Einstellungen eines Discord-Servers konfigurieren keinen anderen Server. Externe Communitys können die normalen Bot-Befehle und diese unterstützten Module entsprechend ihren Berechtigungen und Einstellungen nutzen.
+Zu den Bereichen gehören Begrüßung, Server-Stats, Clan-Stats, Benachrichtigungen, YouTube, Demomodus und Quiz Center. Die Clanauswahl erfolgt für Clan-Stats, Benachrichtigungen und Clanquiz unabhängig. Einstellungen eines Discord-Servers konfigurieren keinen anderen Server. Externe Communitys können die normalen Bot-Befehle und diese unterstützten Module entsprechend ihren Berechtigungen und Einstellungen nutzen.
 
 Neue Server beginnen mit deutschen Bot-Antworten. Serverinhaber und Mitglieder mit **Server verwalten** können die Bot-Sprache des Servers über `/speak` oder das Control Panel ändern, auch auf deutschsprachigen Servern. Die persönliche Spracheinstellung des Control Panels ist von dieser Servereinstellung unabhängig. Ausschließlich dem Projektinhaber zugängliche Bereiche bleiben bewusst deutsch.
 

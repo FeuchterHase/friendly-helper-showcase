@@ -120,7 +120,15 @@ Diese Einstellungen stehen dem Serverinhaber, Administratoren und Mitgliedern mi
 | `/notifications clan-entfernen` | `/notifications remove-clan` | Entfernt einen Clan aus der Benachrichtigungsauswahl. |
 | `/notifications test` | `/notifications test` | Sendet einen markierten Testbeitrag ohne Benachrichtigung an alle Mitglieder. |
 
-Die neun Benachrichtigungsmodule sind unter [Erste Schritte](usage.de.md#benachrichtigungen) beschrieben.
+Die neun Module des Notification Centers sind unter [Erste Schritte](usage.de.md#benachrichtigungen) beschrieben. YouTube hat die folgenden eigenen Einstellungen.
+
+## YouTube-Benachrichtigungen
+
+| Deutsches Discord | Englisches Discord | Funktion |
+| --- | --- | --- |
+| `/youtube` | `/youtube` | Öffnet private YouTube-Einstellungen: YouTube-Kanäle hinzufügen, ersetzen oder entfernen, die Liste durchsuchen und durchblättern, Discord-Ziele wählen, Überwachung aktivieren oder deaktivieren, optional das letzte Video veröffentlichen und einen markierten Test senden. |
+
+`/youtube` hat **keine Parameter oder Unterbefehle** und wird innerhalb deines Discord-Servers verwendet. Der Serverinhaber oder ein Mitglied mit **Administrator** oder **Server verwalten** kann die Einstellungen verwalten. Der Bot benötigt **Kanal ansehen** und **Nachrichten senden** im Zielkanal; **Links einbetten** ermöglicht Vorschauen. Das [Control Panel](https://cp.friendly-helpers.de/) verwaltet dieselbe Konfiguration. Siehe die [YouTube-Einrichtung](usage.de.md#youtube-benachrichtigungen).
 
 ## Demomodus
 

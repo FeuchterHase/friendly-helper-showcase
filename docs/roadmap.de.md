@@ -2,7 +2,7 @@
 
 [English](roadmap.md) · **Deutsch** · [Start](../README.de.md)
 
-Stand: 14. November 2026. Diese Seite unterscheidet veröffentlichte Funktionen, begrenzte Verfügbarkeit und weitere Arbeit. Sie verspricht keine Veröffentlichungstermine.
+YouTube ergänzt: 5. Dezember 2026. Diese Seite unterscheidet veröffentlichte Funktionen, begrenzte Verfügbarkeit und weitere Arbeit. Sie verspricht keine Veröffentlichungstermine.
 
 ## Veröffentlicht
 
@@ -16,6 +16,7 @@ Stand: 14. November 2026. Diese Seite unterscheidet veröffentlichte Funktionen,
 - Deutscher und englischer Discord-Bot mit verlinkten Webdetails, Sprachwahl je Server und lokalisierten Befehlsnamen. Die persönliche Discord-Abnahme wurde vom Projektinhaber bestätigt.
 - Deutsches und englisches Control Panel für unterstützte Servereinstellungen einschließlich Willkommen, Statistiken, Benachrichtigungen, Demo und Quiz. Seine persönliche Anzeigesprache ist von der Bot-Sprache jedes Servers getrennt.
 - Neun Benachrichtigungsmodule einschließlich veröffentlichter PatchRadar-Vergleiche.
+- Globale [YouTube-Benachrichtigungen](features.de.md#youtube-benachrichtigungen) mit eigenen Einstellungen: beliebig viele Quellen, Zielkanäle je Quelle und optionale Veröffentlichung des letzten Videos, verwaltet in Discord oder Control Panel. Für jeden Server verfügbar und standardmäßig deaktiviert.
 - Community-Quizfunktionen, freie Spiele und Ranked-Runden mit eigenen Regeln.
 - Logbuchveröffentlichung, Autorenseiten, Kategorien, RSS und freigegebene englische Übersetzungen.
 - Öffentliche Statusseiten und Desktop-Suchhilfe auf Deutsch und Englisch.

@@ -4,6 +4,13 @@
 
 This changelog records public product milestones and documentation changes. It is not a copy of private commits, operational work or implementation history. A documentation refresh date is not the release date of every feature it describes.
 
+## 5 December 2026 — YouTube notifications for every Discord server
+
+- Added YouTube announcements as a general community feature, available to all servers and disabled by default.
+- Added `/youtube` and the matching Control Panel area for shared channel settings, destinations, search, pagination and optional latest-video posts.
+- Expanded the German and English feature, setup and command guides with the required permissions and a link to the new Bot Center chapter.
+- No personal YouTube API key, YouTube account or additional bot is required.
+
 ## 1 December 2026 — ship clones in the showcase
 
 - Added the public ship-clone overview to the feature guides and project overview in German and English.

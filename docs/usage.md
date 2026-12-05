@@ -22,7 +22,7 @@ The command names you see follow your personal Discord language. For example, `/
 
 The bot does not require the **Administrator** permission. Its access to the selected channels must allow the features you want to use. Private channels may need their own permission adjustments. Creating statistics channels or notification channels needs the corresponding channel management permission.
 
-Adding the bot does not automatically create statistics channels or start welcome messages, quizzes or demonstrations. On newly added servers, Patch Radar is preset to enabled, but remains silent until a destination channel is configured. Review its setting when choosing notification destinations.
+Adding the bot does not automatically create statistics channels or start welcome messages, YouTube announcements, quizzes or demonstrations. YouTube starts disabled on every server. On newly added servers, Patch Radar is preset to enabled, but remains silent until a destination channel is configured. Review its setting when choosing notification destinations.
 
 ## Configure your server
 
@@ -32,7 +32,7 @@ Adding the bot does not automatically create statistics channels or start welcom
 4. Open the feature you want to use, select its destination and options, then save your changes.
 5. Where a test is offered, review the labelled result in Discord before enabling regular use. Quiz and demo mode require a successful test before activation.
 
-With Discord set to English, you can also open the native setup screens through `/welcome configure`, `/serverstats configure`, `/clan-stats configure`, `/notifications configure`, `/demo configure` and `/quiz configure`. The [command catalogue](commands.md) lists their German equivalents. These private screens follow your Discord language.
+With Discord set to English, you can also open the native setup screens through `/welcome configure`, `/serverstats configure`, `/clan-stats configure`, `/notifications configure`, `/youtube`, `/demo configure` and `/quiz configure`. The [command catalogue](commands.md) lists their German equivalents. These private screens follow your Discord language.
 
 Settings belong to the selected Discord server. Clan choices for clan statistics, notifications and the clan quiz are separate: selecting a clan in one area does not configure the others.
 
@@ -61,6 +61,20 @@ Choose a destination and status for each module. The Control Panel can select ex
 Clan-related modules need their own selected clans and sufficient available data. Weekly awards require comparable observations over time; activation alone does not produce a complete previous week. Read the [notification guide and weekly scoring rules](https://friendly-helpers.de/en/notifications).
 
 Logbook announcements select the latest eligible article rather than sending a backlog of older posts. They follow the server's bot language: an English server receives an approved English version when available, otherwise a clearly marked German original. A later translation does not trigger a second announcement. Where Winds Meet announcements and the Logbook discussion buttons are specific to the Friendly Helpers community server.
+
+## YouTube notifications
+
+YouTube is available on every server with Friendly-Helper, including communities without a World of Warships connection. You need no personal API key, YouTube login or extra bot.
+
+1. As the server owner or a member with **Administrator** or **Manage Server**, open `/youtube` without parameters in Discord, or select your server and YouTube in the [Control Panel](https://cp.friendly-helpers.de/).
+2. Review the Friendly Helpers YouTube channel suggested once during initial setup. Keep it or remove it; removing it is permanent unless you add it yourself again.
+3. Add the channels you want using a YouTube handle such as `@Friendly-Helpers`, a channel ID or a supported YouTube channel link. You can configure any number of channels; use search and pages as the list grows.
+4. Choose an existing Discord text channel as the default destination. Optionally select a separate destination for an individual YouTube channel. The bot needs **View Channel** and **Send Messages** there; **Embed Links** allows previews. Check the destination's own permission overrides too.
+5. Decide whether to turn on **Post latest video** for each source **before activating it**. It is off by default. When on, an actual change from inactive to active can publish the latest eligible video once. Leaving it off starts with future videos, without sending older uploads.
+6. Enable the desired YouTube channels and the overall module. In the Control Panel, save your changes. After an action completes, refresh the Discord settings or review its status in the Control Panel. Both surfaces use the same configuration.
+7. If wanted, explicitly send a labelled test to the destination and check the result. Disable one source to pause it or disable the module to pause all YouTube announcements on that server.
+
+The module starts disabled on existing and new servers; the suggested channel does not publish anything by itself. Saving an already active configuration or changing a destination does not send the latest video again. Announcements use the server's German or English bot language. Public Shorts are included; scheduled live streams and premieres wait for their actual public start. See the [Bot Center](https://friendly-helpers.de/en/bot/youtube) for the full feature explanation.
 
 ## Quiz and demonstrations
 

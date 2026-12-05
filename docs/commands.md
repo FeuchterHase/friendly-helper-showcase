@@ -120,7 +120,15 @@ These settings require the server owner, an administrator or a member with **Man
 | `/notifications remove-clan` | `/notifications clan-entfernen` | Removes a clan from the notification selection. |
 | `/notifications test` | `/notifications test` | Sends a labelled test post without notifying everyone. |
 
-The nine notification modules are described in [Getting started](usage.md#notifications).
+The nine Notification Center modules are described in [Getting started](usage.md#notifications). YouTube has its own settings below.
+
+## YouTube notifications
+
+| English Discord | German Discord | What it does |
+| --- | --- | --- |
+| `/youtube` | `/youtube` | Opens private YouTube settings: add, replace or remove YouTube channels, search and page through the list, select Discord destinations, enable or disable monitoring, choose the optional latest-video post and send a labelled test. |
+
+`/youtube` has **no parameters or subcommands** and is used within your Discord server. The server owner or a member with **Administrator** or **Manage Server** can manage the settings. The bot needs **View Channel** and **Send Messages** in a destination; **Embed Links** enables previews. The [Control Panel](https://cp.friendly-helpers.de/) manages the same configuration. See [YouTube setup](usage.md#youtube-notifications).
 
 ## Demo mode
 

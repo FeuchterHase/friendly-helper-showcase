@@ -2,7 +2,7 @@
 
 **English** · [Deutsch](architecture.de.md) · [Home](../README.md)
 
-Reviewed: 14 November 2026. This is a public overview of the components' roles, not an implementation or deployment guide.
+YouTube added: 5 December 2026. This is a public overview of the components' roles, not an implementation or deployment guide.
 
 ## From information to useful views
 
@@ -14,12 +14,15 @@ Reviewed: 14 November 2026. This is a public overview of the components' roles, 
 | Website | Makes detailed information searchable and comparable | German and English pages, light and dark themes, filters, charts and shareable comparisons |
 | Discord bot | Brings compact information and configured community features into a server | German or English commands and responses, web links, quiz rounds, statistics and notifications |
 | Control Panel | Provides authorised administrators with supported server settings | A German or English interface for server selection, feature configuration and bot-language settings |
+| YouTube notifications | Follows public videos from channels selected by each server | Video announcements in chosen Discord destinations, managed through `/youtube` or the Control Panel |
 | Editorial Logbook | Adds articles, guides and context selected by the project | Published articles, released translations, related references and RSS |
 | Patch Radar | Presents published comparisons of selected game versions | Ship changes and their history on the website, in the bot and in configured notifications |
 | Clan Center | Helps visitors explore known EU clans and compare their preferences with available evidence | Explorer and Match views with filters, clan profiles, comparisons and coverage information |
 | FH Mods | Presents four alternative ribbon styles for World of Warships | Previews, downloads and installation guidance |
 
 A player can request a compact Discord profile and follow its link to the detailed website view. A published Patch Radar comparison can be read on the website and announced on a server with the relevant notification configured. A Logbook article can link to the ships and commanders it discusses.
+
+A community can also use [YouTube notifications](features.md#youtube-notifications) without using any WoWS functions. Discord settings and the Control Panel manage the same YouTube configuration. The module is available to every server and starts disabled; administrators decide which sources and destinations to enable.
 
 ## Shared information, distinct responsibilities
 

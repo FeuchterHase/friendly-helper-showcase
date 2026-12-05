@@ -6,9 +6,9 @@
 
 **English** · [Deutsch](README.de.md)
 
-Friendly Helpers is our independent World of Warships community project: a public website, the **Friendly-Helper** Discord bot, player and clan statistics, game reference information, editorial articles and configurable community tools. Discord provides quick answers; the website adds detailed profiles, comparisons and explanations.
+Friendly Helpers is our independent community project: a public website, the **Friendly-Helper** Discord bot, player and clan statistics, World of Warships reference information, editorial articles and configurable community tools. YouTube notifications, welcome messages and other server tools also work for communities with no connection to World of Warships. Discord provides quick answers; the website adds detailed profiles, comparisons and explanations.
 
-**Documentation reviewed: 14 November 2026.** The website, Discord bot and Control Panel are available in German and English. The bot's English version is live, and its hands-on Discord review has been completed and confirmed by the project owner. See [language availability](docs/languages.md).
+**YouTube update: 5 December 2026.** The website, Discord bot and Control Panel are available in German and English. The bot's English version is live, and its hands-on Discord review has been completed and confirmed by the project owner. See [language availability](docs/languages.md).
 
 > This repository contains public documentation and presentation assets only. All development sources remain private. There is no application code, executable example, internal configuration or implementation documentation here. This repository does not provide a self-hosting package.
 
@@ -25,6 +25,7 @@ Friendly Helpers is our independent World of Warships community project: a publi
 | Clan Center | Browse known EU clans, filter their profiles and compare clans through the Explorer and Match views |
 | FH Mods | Four alternative WoWS ribbon designs, previews, direct downloads and installation guidance |
 | Community tools | Server and clan statistics, welcome messages, configurable notifications, demo mode and quiz features |
+| [YouTube notifications](https://friendly-helpers.de/en/bot/youtube) | New videos from your chosen YouTube channels in selected Discord channels; available to every server, disabled until configured and enabled |
 | Administration | German and English Control Panel with Discord sign-in for authorised administrators; personal interface language and server bot language are separate settings |
 | Patch Radar | Published game-version comparisons, ship changes, comparison history and optional Discord notifications |
 | Logbook | News, guides and project articles, categories, author pages, RSS and separately released English translations |
@@ -47,6 +48,8 @@ New servers start in German. A server owner or member with **Manage Server** can
 Public features are free to use. Friendly Helpers is an independent community project and is not affiliated with Wargaming or Discord. Their trademarks and game materials remain the property of their respective rights holders. See the [Terms of Use](https://friendly-helpers.de/en/terms).
 
 ## Product examples
+
+**YouTube notifications:** use `/youtube` in Discord or the YouTube area in the [Control Panel](https://cp.friendly-helpers.de/). Add channels, choose destinations and enable only the notifications your community wants. No YouTube login, personal API key or additional Discord bot is required. See the [feature guide](docs/features.md#youtube-notifications) and [setup steps](docs/usage.md#youtube-notifications).
 
 **Find my clone · 1 December 2026:** These current German bot replies show both search directions: from an original to its variants and from a clone back to its original.
 

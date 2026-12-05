@@ -14,7 +14,7 @@ Sämtliche Entwicklungsquellen bleiben privat. Wir veröffentlichen keinen Progr
 
 ## Daten und Sichtbarkeit
 
-Friendly Helpers verwendet verfügbare WoWS-Spiel-, Spieler- und Claninformationen sowie die Discord-Informationen, die für die genutzten Funktionen erforderlich sind. Servereinstellungen, Quizteilnahme und berechtigte Verwaltungsaktionen können personenbezogene Daten betreffen. Die Datenschutzerklärung erläutert diese Kategorien und ihre Verarbeitung ausführlich.
+Friendly Helpers verwendet verfügbare WoWS-Spiel-, Spieler- und Claninformationen sowie die Discord-Informationen, die für die genutzten Funktionen erforderlich sind. YouTube-Benachrichtigungen verwenden die von der Serververwaltung ausgewählten öffentlichen Kanäle und Discord-Ziele; eine YouTube-Anmeldung ist nicht erforderlich. Servereinstellungen, Quizteilnahme und berechtigte Verwaltungsaktionen können personenbezogene Daten betreffen. Die Datenschutzerklärung erläutert diese Kategorien und ihre Verarbeitung ausführlich.
 
 Private, fehlende oder unvollständige Spielerdaten unterscheiden sich von einem gemessenen Nullwert. Ranglisten und Vergleiche hängen von der verfügbaren Abdeckung und dem gewählten Modus ab. Ein nicht mehr verfügbares Profil sagt nichts über die Leistung des Spielers aus.
 

@@ -4,6 +4,13 @@
 
 Dieser Verlauf dokumentiert öffentliche Produktmeilensteine und Dokumentationsänderungen. Er ist keine Kopie privater Commits, Betriebsarbeiten oder Implementierungshistorie. Das Datum einer Dokumentationsaktualisierung ist nicht das Veröffentlichungsdatum jeder darin beschriebenen Funktion.
 
+## 5. Dezember 2026 — YouTube-Benachrichtigungen für jeden Discord-Server
+
+- YouTube-Ankündigungen als allgemeine Communityfunktion ergänzt: für alle Server verfügbar und standardmäßig deaktiviert.
+- `/youtube` und den passenden Control-Panel-Bereich für gemeinsame Kanaleinstellungen, Zielkanäle, Suche, Seiten und die optionale Veröffentlichung des letzten Videos ergänzt.
+- Deutsche und englische Funktions-, Einrichtungs- und Befehlsbeschreibungen um die benötigten Rechte und einen Link zum neuen Bot-Center-Kapitel erweitert.
+- Kein eigener YouTube-API-Schlüssel, YouTube-Konto oder zusätzlicher Bot erforderlich.
+
 ## 1. Dezember 2026 — Schiffsklone im Showcase
 
 - Öffentliche Schiffsklon-Übersicht in den Funktionsbeschreibungen und der Projektübersicht auf Deutsch und Englisch ergänzt.

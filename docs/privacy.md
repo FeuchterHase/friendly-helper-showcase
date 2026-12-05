@@ -14,7 +14,7 @@ All development sources remain private. We do not publish program code, working 
 
 ## Data and visibility
 
-Friendly Helpers uses available WoWS game, player and clan information and the Discord information needed for the features in use. Server settings, quiz participation and authorised administrative actions can involve personal data. The Privacy Policy explains these categories and their handling in detail.
+Friendly Helpers uses available WoWS game, player and clan information and the Discord information needed for the features in use. YouTube notifications use the public channels selected by a server's administrators and their chosen Discord destinations; no YouTube sign-in is required. Server settings, quiz participation and authorised administrative actions can involve personal data. The Privacy Policy explains these categories and their handling in detail.
 
 Private, missing or incomplete player data is distinct from a measured zero. Rankings and comparisons depend on available coverage and the selected mode. A profile becoming unavailable is not a statement about the player's performance.
 

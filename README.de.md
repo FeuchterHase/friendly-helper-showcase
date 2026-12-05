@@ -6,9 +6,9 @@
 
 [English](README.md) · **Deutsch**
 
-Friendly Helpers ist unser unabhängiges Communityprojekt rund um World of Warships: eine öffentliche Webseite, der Discord-Bot **Friendly-Helper**, Spieler- und Clanstatistiken, Spielinformationen, redaktionelle Artikel und konfigurierbare Communityfunktionen. Discord liefert schnelle Antworten; die Webseite ergänzt ausführliche Profile, Vergleiche und Erklärungen.
+Friendly Helpers ist unser unabhängiges Communityprojekt: eine öffentliche Webseite, der Discord-Bot **Friendly-Helper**, Spieler- und Clanstatistiken, Spielinformationen zu World of Warships, redaktionelle Artikel und konfigurierbare Communityfunktionen. YouTube-Benachrichtigungen, Begrüßungen und andere Serverwerkzeuge eignen sich auch für Communitys ohne Bezug zu World of Warships. Discord liefert schnelle Antworten; die Webseite ergänzt ausführliche Profile, Vergleiche und Erklärungen.
 
-**Dokumentationsstand: 14. November 2026.** Webseite, Discord-Bot und Control Panel sind auf Deutsch und Englisch verfügbar. Die englische Botfassung ist produktiv aktiviert; die persönliche Discord-Abnahme wurde vom Projektinhaber abgeschlossen und bestätigt. Siehe die [Sprachübersicht](docs/languages.de.md).
+**YouTube-Ergänzung: 5. Dezember 2026.** Webseite, Discord-Bot und Control Panel sind auf Deutsch und Englisch verfügbar. Die englische Botfassung ist produktiv aktiviert; die persönliche Discord-Abnahme wurde vom Projektinhaber abgeschlossen und bestätigt. Siehe die [Sprachübersicht](docs/languages.de.md).
 
 > Dieses Repository enthält ausschließlich öffentliche Dokumentation und Präsentationsmaterial. Sämtliche Entwicklungsquellen bleiben privat. Programmcode, ausführbare Beispiele, interne Konfigurationen und Implementierungsdokumentation gehören nicht hierher. Dieses Repository stellt kein Paket zum Selbstbetrieb bereit.
 
@@ -25,6 +25,7 @@ Friendly Helpers ist unser unabhängiges Communityprojekt rund um World of Warsh
 | Clan Center | Bekannte EU-Clans entdecken, ihre Profile filtern und Clans in Explorer- und Match-Ansichten vergleichen |
 | FH Mods | Vier alternative WoWS-Ribbon-Designs mit Vorschauen, direkten Downloads und Installationshilfen |
 | Communityfunktionen | Server- und Clanstatistiken, Willkommensnachrichten, konfigurierbare Benachrichtigungen, Demomodus und Quizfunktionen |
+| [YouTube-Benachrichtigungen](https://friendly-helpers.de/bot/youtube) | Neue Videos ausgewählter YouTube-Kanäle in festgelegten Discord-Kanälen; für jeden Server verfügbar und bis zur Einrichtung und Aktivierung deaktiviert |
 | Verwaltung | Deutsches und englisches Control Panel mit Discord-Anmeldung für die berechtigte Serververwaltung; persönliche Oberflächensprache und Bot-Sprache des Servers sind getrennte Einstellungen |
 | PatchRadar | Veröffentlichte Spielversionsvergleiche, Schiffsänderungen, Vergleichshistorie und optionale Discord-Benachrichtigungen |
 | Logbuch | Nachrichten, Anleitungen und Projektartikel, Kategorien, Autorenseiten, RSS und gesondert freigegebene englische Übersetzungen |
@@ -47,6 +48,8 @@ Neue Server starten auf Deutsch. Serverinhaber und Mitglieder mit **Server verwa
 Die öffentlichen Funktionen sind kostenlos. Friendly Helpers ist ein unabhängiges Communityprojekt und nicht mit Wargaming oder Discord verbunden. Deren Marken und Spielmaterialien gehören den jeweiligen Rechteinhabern. Siehe die [Nutzungsbedingungen](https://friendly-helpers.de/nutzungsbedingungen).
 
 ## Produktbeispiele
+
+**YouTube-Benachrichtigungen:** Öffne `/youtube` in Discord oder den YouTube-Bereich im [Control Panel](https://cp.friendly-helpers.de/). Füge Kanäle hinzu, wähle Ziele und aktiviere nur die Benachrichtigungen, die deine Community möchte. Eine YouTube-Anmeldung, ein eigener API-Schlüssel oder ein zusätzlicher Discord-Bot sind nicht erforderlich. Siehe die [Funktionsbeschreibung](docs/features.de.md#youtube-benachrichtigungen) und die [Einrichtungsschritte](docs/usage.de.md#youtube-benachrichtigungen).
 
 **Find my clone · 1. Dezember 2026:** Diese aktuellen deutschen Bot-Antworten zeigen beide Suchrichtungen: vom Original zu seinen Varianten und vom Klon zurück zum Original.
 
