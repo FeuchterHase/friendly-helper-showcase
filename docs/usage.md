@@ -4,19 +4,23 @@
 
 Friendly Helpers is a hosted project. Use the website directly, add Friendly-Helper to your Discord server and manage its features in the Control Panel. This repository provides public documentation; it does not distribute the software for installation or self-hosting.
 
-The website, Discord bot and regular Control Panel screens support German and English. Your website language, personal Control Panel language, Discord language and server's bot language are separate choices. See [German and English](languages.md) for the current availability and remaining acceptance checks.
+The website, Discord bot and Control Panel support German and English. Choose your website, Control Panel and Discord languages independently of the server’s bot language. [How language settings work](languages.md).
 
 ## Explore the website
 
-Open [friendly-helpers.de](https://friendly-helpers.de/) or the [English website](https://friendly-helpers.de/en/). Browse ships, players, clans, rankings, maps and commanders; compare results and read the Logbook. A Discord account is not required to browse these public pages.
+Start with the [wiki](https://friendly-helpers.de/en/wiki). Find a player on [EU](https://friendly-helpers.de/en/players) or [NA](https://friendly-helpers.de/en/na/players), or a clan on [EU](https://friendly-helpers.de/en/clan) or [NA](https://friendly-helpers.de/en/na/clan). Search in the region you play on. EU profiles show performance trends by mode once there is enough data. Read [how FH and PR work](https://friendly-helpers.de/en/fh-rating).
 
 ## Add the bot
 
 1. Open the official [bot invitation guide](https://friendly-helpers.de/en/bot/invite), then choose **Add bot to Discord**.
 2. Select a server you are allowed to manage and complete Discord's authorisation.
-3. Use `/help` in a channel where the bot can respond. Discord suggests the available command names and options.
-4. New servers start with German bot replies. As the server owner or a member with **Manage Server**, choose English with `/speak` or in the Control Panel's server settings if wanted.
-5. Try a ship, player or clan command, then follow its website links for more detail.
+3. On a new server, the owner or a member with **Manage Server** has ten minutes to choose **Einrichten / Set up** in the system channel. The bot needs View Channel, Send Messages and Embed Links there.
+4. Only you see the next steps. Choose German or English, then EU or NA. Confirm both choices. Cancelling before you save leaves the choices unset.
+5. Check the preview. You can skip automatic setup for the Logbook, Patch Radar, Ship of the Evening and server stats, then configure each feature later.
+
+**No button?** If the system channel is unavailable, the bot will not send an automatic direct message. Reinviting the bot does not reset a known server. Use `/speak` or the Control Panel’s server settings for public replies. Use `/region` in Discord to check or change the default game region. Without saved choices, the defaults are German and EU. Open `/help` and choose **Set up server** for the setup preview. [Detailed setup](https://friendly-helpers.de/en/bot/setup)
+
+**First example** · Try `/clones ship:Hornet B`. The [German ship tutorial](https://friendly-helpers.de/bot/tutorials#schiffe) walks you through these commands. You can read the chapters without loading the external player. Selecting “Video laden” connects to YouTube.
 
 The command names you see follow your personal Discord language. For example, `/meineschiffe` appears as `/myships` with Discord set to English, regardless of the language of the bot's public replies. Change this under **User Settings → Language** in Discord.
 
@@ -84,13 +88,13 @@ The module starts disabled on existing and new servers; the suggested channel do
 
 ## Operations Center
 
-The Operations Center is in a limited introduction stage. It supports events within a single Discord server, with a shared board, sign-ups, expressions of interest, waiting lists and organiser controls. Personal reminders are optional. Full pilot acceptance across desktop and mobile remains pending.
+On selected servers, organisers can plan events on a shared Discord board. Members can sign up, express interest, join a waiting list and opt into personal reminders. Each event belongs to one server. See the [Operations Center](https://friendly-helpers.de/en/bot/operations) for availability and setup.
 
 Its management permissions are narrower than those of ordinary settings: server owners, administrators and explicitly authorised organisers manage events. **Manage Server** alone is insufficient for event management. Network partnerships, external invitations, participant registration on the website and automatic attendance tracking are not currently available.
 
 ## When something is missing
 
-- **The bot replies or command names use the wrong language:** check the server's bot language for public replies, your Discord language for command names and private screens, and your Control Panel language for that interface. Changing one does not change the others.
+- **Language or region** · Displayed commands follow your Discord language. To search outside the server’s region, choose the region field before entering a name. Existing EU clan links stay on EU.
 - **The server does not appear in the Control Panel:** check that the bot is still a member and that your Discord account has the required server permissions.
 - **A channel is unavailable or no post arrives:** check the bot's access to that channel, the selected destination and the feature's status. Clan modules may also be waiting for sufficient data.
 - **A longer overview does not arrive:** allow direct messages from the bot, then try the command again.

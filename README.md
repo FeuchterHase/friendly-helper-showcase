@@ -6,13 +6,13 @@
 
 **English** · [Deutsch](README.de.md)
 
-Friendly Helpers is our independent community project: a public website, the **Friendly-Helper** Discord bot, player and clan statistics, World of Warships reference information, editorial articles and configurable community tools. YouTube notifications, welcome messages and other server tools also work for communities with no connection to World of Warships. Discord provides quick answers; the website adds detailed profiles, comparisons and explanations.
+Friendly-Helpers brings free **World of Warships** statistics and tools to the web and Discord. Compare ships, check your battle results or plan the next season with your clan. Our **Friendly-Helper** Discord bot puts the stats right in the conversation.
 
-**YouTube update: 5 December 2026.** The website, Discord bot and Control Panel are available in German and English. The bot's English version is live, and its hands-on Discord review has been completed and confirmed by the project owner. See [language availability](docs/languages.md).
+The website, bot and Control Panel support English and German. Choose your game region independently of the language. [EU player search](https://friendly-helpers.de/en/players) · [NA player search](https://friendly-helpers.de/en/na/players) · [Project news in the Logbook](https://friendly-helpers.de/en/blog/category/friendly-helpers)
 
 > This repository contains public documentation and presentation assets only. All development sources remain private. There is no application code, executable example, internal configuration or implementation documentation here. This repository does not provide a self-hosting package.
 
-[English website](https://friendly-helpers.de/en/) · [Deutsche Webseite](https://friendly-helpers.de/) · [Invite the bot](https://friendly-helpers.de/en/bot/invite) · [Community Discord](https://discord.gg/AEFeDbAEwt) · [Control Panel](https://cp.friendly-helpers.de/) · [Service status](https://friendly-helpers.de/en/status)
+[English website](https://friendly-helpers.de/en/) · [Deutsche Webseite](https://friendly-helpers.de/) · [Invite the bot](https://friendly-helpers.de/en/bot/invite) · [Community Discord](https://discord.gg/AEFeDbAEwt) · [Control Panel](https://cp.friendly-helpers.de/) · [Service status](https://friendly-helpers.de/en/status) · [YouTube](https://www.youtube.com/@Friendly-Helpers)
 
 ## What the project offers
 
@@ -23,7 +23,7 @@ Friendly Helpers is our independent community project: a public website, the **F
 | Game reference | Ship profiles and research information, commanders, maps, ship comparisons and filterable tables |
 | [Ship clones](https://friendly-helpers.de/en/ship-clones) | Originals and their cloned versions side by side, with search, class filters, ship links and meta ranks; `/clones` finds the same ship family in Discord |
 | Clan Center | Browse known EU clans, filter their profiles and compare clans through the Explorer and Match views |
-| FH Mods | Four alternative WoWS ribbon designs, previews, direct downloads and installation guidance |
+| [FH Mods](https://friendly-helpers.de/en/mods) | Ribbon previews, downloads and installation guides, including [FH Dazzle](https://friendly-helpers.de/en/mods/fh-dazzle) |
 | Community tools | Server and clan statistics, welcome messages, configurable notifications, demo mode and quiz features |
 | [YouTube notifications](https://friendly-helpers.de/en/bot/youtube) | New videos from your chosen YouTube channels in selected Discord channels; available to every server, disabled until configured and enabled |
 | Administration | German and English Control Panel with Discord sign-in for authorised administrators; personal interface language and server bot language are separate settings |
@@ -35,15 +35,15 @@ The **Operations Center** is being introduced on a limited basis for organising 
 
 ## Reading the statistics
 
-We combine WoWS information with regularly updated player and clan data. Coverage and freshness depend on the source and selected mode. Cumulative Ranked statistics and seasonal Ranked progress answer different questions. Operations does not expose every metric available for PvP. Private, missing or incomplete data must be read as such, rather than as poor performance.
+On EU and NA you can find public player and clan profiles, explore member lists and compare players or their results on a ship. Available figures depend on battle mode, visibility and data source. Seasonal rank and cumulative Ranked stats answer different questions.
 
-FH ratings are our own analysis, not an official Wargaming rating. Rankings and comparisons show their data basis and relevant limits. The [feature overview](docs/features.md) explains these distinctions.
+**Performance trends** in EU profiles show what has changed since tracking began, once enough data is available. The rankings use separate nightly snapshots. [FH and PR](https://friendly-helpers.de/en/fh-rating) are our own ratings based on public Wargaming data. NA profiles do not include these ratings or performance trends, and regional rankings cover EU. See [Features](docs/features.md).
 
 ## Getting started
 
-Browse the website without installing anything. The [Bot Center](https://friendly-helpers.de/en/bot-labor) explains the bot and its setup. Use the [invitation guide](https://friendly-helpers.de/en/bot/invite) to add it to a Discord server you are authorised to manage, open `/help`, and configure the features and destinations you want.
+Use the website directly or visit the [Bot Center](https://friendly-helpers.de/en/bot-labor) for examples and the [invitation guide](https://friendly-helpers.de/en/bot/invite). The [German ship tutorial](https://friendly-helpers.de/bot/tutorials#schiffe) covers ship search, clones and comparisons. You decide whether to load the YouTube player.
 
-New servers start in German. A server owner or member with **Manage Server** can switch public bot replies to English with `/speak` or the Control Panel. Command names follow each user's own Discord language: `/meineschiffe` appears as `/myships` in English Discord, independently of the server's reply language. The [usage guide](docs/usage.md) covers setup and the [command reference](docs/commands.md) lists both sets of names.
+On a new server, the owner or a member with **Manage Server** can open **Einrichten / Set up** in the system channel. Choose English or German, then EU or NA. Automatic channel setup is optional. If the button is missing, use `/speak` for language, `/region` for region and `/help` for setup. [Getting started](docs/usage.md) · [Commands in both languages](docs/commands.md)
 
 Public features are free to use. Friendly Helpers is an independent community project and is not affiliated with Wargaming or Discord. Their trademarks and game materials remain the property of their respective rights holders. See the [Terms of Use](https://friendly-helpers.de/en/terms).
 
@@ -57,7 +57,7 @@ These real German Discord screenshots are from **5 December 2026**. The settings
 | --- | --- |
 | ![German private YouTube settings with the module inactive, no default destination and the latest-video option off](screenshots/youtube-discord-settings.png) | ![Friendly-Helper announcement linking to an existing Friendly Helpers YouTube video with its title and YouTube preview](screenshots/youtube-notification.png) |
 
-**Find my clone · 1 December 2026:** These current German bot replies show both search directions: from an original to its variants and from a clone back to its original.
+**Find my clone · 1 December 2026** · These German examples show both directions, from the original to its variants and from a clone back to its original.
 
 | Original → variants | Clone → original |
 | --- | --- |
@@ -84,6 +84,6 @@ Every guide has a complete German counterpart linked at the top.
 | [Languages](docs/languages.md) | German and English coverage, articles and discovery |
 | [Privacy and publication scope](docs/privacy.md) | Data transparency, contact and repository boundaries |
 | [Availability and direction](docs/roadmap.md) | Released features, limited introduction and future work |
-| [Changelog](docs/changelog.md) | Public milestones and documentation history |
+| [Project history](docs/changelog.md) | Earlier showcase milestones · [Updates in the Logbook](https://friendly-helpers.de/en/blog/category/friendly-helpers) |
 
 Questions and corrections can be raised in our [community Discord](https://discord.gg/AEFeDbAEwt). For personal-data requests, use the contact in the [Privacy Policy](https://friendly-helpers.de/en/privacy); do not post account details or confidential material in public repository discussions.

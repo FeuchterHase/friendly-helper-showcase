@@ -2,7 +2,7 @@
 
 **English** · [Deutsch](changelog.de.md) · [Home](../README.md)
 
-This changelog records public product milestones and documentation changes. It is not a copy of private commits, operational work or implementation history. A documentation refresh date is not the release date of every feature it describes.
+This history preserves earlier showcase milestones. Read the [Logbook](https://friendly-helpers.de/en/blog/category/friendly-helpers) for project news and [Features](features.md) for what is available today.
 
 ## 5 December 2026 — YouTube notifications for every Discord server
 

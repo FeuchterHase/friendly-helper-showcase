@@ -2,7 +2,7 @@
 
 [English](architecture.md) · **Deutsch** · [Start](../README.de.md)
 
-YouTube ergänzt: 5. Dezember 2026. Dieser öffentliche Überblick erklärt die Aufgaben der Bestandteile; er ist keine Implementierungs- oder Betriebsanleitung.
+Dieser Überblick beschreibt, wie Website, Bot, Control Panel und Logbuch zusammenarbeiten.
 
 ## Von Informationen zu nützlichen Ansichten
 
@@ -18,11 +18,11 @@ YouTube ergänzt: 5. Dezember 2026. Dieser öffentliche Überblick erklärt die 
 | Redaktionelles Logbuch | Ergänzt vom Projekt ausgewählte Artikel, Anleitungen und Einordnungen | Veröffentlichte Artikel, freigegebene Übersetzungen, passende Referenzen und RSS |
 | PatchRadar | Zeigt veröffentlichte Vergleiche ausgewählter Spielversionen | Schiffsänderungen und deren Historie auf der Webseite, im Bot und in konfigurierten Benachrichtigungen |
 | Clan Center | Erschließt bekannte EU-Clans und vergleicht Suchvorlieben mit verfügbaren Nachweisen | Explorer und Match mit Filtern, Clanprofilen, Vergleichen und Angaben zur Abdeckung |
-| FH Mods | Stellt vier alternative Ribbon-Stile für World of Warships vor | Vorschauen, Downloads und Installationsanleitungen |
+| FH Mods | Zeigt alternative Ribbon-Designs einschließlich FH Dazzle | Vorschauen, Downloads und Einbauhilfen |
 
 Ein Spieler kann ein kompaktes Discord-Profil aufrufen und dem Link zur ausführlichen Webansicht folgen. Ein veröffentlichter PatchRadar-Vergleich lässt sich auf der Webseite lesen und auf einem Server mit eingerichteter Benachrichtigung ankündigen. Ein Logbuchartikel kann auf die behandelten Schiffe und Kommandanten verweisen.
 
-Eine Community kann [YouTube-Benachrichtigungen](features.de.md#youtube-benachrichtigungen) auch ohne WoWS-Funktionen nutzen. Discord-Einstellungen und Control Panel verwalten dieselbe YouTube-Konfiguration. Das Modul ist für jeden Server verfügbar und startet deaktiviert; die Administration entscheidet über Quellen, Zielkanäle und Aktivierung.
+Eine Community kann [YouTube-Benachrichtigungen](features.de.md#youtube-benachrichtigungen) auch ohne WoWS-Funktionen nutzen. Discord-Einstellungen und Control Panel verwalten dieselbe YouTube-Konfiguration. Das Modul ist für jeden Server verfügbar und startet deaktiviert; die Administration entscheidet über Quellen, Zielkanäle und Aktivierung. Die [Videoanleitung](https://friendly-helpers.de/bot/tutorials#schiffe) im Bot Center ist davon unabhängig.
 
 ## Gemeinsame Informationen, unterschiedliche Aufgaben
 
@@ -30,17 +30,21 @@ Bot, Webseite und Hintergrundverarbeitung nutzen eine gemeinsame Informationsbas
 
 Schiffseigenschaften beschreiben ein Schiff; beobachtete Statistiken beschreiben die Spieler und Gefechte, die eine Auswertung erfasst. Ein neuer Eintrag im Spieldatenkatalog belegt für sich allein nicht, dass ein Schiff im Spiel erhältlich geworden ist.
 
+Technische Schiffswerte kommen aus WoWS-Spieldaten. Für Spieler- und Clanwerte verwenden wir die Wargaming Public API. Die EU-Rangliste der Clangefechte bezieht ihre Ligadaten aus dem WoWS-Clanportal. Im EU-Spielerprofil vergleicht die Leistungsentwicklung beobachtete Tagesstände. Der Ranglistenplatz gehört zu einer getrennten nächtlichen Auswertung.
+
 PatchRadar veröffentlicht vorbereitete und geprüfte Vergleiche. Seine Benachrichtigungen kündigen einen veröffentlichten Vergleich an; daraus folgt keine automatische Analyse oder Veröffentlichung jedes Spielupdates.
 
 Das Clan Center verwendet einen regelmäßig vorbereiteten Suchbestand. Seine Nachweise und Aktualisierungszeit können von einem anschließend geöffneten Clanprofil abweichen. Matches beschreiben die gewählten statistischen Vorlieben; sie sind keine Mitgliedervermittlung und kein Versprechen über den sozialen Charakter einer Community.
 
 ## Getrennte Sprachwahl
 
-Webseite und Control Panel bieten jeweils eine persönliche deutsche oder englische Oberfläche. Serverinhaber und Mitglieder mit **Server verwalten** wählen die Bot-Sprache ihres Servers über `/speak` oder das Control Panel. Neue Server starten auf Deutsch; eine persönliche Oberflächenwahl ändert die Bot-Sprache des Servers nicht.
+Website und Control Panel verwenden deine persönliche Sprachwahl. Beim ersten Einrichten des Bots wählt die Serververwaltung Deutsch oder Englisch und unabhängig davon EU oder NA. Später lässt sich die Antwortsprache mit `/speak` oder im Control Panel und die Standardregion mit `/region` in Discord ändern.
 
 Öffentliche Bot-Antworten und automatische Nachrichten verwenden die Bot-Sprache des Servers. Die von Discord angezeigten Slash-Befehlsnamen und unterstützte private Antworten richten sich nach der persönlichen Discord-Sprache. Englische redaktionelle Artikel benötigen eine eigene Freigabe; fehlt eine freigegebene englische Fassung, verwendet die automatische Ankündigung das deutlich gekennzeichnete deutsche Original. Eigene Communitytexte und Eigennamen behalten ihren ursprünglichen Wortlaut. Ausschließlich dem Projektinhaber zugängliche Control-Panel-Bereiche bleiben deutsch.
 
-Die [Sprachübersicht](languages.de.md) beschreibt den aktuellen Umfang und die Abnahmegrenzen. Eine Übersetzung ändert nicht die Verfügbarkeit einer Funktion: Das Operations Center bleibt in der begrenzten Einführung.
+Die [Sprachübersicht](languages.de.md) erklärt, wo du welche Sprache wählen kannst. Das Operations Center steht für eine begrenzte Einführung auf ausgewählten Servern bereit.
+
+Die Region gilt für die jeweilige Suche oder Abfrage. Der Serverstandard in Discord ändert keine Auswahl auf der Website. Eine EU-Clanbindung bleibt mit dem EU-Clan verknüpft. [Funktionsumfang](features.de.md) · [Befehle](commands.de.md)
 
 ## Öffentliche Dienste und Verwaltungszugriff
 

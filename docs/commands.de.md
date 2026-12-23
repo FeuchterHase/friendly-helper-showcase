@@ -6,6 +6,18 @@ Friendly-Helper unterstützt Deutsch und Englisch. Die Tabellen zeigen die Befeh
 
 Verwende die Befehle auf einem Discord-Server, auf dem Friendly-Helper Mitglied ist. Die Serverberechtigungen können den Zugriff einschränken. Eine weitere Übersicht findest du im [Befehlskatalog auf der Website](https://friendly-helpers.de/bot/befehle).
 
+## Sprache und Spielregion
+
+Discord registriert 43 globale Slash-Commands. Mit Unterbefehlen ergeben sich 77 ausführbare Pfade. Davon sind 35 Nutzerbefehle und 42 Verwaltungsfunktionen. Eine Gruppe wie `/quiz` enthält beides.
+
+**EU und NA** · `/mystats`, `/errungenschaften`, `/expert player`, `/top_schaden`, `/meineschiffe`, `/hits liste`, `/schiffstats`, `/schiffduell`, `/clanmitglieder`, `/spielerduell`, `/leaderboard`, `/clanrang`, `/ranked`, `/rekorde`, `/clanrekorde`.
+
+Die Standardregion gilt, bis du für einen Aufruf eine andere auswählst. Wähle die Region vor dem Namen. Beispiel für eine einzelne Abfrage mit deinem Anzeigenamen ist `/mystats region:EU`. Bei `/spielerduell` und `/schiffduell` wählst du `region1` und `region2` getrennt. Damit sind bei öffentlich verfügbaren Daten auch gemischte Duelle möglich.
+
+**Nur EU in Discord** · `/clanduell`, `/clanwars`, `/spieler-rankings`, `/clan-rankings`, `/schiffs-meta`, `/profil`. Öffentliche NA-Profile erreichst du über die [Spielersuche auf NA](https://friendly-helpers.de/na/players). Die übrigen Nutzerbefehle sind regionsunabhängig. Regionale Zusatzdaten richten sich nach der jeweiligen Quelle.
+
+In [Schiffe & Technik](https://friendly-helpers.de/bot/tutorials#schiffe) siehst du die Suche und den Vergleich im Einsatz.
+
 ## Schiffe und Vergleiche
 
 | Discord auf Deutsch | Discord auf Englisch | Funktion |
@@ -25,12 +37,12 @@ Verwende die Befehle auf einem Discord-Server, auf dem Friendly-Helper Mitglied 
 | Discord auf Deutsch | Discord auf Englisch | Funktion |
 | --- | --- | --- |
 | `/profil` | `/profile` | Zeigt ein kompaktes Spielerprofil mit Bewertungen, Ranked-Informationen und Links zu ausführlichen Ergebnissen. |
-| `/mystats` | `/mystats` | Zeigt Spielerstatistiken für den gewählten verfügbaren Gefechtsmodus, einschließlich Unternehmen. |
+| `/mystats` | `/mystats` | Name und Modus sind optional. Ohne Namen wird dein Discord-Anzeigename verwendet. |
 | `/ranked` | `/ranked` | Zeigt den aktuellen oder höchsten erfassten Ranked-Rang eines Spielers. |
-| `/spielerduell` | `/playerduel` | Vergleicht zwei Spieler im gewählten Gefechtsmodus. |
-| `/top_schaden` | `/top_damage` | Zeigt die Schiffe eines Spielers mit den höchsten erfassten Schadensergebnissen. |
+| `/spielerduell` | `/playerduel` | Vergleicht zwei Spieler im gewählten Modus. Clangefechte sind beim Spielervergleich ausgenommen. |
+| `/top_schaden` | `/top_damage` | Zeigt die Schiffe mit den höchsten Schadenswerten. Für Unternehmen stehen dafür keine Schadensdaten bereit. |
 | `/hits liste` | `/hits list` | Listet Trefferquoten und weitere Leistungswerte von Schiffen. |
-| `/meineschiffe` | `/myships` | Listet die gespielten Schiffe eines Spielers mit verfügbaren Filtern. |
+| `/meineschiffe` | `/myships` | Spielername und Nation sind Pflicht. Stufe, Klasse, Modus und Region sind optional. |
 | `/rekorde` | `/records` | Zeigt persönliche Rekorde im gewählten verfügbaren Gefechtsmodus. |
 | `/errungenschaften` | `/achievements` | Fasst die Errungenschaften eines Spielers zusammen. |
 | `/expert player` | `/expert player` | Zeigt E-, Klasse-1-, Klasse-2- oder Klasse-3-Abzeichen eines Spielers. |
@@ -44,9 +56,9 @@ Private Profile und nicht verfügbare Werte werden gesondert kenntlich gemacht. 
 | --- | --- | --- |
 | `/clanmitglieder` | `/clan-members` | Zeigt Clanmitglieder, ihre Rollen und die erfasste Aktivität. |
 | `/clanduell` | `/clan-duel` | Vergleicht zwei Clans und zeigt Aktivität, typische Mitgliederwerte und Datenabdeckung getrennt. |
-| `/leaderboard` | `/leaderboard` | Zeigt eine Spielerrangliste innerhalb eines Clans. |
+| `/leaderboard` | `/leaderboard` | Vergleicht Mitglieder eines Clans. Der Clan ist Pflicht, die Sortierung ist optional. |
 | `/clanrang` | `/clan-rank` | Zeigt die Position eines Spielers innerhalb seines Clans. |
-| `/clanrekorde` | `/clan-records` | Zeigt Rekorde der aktuellen Clanmitglieder. |
+| `/clanrekorde` | `/clan-records` | Zeigt Rekorde der aktuellen Mitglieder. Unternehmen sind ausgenommen. |
 | `/clanwars` | `/clanwars` | Zeigt eine kompakte EU-Clangefechtsrangliste. |
 | `/clan-rankings` | `/clan-rankings` | Zeigt eine kompakte Clanrangliste und verlinkt die vollständige Rangliste. |
 
@@ -61,13 +73,14 @@ Private Profile und nicht verfügbare Werte werden gesondert kenntlich gemacht. 
 
 Erlaube Direktnachrichten des Bots, wenn du die längeren Übersichten erhalten möchtest.
 
-## Serversprache
+## Serversprache und Standardregion
 
 | Discord auf Deutsch | Discord auf Englisch | Funktion |
 | --- | --- | --- |
 | `/speak` | `/speak` | Ändert die Sprache öffentlicher Botantworten und künftiger automatischer Nachrichten auf diesem Server. |
+| `/region` | `/region` | Zeigt ohne Auswahl die Standardregion des Servers. Mit `region:EU` oder `region:NA` änderst du sie in Discord. |
 
-Neue Server starten mit Deutsch. Der Serverinhaber oder ein Mitglied mit **Server verwalten** kann über `/speak` oder die Servereinstellungen im Control Panel Deutsch oder Englisch wählen. Auch deutschsprachige Communities können englische Botantworten verwenden. Der Wechsel übersetzt bestehende Nachrichten nicht nachträglich und ändert nicht deine persönliche Control-Panel-Sprache. Private Bestätigungen und Einrichtungsdialoge folgen deiner eigenen Discord-Sprache.
+Beim ersten Einrichten wählen Inhaber oder Mitglieder mit **Server verwalten** Sprache und Region getrennt. Ohne gespeicherte Wahl greifen Deutsch und EU. Die Antwortsprache kannst du auch im Control Panel ändern. Das ändert keine Region und verschiebt keine EU-Clanverknüpfungen.
 
 ## Begrüßung und Server-Statistiken
 
@@ -120,7 +133,7 @@ Diese Einstellungen stehen dem Serverinhaber, Administratoren und Mitgliedern mi
 | `/notifications clan-entfernen` | `/notifications remove-clan` | Entfernt einen Clan aus der Benachrichtigungsauswahl. |
 | `/notifications test` | `/notifications test` | Sendet einen markierten Testbeitrag ohne Benachrichtigung an alle Mitglieder. |
 
-Die neun Module des Notification Centers sind unter [Erste Schritte](usage.de.md#benachrichtigungen) beschrieben. YouTube hat die folgenden eigenen Einstellungen.
+Die [WoWS-Module](usage.de.md#benachrichtigungen) teilen sich das Notification Center. YouTube hat eine eigene Verwaltung.
 
 ## YouTube-Benachrichtigungen
 
@@ -170,4 +183,4 @@ Eine Direktnachricht an Friendly-Helper erhält eine automatische Orientierung m
 
 ## Operations Center
 
-Das Operations Center wird über ein Discord-Board und das Control Panel bedient. Es befindet sich in einer begrenzten Einführungsphase; die umfassende Pilotabnahme steht noch aus. Seine Veranstaltungsschaltflächen sind vom Slash-Befehlskatalog getrennt. Den aktuellen Umfang beschreiben die [Ersten Schritte](usage.de.md#operations-center).
+Auf freigeschalteten Servern nutzt ihr für eure Termine das Discord-Board und das Control Panel. Über die Schaltflächen am Board meldet ihr euch an oder ab. Mehr dazu unter [Erste Schritte](usage.de.md#operations-center).

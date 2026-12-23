@@ -2,7 +2,7 @@
 
 [English](features.md) · [Deutsch](features.de.md) · [Project overview](../README.md)
 
-**YouTube documentation added: 5 December 2026.** Other feature descriptions retain their stated availability limits.
+This guide covers the public tools and their availability. For first steps, see [Getting started](usage.md).
 
 Friendly Helpers connects a Discord bot, a public website and a browser-based Control Panel. Alongside World of Warships information, it offers general community tools such as YouTube notifications and welcome messages. The bot gives concise answers in Discord; the website provides detailed profiles, comparisons and reference information. Administrators choose which community features to use on their server.
 
@@ -12,9 +12,13 @@ The website, regular Control Panel interface and bot support German and English.
 
 ## Players and statistics
 
-Player searches and the EU player index lead to profiles with account information, clan membership, statistics, personal records, achievements, played ships and available history. Profiles include battle distributions by nation and ship class, leading ships and links to individual ship statistics. `/profile` (`/profil` with Discord set to German) provides a compact Discord overview with PvP results, ratings, Ranked information, a most-played ship and recent form where comparable observations exist.
+Find public players and clans on [EU](https://friendly-helpers.de/en/players) or [NA](https://friendly-helpers.de/en/na/players). Profiles, ship results and comparisons depend on data available from Wargaming. Player and clan indexes, Clan Center and regional rankings cover EU. In Discord, `/profile` is EU only. The website also offers NA profiles.
 
-Ship statistics, ship duels and the corresponding player and clan ship views distinguish eleven modes:
+**Performance trends in EU profiles** · Choose a battle mode. Once enough daily records exist, you can see changes since tracking began and periods of 7, 30 or 90 days. Partial periods are marked. Times are in UTC. Each account starts with its first usable record. Earlier battles cannot be reconstructed. There is no historical FH or PR series or individual ship timeline.
+
+**Ratings and sources** · Player and clan stats come from the Wargaming Public API. [FH and PR](https://friendly-helpers.de/en/fh-rating) are our own calculations. Overall FH uses Random Battles (PvP). Other supported modes have separate scores. Operations and Ranked have no FH or PR. EU rankings use a checked nightly snapshot. NA profiles do not use EU values or include performance trends.
+
+Player profiles, personal ship statistics and ship duels support up to eleven modes where data is available. Player duels exclude Clan Battles.
 
 - PvP: overall, solo, two-player divisions and three-player divisions.
 - Co-op: overall, solo, two-player divisions and three-player divisions.
@@ -32,9 +36,11 @@ Operations comparisons use available measures such as win rate, average XP and s
 | Ship details | Research relationships, aircraft and special weapon characteristics where available, plus known players and links to their ship statistics. |
 | [Ship clones](https://friendly-helpers.de/en/ship-clones) | Alphabetical overview of originals and their cloned versions, with search, class and tier filters, sorting, ship images, nation flags, ship links and linked meta ranks. |
 | [Commanders](https://friendly-helpers.de/en/commanders) | Portraits, nation, talents, enhanced skills, ordinary skills and rank progression. |
-| [Maps (German)](https://friendly-helpers.de/karten) | Map images, descriptions and available battle information, grouped into standard maps, Operations, event maps and other maps. The English map page is temporarily unavailable as of 14 November; use the German view. |
+| [Maps](https://friendly-helpers.de/en/maps) | Map images, descriptions and battle information where available, in both languages. |
 
 Relevant ship and commander pages also link to published Logbook articles. The bot provides compact ship information, filtered lists, a random ship, maps and commanders directly in Discord.
+
+Technical ship specifications come from World of Warships game data. The [German ship tutorial](https://friendly-helpers.de/bot/tutorials#schiffe) shows how to find and compare ships and their clones in Discord.
 
 **Find my clone:** `/clones ship:Hornet B` finds the original Hornet, AL Hornet and Hornet B. Start with either an original or a clone; the reply includes an image, links to the ship pages and a button for the complete list. In German Discord, the command is `/klone schiff:Hornet B`. Notes in the list explain relevant differences between variants.
 
@@ -63,7 +69,7 @@ The website includes:
 
 - [Player rankings](https://friendly-helpers.de/en/player-rankings) with battle-mode selection and available performance measures.
 - [Clan rankings](https://friendly-helpers.de/en/clan-rankings) for known EU clans.
-- [Clan Wars](https://friendly-helpers.de/en/clan-wars) with league, division, points, battles and win rate.
+- [Clan Wars](https://friendly-helpers.de/en/clan-wars) with leagues, divisions, points and battles from the EU World of Warships Clan Portal.
 - [Ranked ships](https://friendly-helpers.de/en/ranked-ships) and season-specific Ranked ship views for individual players.
 - [Ship meta](https://friendly-helpers.de/en/ship-meta) from known EU PvP results, with filters and sample information.
 - [Ship badges](https://friendly-helpers.de/en/ship-badges) showing Expert, Class 1, Class 2 and Class 3 achievements across known player profiles.
@@ -78,17 +84,19 @@ A new catalogue entry does not automatically mean that a ship is already obtaina
 
 ## Friendly Helpers Mods
 
-[FH Mods](https://friendly-helpers.de/en/mods) offers four alternative World of Warships ribbon designs: **FH Clear**, **FH Modern Military**, **FH Premium Gaming** and **FH Naval Heritage**. Each has German and English descriptions, image previews, a ZIP download and installation guidance. Install one FH ribbon style at a time.
+[FH Mods](https://friendly-helpers.de/en/mods) offers FH Clear, FH Modern Military, FH Premium Gaming, FH Naval Heritage and [FH Dazzle](https://friendly-helpers.de/en/mods/fh-dazzle). Choose one ribbon design and install one version at a time.
 
-The current website downloads identify World of Warships 15.10 as their resource basis. Check the version information and installation guidance on the selected mod page after game updates; compatibility with later game versions is not guaranteed.
+Each mod page includes previews, a download and installation guidance. Check the version on that page after game updates.
 
 ## Logbook and public information
 
 The [Logbook](https://friendly-helpers.de/en/blog) covers Friendly Helpers, Bot & Discord, World of Warships and Where Winds Meet. It offers article search, categories, images, related reading and links to relevant ships and commanders. Released English translations are available alongside their German originals. New translations require a separate release; future articles are not automatically promised in both languages.
 
+Project news appears in the [Friendly-Helpers category](https://friendly-helpers.de/en/blog/category/friendly-helpers).
+
 The [German RSS feed](https://friendly-helpers.de/blog/feed.xml) provides subscription updates. Automatic Logbook announcements follow the server's bot language: English servers receive the approved English article version when available, otherwise the German original with a clear language notice. A translation released later does not trigger a second announcement of the same article. Where Winds Meet announcements and article discussion buttons are specific to the main Friendly Helpers community.
 
-The [wiki](https://friendly-helpers.de/en/wiki), [FH rating explanation](https://friendly-helpers.de/en/fh-rating), bot guides, [privacy information](https://friendly-helpers.de/en/privacy) and [terms](https://friendly-helpers.de/en/terms) provide further orientation. The [public status page](https://friendly-helpers.de/en/status) shows the latest available service and data-update status with its check time.
+The [wiki](https://friendly-helpers.de/en/wiki), [FH rating explanation](https://friendly-helpers.de/en/fh-rating), bot guides, [privacy information](https://friendly-helpers.de/en/privacy) and [terms](https://friendly-helpers.de/en/terms) provide further orientation. The [public status page](https://friendly-helpers.de/en/status) shows the latest available service and data-update status with its check time. It summarises the services across regions. Reports older than 45 minutes show an unknown status.
 
 ## Community features
 
@@ -107,7 +115,7 @@ Administrators choose the displays and activate each system for their server. Th
 
 ## Notification Center
 
-Nine modules can post to configured channels:
+These 9 WoWS modules can post to your chosen channels.
 
 | Module | Purpose |
 | --- | --- |
@@ -147,9 +155,9 @@ The [Control Panel](https://cp.friendly-helpers.de/) lets authorised server admi
 
 The available areas include Welcome, Server Stats, Clan Stats, notifications, YouTube, Demo mode and Quiz Center. Clan selections are independent for Clan Stats, notifications and clan quizzes. Settings for one Discord server do not configure another server. Standard bot commands and these supported modules can be used by external communities, subject to their permissions and configuration.
 
-New servers start with German bot responses. Server owners and members with **Manage Server** can switch the server's bot language using `/speak` or the Control Panel, including on German-speaking servers. The Control Panel's personal language setting is independent of this server setting. Project-owner-only areas intentionally remain German.
+Server managers choose language and game region independently during setup. Use `/speak` or the Control Panel’s server settings for the reply language and `/region` in Discord for WoWS. The defaults are German and EU. Your personal Control Panel language stays independent.
 
-Slash-command names follow each user's personal Discord language. For example, Discord shows `/myships` in English and `/meineschiffe` in German, while the server's bot language determines the public response language. See [language availability](languages.md) for private responses, retained original content and the remaining acceptance checks.
+Your Discord language determines the command names you see. For example, Discord shows `/myships` in English and `/meineschiffe` in German. Public replies follow the server’s bot language. See [language settings](languages.md) for private replies and content published in its original language.
 
 ## Operations Center: limited introduction
 

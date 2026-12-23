@@ -4,19 +4,23 @@
 
 Friendly Helpers wird als gehostetes Projekt angeboten. Nutze die Website direkt, lade Friendly-Helper auf deinen Discord-Server ein und verwalte seine Funktionen im Control Panel. Dieses Repository enthält öffentliche Dokumentation; es stellt die Software nicht zur Installation oder zum Selbsthosting bereit.
 
-Website, Discord-Bot und reguläre Control-Panel-Oberflächen unterstützen Deutsch und Englisch. Websprache, persönliche Control-Panel-Sprache, Discord-Sprache und Bot-Sprache des Servers sind getrennte Einstellungen. [Deutsch und Englisch](languages.de.md) beschreibt die aktuelle Verfügbarkeit und die noch ausstehenden Abnahmen.
+Website, Discord-Bot und Control Panel unterstützen Deutsch und Englisch. Du kannst die Sprache der Website, des Control Panels und deines Discord-Clients unabhängig von der Bot-Sprache des Servers wählen. [So funktionieren die Spracheinstellungen](languages.de.md).
 
 ## Die Website kennenlernen
 
-Öffne [friendly-helpers.de](https://friendly-helpers.de/) oder die [englische Website](https://friendly-helpers.de/en/). Entdecke Schiffe, Spieler, Clans, Ranglisten, Karten und Kommandanten, vergleiche Ergebnisse und lies das Logbuch. Für diese öffentlichen Seiten brauchst du kein Discord-Konto.
+Öffne das [Wiki](https://friendly-helpers.de/wiki). Für die Spielersuche wählst du [EU](https://friendly-helpers.de/players) oder [NA](https://friendly-helpers.de/na/players), für die Clansuche [EU](https://friendly-helpers.de/clan) oder [NA](https://friendly-helpers.de/na/clan). Suche den Namen in der Region, in der du spielst. Im EU-Profil findest du bei ausreichenden Daten die Leistungsentwicklung je Modus. Die [Rating-Erklärung](https://friendly-helpers.de/fh-rating) beschreibt FH und PR.
 
 ## Den Bot einladen
 
 1. Öffne die offizielle [Bot-Einladungsseite](https://friendly-helpers.de/bot/invite) und wähle **Bot zu Discord hinzufügen**.
 2. Wähle einen Server, den du verwalten darfst, und schließe die Discord-Autorisierung ab.
-3. Verwende `/help` in einem Kanal, in dem der Bot antworten darf. Discord schlägt die verfügbaren Befehlsnamen und Optionen vor.
-4. Neue Server starten mit deutschen Botantworten. Als Serverinhaber oder Mitglied mit **Server verwalten** kannst du bei Bedarf über `/speak` oder die Servereinstellungen im Control Panel Englisch wählen.
-5. Probiere einen Schiffs-, Spieler- oder Clanbefehl aus und folge den Weblinks für weitere Details.
+3. Bei der ersten Einrichtung hat der Inhaber oder ein Mitglied mit **Server verwalten** zehn Minuten Zeit, im Systemkanal **Einrichten / Set up** zu wählen. Der Bot muss den Kanal sehen, Nachrichten senden und Links einbetten dürfen.
+4. Nur du siehst die nächsten Schritte. Wähle zuerst Deutsch oder Englisch, danach EU oder NA. Bestätige beide Angaben. Ein Abbruch vor dem Speichern übernimmt keine Auswahl.
+5. Prüfe die Vorschau. Die automatische Einrichtung für das Logbuch, Patch Radar, das Schiff des Abends und die Serverstatistiken kannst du überspringen. Du kannst diese Funktionen später einzeln einrichten.
+
+**Kein Button?** Ohne geeigneten Systemkanal gibt es keine automatische Direktnachricht. Eine erneute Einladung setzt einen bekannten Server nicht zurück. `/speak` oder die Bot-Sprache in den Servereinstellungen des Control Panels ändern die öffentlichen Antworten. `/region` in Discord zeigt oder ändert die Standardregion. Ohne gespeicherte Wahl greifen Deutsch und EU. `/help` führt über **Server einrichten** zur Vorschau. [Einrichtung im Detail](https://friendly-helpers.de/bot/einrichtung)
+
+**Erstes Beispiel** · Probiere `/klone schiff:Hornet B` aus. [Schiffe & Technik](https://friendly-helpers.de/bot/tutorials#schiffe) führt dich durch die Befehle. Die Kapitel sind ohne externen Player erreichbar. Erst mit „Video laden“ verbindest du dich mit YouTube.
 
 Die angezeigten Befehlsnamen folgen deiner persönlichen Discord-Sprache. So wird `/meineschiffe` bei englischer Discord-Sprache als `/myships` angezeigt, unabhängig von der Sprache öffentlicher Botantworten. Die Discord-Sprache änderst du unter **Benutzereinstellungen → Sprache**.
 
@@ -84,13 +88,13 @@ Auf bestehenden und neuen Servern startet das Modul deaktiviert; die Kanalvorbel
 
 ## Operations Center
 
-Das Operations Center befindet sich in einer begrenzten Einführungsphase. Es unterstützt Veranstaltungen innerhalb eines einzelnen Discord-Servers mit gemeinsamem Board, Anmeldungen, Interessenmeldungen, Wartelisten und Organisatorenverwaltung. Persönliche Erinnerungen sind freiwillig. Die vollständige Pilotabnahme auf Desktop und Mobilgeräten steht noch aus.
+Auf ausgewählten Servern plant ihr Termine mit einem gemeinsamen Discord-Board. Ihr könnt euch anmelden, Interesse zeigen, auf einer Warteliste eintragen und freiwillig persönliche Erinnerungen einschalten. Die Termine gehören jeweils zu einem Server. Mehr zur begrenzten Einführung und zur Einrichtung im [Operations Center](https://friendly-helpers.de/bot/operations).
 
 Die Verwaltungsrechte sind enger als bei gewöhnlichen Einstellungen: Serverinhaber, Administratoren und ausdrücklich freigegebene Organisatoren verwalten Veranstaltungen. **Server verwalten** allein reicht dafür nicht. Netzwerkpartnerschaften, externe Einladungen, Teilnehmeranmeldungen auf der Website und automatische Anwesenheitserfassung sind derzeit nicht verfügbar.
 
 ## Wenn etwas fehlt
 
-- **Botantworten oder Befehlsnamen erscheinen in der falschen Sprache:** Prüfe die Bot-Sprache des Servers für öffentliche Antworten, deine Discord-Sprache für Befehlsnamen und private Dialoge sowie deine Control-Panel-Sprache für dessen Oberfläche. Keine dieser Einstellungen ändert automatisch die anderen.
+- **Sprache oder Region** · Die angezeigten Namen folgen deiner Discord-Sprache. Wähle bei einer abweichenden Spielregion zuerst das Regionsfeld und danach den Namen. Vorhandene EU-Clanverknüpfungen bleiben auf EU.
 - **Der Server fehlt im Control Panel:** Prüfe, ob der Bot noch Mitglied ist und dein Discord-Konto die erforderlichen Serverrechte besitzt.
 - **Ein Kanal fehlt oder ein Beitrag kommt nicht an:** Prüfe den Kanalzugriff des Bots, den gewählten Zielkanal und den Status der Funktion. Clanmodule können außerdem auf ausreichende Daten warten.
 - **Eine längere Übersicht kommt nicht an:** Erlaube Direktnachrichten des Bots und versuche den Befehl erneut.

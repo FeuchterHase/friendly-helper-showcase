@@ -2,13 +2,13 @@
 
 [English](privacy.md) · **Deutsch** · [Start](../README.de.md)
 
-Stand: 14. November 2026.
+Für die Nutzung des Angebots gelten die [Datenschutzhinweise der Website](https://friendly-helpers.de/datenschutz).
 
 Diese Seite erklärt die Grenzen unserer öffentlichen Dokumentation. Die [Datenschutzerklärung](https://friendly-helpers.de/datenschutz) und die [Nutzungsbedingungen](https://friendly-helpers.de/nutzungsbedingungen) der Webseite enthalten die vollständigen Informationen zu den Diensten und die Kontaktdaten.
 
 ## Was in dieses Repository gehört
 
-Öffentliche Projektbeschreibungen, Funktionserklärungen, Nutzungshinweise, Sprachinformationen, öffentliche Links, Präsentationsbilder und ein öffentlicher Änderungsverlauf gehören hierher. Dies ist keine Open-Source-Distribution und kein Spiegel der Entwicklungsumgebung.
+Hier findest du öffentliche Beschreibungen, Anleitungen, Sprachinformationen, Links, Präsentationsbilder und die Geschichte des Showcase.
 
 Sämtliche Entwicklungsquellen bleiben privat. Wir veröffentlichen keinen Programmcode, keine funktionierenden Codebeispiele, internen Konfigurationen, Implementierungsdetails, Zugangsdaten, privaten Verbindungsinformationen, personenbezogenen Datensätze, Datenbankexporte, Logs, Backupinhalte oder internen Betriebsanweisungen. Der Zugang zu dieser Dokumentation gewährt keine Lizenz an privaten Entwicklungsquellen oder fremden Materialien.
 
@@ -18,7 +18,11 @@ Friendly Helpers verwendet verfügbare WoWS-Spiel-, Spieler- und Claninformation
 
 Private, fehlende oder unvollständige Spielerdaten unterscheiden sich von einem gemessenen Nullwert. Ranglisten und Vergleiche hängen von der verfügbaren Abdeckung und dem gewählten Modus ab. Ein nicht mehr verfügbares Profil sagt nichts über die Leistung des Spielers aus.
 
+Aus der Sprache eines Profils lässt sich seine Spielregion nicht ableiten. Achte beim Teilen auf die Region und die Sichtbarkeit. Im EU-Profil stehen Veränderungen erst ab den tatsächlich beobachteten Werten zur Verfügung. Die Leistungsentwicklung wird auf NA nicht angezeigt.
+
 Das Control Panel verwendet die Discord-Anmeldung und prüft Verwaltungsberechtigungen. Administratoren müssen Friendly Helpers dafür nicht ihr Discord-Passwort mitteilen. Die Serververwaltung wählt unterstützte Funktionen und Zielkanäle für die eigene Community; die Boteinladung ist keine pauschale Zustimmung zu persönlichen Nachrichten.
+
+Im deutschen [Bot-Tutorial](https://friendly-helpers.de/bot/tutorials#schiffe) kannst du die Kapitel ohne externen Player lesen. Erst „Video laden“ stellt die Verbindung zu YouTube her. Mit der Schaltfläche unter dem Video kannst du den Player entladen. Der direkte Link zum [YouTube-Kanal](https://www.youtube.com/@Friendly-Helpers) öffnet dagegen YouTube selbst.
 
 ## Anfragen und Kontoänderungen
 

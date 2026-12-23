@@ -2,7 +2,7 @@
 
 [English](changelog.md) · **Deutsch** · [Start](../README.de.md)
 
-Dieser Verlauf dokumentiert öffentliche Produktmeilensteine und Dokumentationsänderungen. Er ist keine Kopie privater Commits, Betriebsarbeiten oder Implementierungshistorie. Das Datum einer Dokumentationsaktualisierung ist nicht das Veröffentlichungsdatum jeder darin beschriebenen Funktion.
+Dieser historische Überblick bewahrt die früheren Meilensteine des Showcase. Neuigkeiten findest du im [Logbuch](https://friendly-helpers.de/blog/kategorie/friendly-helpers), den verfügbaren Funktionsumfang in der [Übersicht](features.de.md).
 
 ## 5. Dezember 2026 — YouTube-Benachrichtigungen für jeden Discord-Server
 

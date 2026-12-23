@@ -2,13 +2,13 @@
 
 **English** · [Deutsch](privacy.de.md) · [Home](../README.md)
 
-Reviewed: 14 November 2026.
+See the [website privacy policy](https://friendly-helpers.de/en/privacy) for details about using Friendly-Helpers.
 
 This page explains the scope of our public documentation. The website's [Privacy Policy](https://friendly-helpers.de/en/privacy) and [Terms of Use](https://friendly-helpers.de/en/terms) contain the full service information and contact details.
 
 ## What belongs in this repository
 
-Public project descriptions, feature explanations, usage guidance, language information, public links, presentation images and a public changelog belong here. This is not an open-source distribution or a mirror of the development environment.
+This repository contains public descriptions, guides, language information, links, presentation images and the history of the showcase.
 
 All development sources remain private. We do not publish program code, working code examples, internal configurations, implementation details, credentials, private connection information, personal records, database exports, logs, backup contents or internal operating instructions. Access to this documentation does not grant a licence to private development sources or third-party materials.
 
@@ -18,7 +18,11 @@ Friendly Helpers uses available WoWS game, player and clan information and the D
 
 Private, missing or incomplete player data is distinct from a measured zero. Rankings and comparisons depend on available coverage and the selected mode. A profile becoming unavailable is not a statement about the player's performance.
 
+The language of a profile does not identify its game region. Check the region and visibility before sharing a profile. EU performance trends start with actual observations. NA profiles have no performance history.
+
 The Control Panel uses Discord sign-in and checks administrative access. It does not ask administrators to provide their Discord password to Friendly Helpers. Server administrators choose supported features and destinations for their own communities; installing the bot is not blanket consent to personal messages.
+
+Read the chapters of the [German bot tutorial](https://friendly-helpers.de/bot/tutorials#schiffe) without loading an external player. Selecting “Video laden” connects to YouTube. Use the button below the video to unload the player. A direct [channel link](https://www.youtube.com/@Friendly-Helpers) opens YouTube itself.
 
 ## Requests and account changes
 

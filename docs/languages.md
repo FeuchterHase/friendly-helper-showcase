@@ -2,19 +2,20 @@
 
 [English](languages.md) · [Deutsch](languages.de.md) · [Project overview](../README.md)
 
-As of 14 November 2026, the website, regular Control Panel screens and Discord bot support German and English. The bot's language rollout is live, and the project owner confirmed its hands-on Discord review on 14 November. The separate Control Panel review and observation of natural English deliveries remain open. Language choices are independent: reading an English web page does not change a server's bot language.
+Choose your website language, Discord language, server reply language and Control Panel language independently. Your WoWS region is a separate choice.
 
 | Area | Language availability |
 | --- | --- |
 | Website navigation, homepage and Wiki | German and English |
 | Ships and commanders | German and English |
-| Maps | German; the English map page is temporarily unavailable as of 14 November |
+| Maps | [German](https://friendly-helpers.de/karten) and [English](https://friendly-helpers.de/en/maps) |
 | Player and clan pages, Clan Center, rankings, comparisons and statistics tools | German and English |
 | Bot Center, invitation guidance, Patch Radar, FH rating explanation and public status page | German and English |
 | FH Mods | German and English |
 | Logbook | German originals and released English translations |
 | Privacy Policy and Terms of Use | German and English |
-| Legal notice and website changelog | German |
+| Legal notice | German |
+| [Ship tutorial](https://friendly-helpers.de/bot/tutorials#schiffe) | German audio and chapters. The [command guide](https://friendly-helpers.de/en/bot/commands) is available in English. |
 | Regular Control Panel screens | German and English, chosen personally |
 | Restricted project-owner screens | German |
 | Public bot replies, automatic messages and quiz content | Follow the server's German or English bot setting |
@@ -28,11 +29,11 @@ Start at [friendly-helpers.de](https://friendly-helpers.de/) for German or [frie
 
 The language selector connects matching pages. When a matching version exists, switching languages keeps the same ship, player, clan or article and the supported filters or statistics mode. Pages without an English counterpart are marked as German only. The desktop menu shows the active language; mobile navigation provides direct language links.
 
-The English navigation leads to English tools and information pages. German destinations such as the legal notice and changelog are labelled accordingly. Some older article links and screenshots still lead to or show German content.
+English navigation includes maps, the Logbook, player search and clan search. Some pages, such as the legal notice, are available in German only.
 
 ## Choose the bot language
 
-New Discord servers start in German. The server owner or a member with **Manage Server** can use `/speak` or the server settings in the [Control Panel](https://cp.friendly-helpers.de/) to choose German or English. A German-speaking server can use English bot replies too. No server is switched automatically because a member changes their personal language.
+During [initial setup](https://friendly-helpers.de/en/bot/setup), the owner or a member with **Manage Server** opens **Einrichten / Set up** in the system channel. Choose your language, then EU or NA. Confirm to save. If the button is missing, use `/speak` or the Control Panel’s server settings for the bot language and `/region` in Discord for the region. The defaults are German and EU when no choices are saved.
 
 The server setting controls public replies and future automatic messages, including notifications, demonstrations and new quiz content. Existing messages are not translated retrospectively. User-written welcome messages, event descriptions and names retain their original text. When an English source text is unavailable, some content remains a marked German original. The automatic first reply to a direct message also starts in German; the interactive help button follows the user's Discord language.
 
@@ -62,7 +63,7 @@ On supported desktop devices, the Friendly Helper search assistant uses the sele
 
 Public language versions have their own addresses and matching titles, descriptions and sharing information. Search engines receive the preferred address for a page through its canonical link and the relationship between suitable German and English versions through language links, commonly called hreflang. Sitemaps include eligible pages in both languages.
 
-English public pages are open to search engine indexing. That does not guarantee that a particular search engine has already included them. Protected administration, private or deleted profiles, error pages and certain comparison results remain excluded from indexing. The accessible invitation guidance pages are also intentionally excluded from indexing and the sitemap; the Bot Center provides the public information pages.
+Public language versions have their own addresses. Personal results and NA have separate visibility rules. Availability on the website does not guarantee inclusion in a search engine.
 
 ## Useful starting points
 
@@ -73,6 +74,7 @@ English public pages are open to search engine indexing. That does not guarantee
 | Bot Center | [Bot Center](https://friendly-helpers.de/bot-labor) | [Bot Center](https://friendly-helpers.de/en/bot-labor) |
 | Add the bot | [Einladung](https://friendly-helpers.de/bot/invite) | [Invitation](https://friendly-helpers.de/en/bot/invite) |
 | Commands | [Befehle](https://friendly-helpers.de/bot/befehle) | [Commands](https://friendly-helpers.de/en/bot/commands) |
+| Setup | [Einrichtung](https://friendly-helpers.de/bot/einrichtung) | [Setup](https://friendly-helpers.de/en/bot/setup) |
 | Clan Center | [Clan Center](https://friendly-helpers.de/clan-center/) | [Clan Center](https://friendly-helpers.de/en/clan-center/) |
 | Articles | [Logbuch](https://friendly-helpers.de/blog) | [Logbook](https://friendly-helpers.de/en/blog) |
 | Game changes | [Patch Radar](https://friendly-helpers.de/patch-radar) | [Patch Radar](https://friendly-helpers.de/en/patch-radar) |

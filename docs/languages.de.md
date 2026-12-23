@@ -2,19 +2,20 @@
 
 [English](languages.md) · [Deutsch](languages.de.md) · [Projektübersicht](../README.de.md)
 
-Stand 14. November 2026 unterstützen Website, reguläre Control-Panel-Oberflächen und Discord-Bot Deutsch und Englisch. Die Bot-Sprachumstellung ist produktiv aktiviert; der Projektinhaber hat die persönliche Discord-Abnahme am 14. November bestätigt. Die separate Control-Panel-Abnahme und die Beobachtung regulärer englischer Zustellungen stehen noch aus. Die Sprachwahl erfolgt unabhängig: Eine englische Webseite ändert nicht die Bot-Sprache eines Servers.
+Die Sprache der Website, deine Discord-Sprache, die Antwortsprache des Bots und die Sprache im Control Panel lassen sich unabhängig wählen. Auch die WoWS-Region ist eine eigene Auswahl.
 
 | Bereich | Sprachverfügbarkeit |
 | --- | --- |
 | Webnavigation, Startseite und Wiki | Deutsch und Englisch |
 | Schiffe und Kommandanten | Deutsch und Englisch |
-| Karten | Deutsch; die englische Kartenansicht ist zum Stand 14. November vorübergehend nicht verfügbar |
+| Karten | [Deutsch](https://friendly-helpers.de/karten) und [Englisch](https://friendly-helpers.de/en/maps) |
 | Spieler- und Clanseiten, Clan Center, Ranglisten, Vergleiche und Statistikwerkzeuge | Deutsch und Englisch |
 | Bot Center, Einladungsführung, Patch Radar, FH-Rating-Erklärung und öffentliche Statusseite | Deutsch und Englisch |
 | FH Mods | Deutsch und Englisch |
 | Logbuch | Deutsche Originale und freigegebene englische Übersetzungen |
 | Datenschutzerklärung und Nutzungsbedingungen | Deutsch und Englisch |
-| Impressum und Webseiten-Changelog | Deutsch |
+| Impressum | Deutsch |
+| [Video zu Schiffen und Technik](https://friendly-helpers.de/bot/tutorials#schiffe) | Deutsch. Die [Befehle](https://friendly-helpers.de/en/bot/commands) sind auch auf Englisch dokumentiert. |
 | Reguläre Control-Panel-Oberflächen | Deutsch und Englisch, persönlich wählbar |
 | Geschützte Bereiche für den Projektinhaber | Deutsch |
 | Öffentliche Botantworten, automatische Nachrichten und Quizinhalte | Folgen der deutschen oder englischen Bot-Sprache des Servers |
@@ -28,11 +29,11 @@ Stand 14. November 2026 unterstützen Website, reguläre Control-Panel-Oberfläc
 
 Die Sprachwahl verbindet zusammengehörige Seiten. Gibt es eine passende Fassung, bleibt beim Wechsel dasselbe Schiff, derselbe Spieler, Clan oder Artikel ausgewählt, einschließlich der unterstützten Filter oder Statistikmodi. Seiten ohne englisches Gegenstück sind als nur deutsch gekennzeichnet. Das Desktopmenü zeigt die aktive Sprache; die mobile Navigation bietet direkte Sprachlinks.
 
-Die englische Navigation führt zu englischen Werkzeugen und Informationsseiten. Deutsche Ziele wie Impressum und Changelog sind entsprechend gekennzeichnet. Einige ältere Artikellinks und Bildschirmbilder führen weiterhin zu deutschen Inhalten oder zeigen diese.
+Auch über die englische Navigation erreichst du Karten, Logbuch, Spielersuche und Clansuche. Einzelne Inhalte wie das Impressum gibt es nur auf Deutsch.
 
 ## Bot-Sprache wählen
 
-Neue Discord-Server starten mit Deutsch. Der Serverinhaber oder ein Mitglied mit **Server verwalten** kann über `/speak` oder die Servereinstellungen im [Control Panel](https://cp.friendly-helpers.de/) Deutsch oder Englisch wählen. Auch ein deutschsprachiger Server kann englische Botantworten verwenden. Die persönliche Sprachwahl eines Mitglieds stellt keinen Server automatisch um.
+Bei der ersten [Einrichtung](https://friendly-helpers.de/bot/einrichtung) öffnet der Serverinhaber oder ein Mitglied mit **Server verwalten** im Systemkanal **Einrichten / Set up**. Wähle die Sprache und anschließend EU oder NA. Erst die Bestätigung speichert die Auswahl. Fehlt der Button, erreichst du die Bot-Sprache über `/speak` oder die Servereinstellungen im Control Panel und die Region über `/region` in Discord. Ohne gespeicherte Wahl gelten Deutsch und EU.
 
 Die Serversprache bestimmt öffentliche Antworten und künftige automatische Nachrichten einschließlich Benachrichtigungen, Vorführungen und neuer Quizinhalte. Bestehende Nachrichten werden nicht nachträglich übersetzt. Eigene Begrüßungstexte, Veranstaltungsbeschreibungen und Namen behalten ihren Originaltext. Fehlt ein englischer Quelltext, bleiben einzelne Inhalte als deutsches Original gekennzeichnet. Die erste automatische Antwort auf eine Direktnachricht beginnt ebenfalls auf Deutsch; die interaktive Hilfeschaltfläche folgt der persönlichen Discord-Sprache.
 
@@ -62,7 +63,7 @@ Auf unterstützten Desktopgeräten verwendet das Friendly-Helper-Suchhäschen di
 
 Öffentliche Sprachfassungen besitzen eigene Adressen und passende Titel, Beschreibungen und Angaben für geteilte Links. Suchmaschinen erhalten über den Canonical-Link die bevorzugte Adresse einer Seite und über Sprachverweise, auch Hreflang genannt, die Zuordnung geeigneter deutscher und englischer Fassungen. Sitemaps enthalten dafür geeignete Seiten in beiden Sprachen.
 
-Öffentliche englische Seiten sind für die Suchmaschinenindexierung freigegeben. Das garantiert nicht, dass eine bestimmte Suchmaschine sie bereits aufgenommen hat. Geschützte Verwaltung, private oder gelöschte Profile, Fehlerseiten und bestimmte Vergleichsergebnisse bleiben von der Indexierung ausgeschlossen. Auch die erreichbaren Einladungsseiten sind bewusst von Indexierung und Sitemap ausgenommen; die öffentlichen Informationsseiten stehen im Bot Center.
+Die regulären öffentlichen Sprachfassungen haben eigene Adressen. Für persönliche Ergebnisse und NA gelten gesonderte Sichtbarkeitsregeln. Verfügbarkeit und Aufnahme in eine Suchmaschine sind getrennte Fragen.
 
 ## Nützliche Einstiege
 
@@ -73,6 +74,7 @@ Auf unterstützten Desktopgeräten verwendet das Friendly-Helper-Suchhäschen di
 | Bot Center | [Bot Center](https://friendly-helpers.de/bot-labor) | [Bot Center](https://friendly-helpers.de/en/bot-labor) |
 | Bot einladen | [Einladung](https://friendly-helpers.de/bot/invite) | [Invitation](https://friendly-helpers.de/en/bot/invite) |
 | Befehle | [Befehle](https://friendly-helpers.de/bot/befehle) | [Commands](https://friendly-helpers.de/en/bot/commands) |
+| Einrichtung | [Einrichtung](https://friendly-helpers.de/bot/einrichtung) | [Setup](https://friendly-helpers.de/en/bot/setup) |
 | Clan Center | [Clan Center](https://friendly-helpers.de/clan-center/) | [Clan Center](https://friendly-helpers.de/en/clan-center/) |
 | Artikel | [Logbuch](https://friendly-helpers.de/blog) | [Logbook](https://friendly-helpers.de/en/blog) |
 | Spieländerungen | [Patch Radar](https://friendly-helpers.de/patch-radar) | [Patch Radar](https://friendly-helpers.de/en/patch-radar) |
